@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 11 月 29 日
+# 每日推荐 · 2026 年 11 月 30 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,122 +28,117 @@ tag:
 
 ## 一、项目
 
-### 1. [MapStruct Plus](https://github.com/linpeilie/mapstruct-plus)
+### 1. [ZDocs](https://github.com/ZeroDream-CN/ZDocs)
 
-自称可能是最简单最强大的 Java Bean 转换工具。Mapstruct Plus 是 Mapstruct 的增强工具，在 Mapstruct 的基础上，实现了自动生成 Mapper 接口的功能，并强化了部分功能，使 Java 类型转换更加便捷、优雅。
+一款基于 PHP 开发的轻量级文档系统，采用无后台设计，所有交互均在前台完成。
 
-![](./archive/2024/assets/0921-0927/1727050889688-bed81536-2946-4211-ae0e-94a8fbc217ad.webp)
+![](./archive/2025/assets/0524-0530/1748218222808-69806eff-2821-4cbf-beb8-eb1ff521dcb3.webp)
 
-### 2. [Open File Viewer](https://github.com/xushanpei/open-file-viewer)
+### 2. [spring cloud shop](https://github.com/SiGuiyang/spring-cloud-shop)
 
-一个面向现代 Web 产品的文件预览 SDK。它把 PDF、Office、图片、音视频、压缩包、邮件、图纸、3D、GIS 和代码文件放进同一个可控容器里，并同时支持原生 JavaScript、React、Vue 和 Svelte。
+`Spring Cloud` 版分布式电商项目，全力打造顶级多模块，高可用，高扩展电商项目。
 
-![](./2026/assets/0801-0807/20260722080746450.webp)
+![](./archive/2024/assets/0316-0322/chrome_1710374180.webp)
 
-### 3. [omni-bot](https://github.com/weixin-omni/omni-bot-sdk-oss)
+### 3. [小玄猪商城](https://gitee.com/jeffvon/xxzsource)
 
-一个基于视觉识别，使用自定义 YOLO 模型，OCR，数据库监听，实现的运行时零侵入的 微信 4.0 RPA 框架，支持动态接入插件，适配 OpenAI，DIfy，支持解析所有消息类型，内置文本图片文件消息发送能力，可扩展小程序朋友圈发送。
+小玄猪商城是一套基于前后端分离的 B2B、B2C 商城系统，支持微信小程序、支付宝小程序、H5 商城、APP 商城。支持多商户入驻、适用于直播商城、社交电商、团购、拼团、秒杀、砍价、活动报名、客户管理、知识付费、积分商城、抽奖活动、会员卡、权益卡、成长值、预售、任务中心等场景。商城采用 TP6、VUE、element-vue-admin、uniapp 等技术栈，代码简洁，易于二次开发。
 
-![](./archive/2025/assets/0809-0815/1754316640438-4e1b3c19-24d6-4b0e-b52f-c5ca4ed0b2b4.webp)
+![](./archive/2023/assets/1692576182234.webp)
 
 ## 二、软件
 
-### 1. [Rubick](https://github.com/rubickCenter/rubick)
+### 1. [网易爆米花](https://bmh.163.com/)
 
-使用 electron 构建的开源、免费效率工具。更轻便、更简洁、更安全的插件化桌面端工具箱。具有以下特点：
+聚合影片资源，智能识别影片信息，自动刮削封面海报，无需下载视频，流畅在线播放，跨平台跨设备同步，优雅打造私人影视库。
 
-- 更加轻量：仅仅包含插件运行所需 `API`
-- 更加安全：支持基于 `webdav` 的多端数据同步，支持内网部署，从不获取任何用户数据，插件使用更加安全
-- 更加便捷：插件托管于 `npm` 仓库
-- 更加自由：代码完全开源，可以二次开发定制化
+![](./archive/2025/assets/0111-0117/1736727937683-059252b0-d8c0-466b-a0c8-dc68fc0e2ea3.webp)
 
-![](./archive/2023/assets/cf2b85f9-53ab-426d-ba99-b7f957198c2d.webp)
+### 2. [树图](https://shutu.cn/)
 
-### 2. [比特彗星](https://www.bitcomet.com)
+新一代 “AI 智能” 思维导图。上传文档，AI 一键总结归纳为导图；输入想法，AI 一键生成思维导图；海量导图模板与素材的应用、文件跨平台云同步、多人同时在线协作，助力学习、工作的效率提升。
 
-一款免费的 BT/HTTP/FTP 下载软件！功能强大速度快，操作简单的 BT 下载软件，BT 资源下载利器！
+![](./archive/2023/assets/1700180196054.webp)
 
-![](./archive/2025/assets/0531-0606/1748304516439-eecd6c1d-437c-4684-80a8-673b947168e4.webp)
+### 3. [禅道](https://www.zentao.net/)
 
-### 3. [团子翻译器](https://github.com/PantsuDango/Dango-Translator)
+国产的开源项目管理软件，专注研发项目管理，内置需求管理、任务管理、bug 管理、缺陷管理、用例管理、计划发布等功能，实现了软件的完整生命周期管理。
 
-一款生肉翻译软件，通过 OCR 识别屏幕特定范围内的文字，然后将识别到的文字调取各种翻译源，并实时输出翻译结果。
-
-软件具有如下特点：
-
-- 搭载了离线 OCR
-- 搭载了在线 OCR 和漫画 OCR
-- 实现自动模式，实时识别区域内的文本并翻译
-- 配置了 15 种翻译源
-- 账号系统，能够自动云端保存配置
-- 另有图片翻译功能，实现对生肉漫画图片自动识别、翻译、消字、嵌字
-
-![](./archive/2024/assets/0120-0126/1704709214595.webp)
+![](./archive/2024/assets/0127-0202/1704709657035.webp)
 
 ## 三、网站
 
-### 1. [Multi-service image search](https://iqdb.org/)
+### 1. [ISQQW](https://www.isqqw.com/)
 
-比起 SauceNAO 更加简单，支持 JPEG、PNG、GIF 等文件格式，最大支持上传 8M，同时也同样支持图片在线地址进行搜索。
+一个 ECharts 图表集，ECharts demo 集，Echarts gallery 社区。同时，在这里还可以分享你的可视化作品。
 
-![](./archive/2024/assets/0608-0614/1718151046634-1df72229-ad6f-4147-bb42-a64bb7e0a50e.webp)
+![](./archive/2023/assets/1690768631894.webp)
 
-### 2. [法律时代导航](https://yesen.cn/)
+### 2. [Isocons](https://www.isocons.app)
 
-法律人的专属导航，一站式法律导航。
+3D 等角图标库，提供了高质量的图标素材，设计师必备。
 
-![](./archive/2025/assets/0301-0307/1740395880407-718f2649-9b79-4cdc-9588-8bee0c2f82a4.webp)
+![](./archive/2025/assets/1220-1226/1766447813585-d76ff076-191a-4631-8f26-dc6870151fd4.webp)
 
-### 3. [颜语](https://yan.ognai.com/)
+### 3. [古籍文献知识图谱网](https://cnkgraph.com)
 
-可以生成精美的卡片，用于书摘/笔记/备忘的分享，仅需在输入框中输入内容，即可实时生效预览。
+一个专业级的古典文学研究数字化平台，适合文学研究者、历史学者、古籍爱好者进行学术研究和数据挖掘。平台通过知识图谱技术将分散的古典文献信息进行结构化整合，提供了传统纸质研究难以实现的时空可视化分析能力。建议用户根据具体研究需求选择相应功能模块，如需要时空分析可使用编年地图，需要文本分析可使用自动笺注和用典分析工具。
 
-![](./archive/2024/assets/1214-1220/1733876091188-708e0b62-6b5c-4077-b432-57e952543da0.webp)
+![](./2026/assets/0411-0417/d0f7ada93fde44b9a94a0637eeaec5e2.png)
 
 ## 四、插件
 
-### 1. [二管家](https://chromewebstore.google.com/detail/二管家/aajodjghehmlpahhboidcpfjcncmcklf)
+### 1. [Google 艺术与文化](https://chromewebstore.google.com/detail/google-艺术与文化/akimgimeeoiognljlfchpbkpfbmeapkh)
 
-一个全能的扩展管理和用户脚本管理扩展。
+在浏览器标签页中欣赏谷歌艺术与文化项目中“艺术”下的佳作。
 
-支持拓展更新通知并记录拓展历史，自动开启/关闭拓展，根据当前网站获取二管家社区推荐。
+![](./archive/2025/assets/0222-0228/1740441943325-2ebfa4e3-3c3f-4338-a80f-982f80b42684.webp)
 
+### 2. [飞书剪存](https://chromewebstore.google.com/detail/飞书剪存/mofcmpgnbnnlcdkfchnggdilcelpgegn)
 
-![](./archive/2024/assets/0203-0209/1705729326272.webp)
+使用飞书剪存将网页正文一键保存到飞书云文档，告别手动复制粘贴。同时支持智能去除网页广告，告别无用干扰信息。
 
-### 2. [关灯看视频](https://www.turnoffthelights.com/zh-cn/)
+![](./archive/2025/assets/0315-0321/1742384442627-bc738537-65f7-4c12-8a0b-b06c87b15337.webp)
 
-一个免费的开源浏览器扩展，允许用户将除 `HTML5` 视频以外的所有部分变暗。适用于所有网络浏览器，例如 `Google Chrome`、`Microsoft Edge` 等。
+### 3. [沉浸式翻译](https://immersivetranslate.com/)
 
-![](./archive/2023/assets/1695607160706.webp)
+沉浸式网页双语翻译扩展，免费使用，支持 Deepl/Google/有道/腾讯翻译等多个翻译服务，支持 Firefox/Chrome/油猴脚本，亦可在 iOS Safari 上使用。
 
-### 3. [YouTube-繁体自动翻译修正](https://chromewebstore.google.com/detail/youtube-繁体自动翻译修正/nghlhmhjdlbcgnmjffpeialapbcnajig)
+一款免费的，好用的，没有废话的，革命性的，饱受赞誉的，AI 驱动的双语网页翻译扩展，帮助你有效地打破信息差，在手机上也可以用！
 
-修正 YouTube 繁体中文自动翻译无法正确显示的错误。
+主要特性：
 
-字幕设定选单中的选项会在 YouTube 语言为中文（繁体）时进行更动，修改选项为「『修复』中文（繁体）」。若 YouTube 语言并非繁体，则不会添加「修复」标签，但修复字幕的功能仍然有效。
+-   沉浸式阅读外文网站
+-   强大的输入框翻译
+-   高效的文件翻译
+-   创新的鼠标悬停翻译
+-   深度定制优化主流网站
+-   全平台支持
+-   支持 10+ 种翻译服务
 
-![](./archive/2024/assets/0113-0119/1704888680945.webp)
+![](./archive/2023/assets/1692145937305.webp)
 
 ## 五、资料
 
-### 1. [CSPostgraduate-408](https://github.com/CodePanda66/CSPostgraduate-408)
+### 1. [qdleader](https://github.com/qdleader/qdleader)
 
-计算机考研 408 专业课资料及真题资源。
+关于前端面试 + 知识点的总结型资料库，包含 js、vue、react、node、git、element、typescript、ts、next 方面的内容。
 
-![](./archive/2023/assets/image.1iwdwecdljz4.webp)
+![](./archive/2024/assets/0210-0216/1705709724563.webp)
 
-### 2. [Awesome OpenClaw Tutorial](https://github.com/xianyu110/awesome-openclaw-tutorial)
+### 2. [开源的中文量化百科](https://github.com/LLMQuant/quant-wiki)
 
-从零开始打造你的 AI 工作助手：最全面的中文教程，涵盖安装、配置、实战案例和避坑指南。
+仓库致力于打造一个免费开放、持续更新的 量化金融（quantitative finance） 知识分享平台。在这里，可以学习量化交易的核心知识、常用模型、算法设计，以及交易中的实战策略。同时也准备了丰富的资料，包括因子模型、事件驱动策略、执行成本优化等内容，帮助快速掌握量化投资领域的核心技能，迈向专业化道路。
 
-![](./2026/assets/0214-0220/1773187875745-0feaa458-e2b8-4d6e-9139-b3fbf92eca43.webp)
+![](./archive/2025/assets/0215-0221/1739837514150-ddb8a4ae-1f62-402c-a522-4eb4d9df81e6.webp)
 
-### 3. [从 Docker 到 Kubernetes 进阶课程](https://github.com/cnych/kubernetes-learning)
+### 3. [提示工程指南](https://www.promptingguide.ai/zh)
 
-从 Docker 入门一步步迁移到 Kubernetes 的进阶课程。
+`ChatGPT` 的横空出世，造就了一种新的职业 - **人工智能提示工程师**。而如何学习相关知识就很重要了，此刻你肯定无比需要一份入门指南，指引你学习的方向。
 
-![](./archive/2024/assets/0203-0209/1705400950175.webp)
+而这个项目就提供了这样一份指南，介绍了大语言模型相关的论文研究、学习指南、模型、讲座、参考资料、大语言模型能力以及与其他与提示工程相关的工具。
+
+![](./archive/2023/assets/prompt-engineering-guide.png)
 
 ## ✍️ 说明
 
