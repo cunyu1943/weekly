@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 11 月 30 日
+# 每日推荐 · 2026 年 12 月 1 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,117 +28,109 @@ tag:
 
 ## 一、项目
 
-### 1. [ZDocs](https://github.com/ZeroDream-CN/ZDocs)
+### 1. [GPT4-Free](https://github.com/xtekky/gpt4free)
 
-一款基于 PHP 开发的轻量级文档系统，采用无后台设计，所有交互均在前台完成。
+提供免费的 `OpenAI` `GPT-4` `API`。
 
-![](./archive/2025/assets/0524-0530/1748218222808-69806eff-2821-4cbf-beb8-eb1ff521dcb3.webp)
+![](./archive/2023/assets/image.6rxmkyt5b3w0.webp)
 
-### 2. [spring cloud shop](https://github.com/SiGuiyang/spring-cloud-shop)
+### 2. [Spring Boot API Project Seed](https://github.com/lihengming/spring-boot-api-project-seed)
 
-`Spring Cloud` 版分布式电商项目，全力打造顶级多模块，高可用，高扩展电商项目。
+一个基于 Spring Boot & MyBatis 的种子项目，用于快速构建中小型 API、RESTful API 项目，该种子项目已经有过多个真实项目的实践，稳定、简单、快速，使我们摆脱那些重复劳动，专注于业务代码的编写，减少加班。下面是一个简单的使用演示，看如何基于本项目在短短几十秒钟内实现一套简单的 API，并运行提供服务。
 
-![](./archive/2024/assets/0316-0322/chrome_1710374180.webp)
+![](./archive/2024/assets/1207-1213/1733961977800-887ca8d7-6ea7-4612-ab8c-27feebbf3af9.webp)
 
-### 3. [小玄猪商城](https://gitee.com/jeffvon/xxzsource)
+### 3. [AgileBoot](https://github.com/valarchie/AgileBoot-Back-End)
 
-小玄猪商城是一套基于前后端分离的 B2B、B2C 商城系统，支持微信小程序、支付宝小程序、H5 商城、APP 商城。支持多商户入驻、适用于直播商城、社交电商、团购、拼团、秒杀、砍价、活动报名、客户管理、知识付费、积分商城、抽奖活动、会员卡、权益卡、成长值、预售、任务中心等场景。商城采用 TP6、VUE、element-vue-admin、uniapp 等技术栈，代码简洁，易于二次开发。
+规范易于二开的全栈基础快速开发脚手架。采用 `SpringBoot` + `Vue3` + `Typescript` + `Mybatis Plus` + `Redis` + 更面向对象的业务建模 + 面向生产的项目。
 
-![](./archive/2023/assets/1692576182234.webp)
+![](./archive/2023/assets/1694476838686.webp)
 
 ## 二、软件
 
-### 1. [网易爆米花](https://bmh.163.com/)
+### 1. [WorkShadow](https://github.com/FutureUniant/WorkShadow)
 
-聚合影片资源，智能识别影片信息，自动刮削封面海报，无需下载视频，流畅在线播放，跨平台跨设备同步，优雅打造私人影视库。
+一款本地优先的桌面工作日志应用。左侧管理你的日志，右侧用富文本编辑器记录日常的工作、决策、问题与线索。数据保存在你自己的电脑上；若需要 AI 能力（搜索、总结、问答、图片说明等），由你在设置中接入自己的模型服务。
 
-![](./archive/2025/assets/0111-0117/1736727937683-059252b0-d8c0-466b-a0c8-dc68fc0e2ea3.webp)
+![](./2026/assets/0613-0619/20260606084847563.webp)
 
-### 2. [树图](https://shutu.cn/)
+### 2. [Sumatra PDF Plus](https://github.com/dengxibo/sumatrapdf-plus)
 
-新一代 “AI 智能” 思维导图。上传文档，AI 一键总结归纳为导图；输入想法，AI 一键生成思维导图；海量导图模板与素材的应用、文件跨平台云同步、多人同时在线协作，助力学习、工作的效率提升。
+Windows 下的 PDF / 电子书阅读器，相比于 Sumatra PDF，针对中文 EPUB/MOBI、离线查词、主题与 PDF 智能暗黑模式等做了增强。
 
-![](./archive/2023/assets/1700180196054.webp)
+![](./2026/assets/1024-1030/20260806080607973.webp)
 
-### 3. [禅道](https://www.zentao.net/)
+### 3. [LunaTranslator](https://github.com/HIllya51/LunaTranslator)
 
-国产的开源项目管理软件，专注研发项目管理，内置需求管理、任务管理、bug 管理、缺陷管理、用例管理、计划发布等功能，实现了软件的完整生命周期管理。
+`Galgame` 翻译工具，支持剪贴板、`OCR`、`HOOK`，支持 40 余种翻译引擎。
 
-![](./archive/2024/assets/0127-0202/1704709657035.webp)
+![](./archive/2023/assets/1695706914976.webp)
 
 ## 三、网站
 
-### 1. [ISQQW](https://www.isqqw.com/)
+### 1. [中国卷烟博物馆](https://www.ciggies.app)
 
-一个 ECharts 图表集，ECharts demo 集，Echarts gallery 社区。同时，在这里还可以分享你的可视化作品。
+一个香烟图鉴收藏类网站，仅收录展示国内外各类香烟图文参数。
 
-![](./archive/2023/assets/1690768631894.webp)
+![](./2026/assets/0725-0731/20260628212217787.webp)
 
-### 2. [Isocons](https://www.isocons.app)
+### 2. [Bracelet Book](https://www.braceletbook.com)
 
-3D 等角图标库，提供了高质量的图标素材，设计师必备。
+一个专为友谊手环和手工编绳爱好者打造的学习分享平台。提供了多种图案设计、详细教程以及社区作品展示。从入门基础到进阶技巧，全部免费开放。
 
-![](./archive/2025/assets/1220-1226/1766447813585-d76ff076-191a-4631-8f26-dc6870151fd4.webp)
+![](./archive/2025/assets/0823-0829/1754405312079-4c49d218-de2d-4b6a-8698-4c7c0c3f77c9.webp)
 
-### 3. [古籍文献知识图谱网](https://cnkgraph.com)
+### 3. [猫啃网](https://www.maoken.com)
 
-一个专业级的古典文学研究数字化平台，适合文学研究者、历史学者、古籍爱好者进行学术研究和数据挖掘。平台通过知识图谱技术将分散的古典文献信息进行结构化整合，提供了传统纸质研究难以实现的时空可视化分析能力。建议用户根据具体研究需求选择相应功能模块，如需要时空分析可使用编年地图，需要文本分析可使用自动笺注和用典分析工具。
+最新最全的无版权可免费商用中文字体下载网站，致力于与大家分享无版权问题的免费商用字体信息。
 
-![](./2026/assets/0411-0417/d0f7ada93fde44b9a94a0637eeaec5e2.png)
+![](./archive/2025/assets/0816-0822/1754402171308-6ad77d6d-09b3-405d-8aea-ff097e0e475e.webp)
 
 ## 四、插件
 
-### 1. [Google 艺术与文化](https://chromewebstore.google.com/detail/google-艺术与文化/akimgimeeoiognljlfchpbkpfbmeapkh)
+### 1. [浮图秀](https://chromewebstore.google.com/detail/浮图秀/mgpdnhlllbpncjpgokgfogidhoegebod)
 
-在浏览器标签页中欣赏谷歌艺术与文化项目中“艺术”下的佳作。
+一款帮助用户快速查看页面中缩略图对应“大图”的浏览器插件。对于所支持的网站，用户鼠标悬停在缩略图时即可看到相应的高分辨率图片。目前支持的网站包括京东、天猫、淘宝、知乎、微博等 140 余个网站/域名并在不断扩展中。
 
-![](./archive/2025/assets/0222-0228/1740441943325-2ebfa4e3-3c3f-4338-a80f-982f80b42684.webp)
+![](./archive/2023/assets/1702857917761.webp)
 
-### 2. [飞书剪存](https://chromewebstore.google.com/detail/飞书剪存/mofcmpgnbnnlcdkfchnggdilcelpgegn)
+### 2. [歪脖子新标签页](https://chromewebstore.google.com/detail/ackimleclkemolnfcfajficenpbnaiba)
 
-使用飞书剪存将网页正文一键保存到飞书云文档，告别手动复制粘贴。同时支持智能去除网页广告，告别无用干扰信息。
+一款可以预防颈椎病的新标签页扩展。具有如下功能：
 
-![](./archive/2025/assets/0315-0321/1742384442627-bc738537-65f7-4c12-8a0b-b06c87b15337.webp)
+- 活动脖子，预防颈椎病
+- 三种模式支持，强度自己选择
+- 休息日指南，快速知晓下一个休息日
+- 当季蔬果提示，健康饮食每一天
+- 历史上的今天，回顾历史长河
 
-### 3. [沉浸式翻译](https://immersivetranslate.com/)
+![](./archive/2024/assets/0622-0628/1719273710494-75e48b03-abe5-467a-8b73-c59a0d6475c3.webp)
 
-沉浸式网页双语翻译扩展，免费使用，支持 Deepl/Google/有道/腾讯翻译等多个翻译服务，支持 Firefox/Chrome/油猴脚本，亦可在 iOS Safari 上使用。
+### 3. [翻译侠](https://chromewebstore.google.com/detail/翻译侠（translate-man）/fapgabkkfcaejckbfmfcdgnfefbmlion)
 
-一款免费的，好用的，没有废话的，革命性的，饱受赞誉的，AI 驱动的双语网页翻译扩展，帮助你有效地打破信息差，在手机上也可以用！
+支持划词翻译，即指即译，自动识别语言，支持上百种语言，专为国内用户优化，采用谷歌翻译接口，人性化界面。
 
-主要特性：
-
--   沉浸式阅读外文网站
--   强大的输入框翻译
--   高效的文件翻译
--   创新的鼠标悬停翻译
--   深度定制优化主流网站
--   全平台支持
--   支持 10+ 种翻译服务
-
-![](./archive/2023/assets/1692145937305.webp)
+![](./archive/2024/assets/0302-0308/20240226-1708936338.webp)
 
 ## 五、资料
 
-### 1. [qdleader](https://github.com/qdleader/qdleader)
+### 1. [1000 个中国独立开发者项目汇总](https://github.com/XiaomingX/1000-chinese-independent-developer-plus)
 
-关于前端面试 + 知识点的总结型资料库，包含 js、vue、react、node、git、element、typescript、ts、next 方面的内容。
+中国独立开发者项目列表，分享大家都在做什么。
 
-![](./archive/2024/assets/0210-0216/1705709724563.webp)
+![](./archive/2025/assets/0531-0606/1748995407157-8b0351f3-290c-4e38-8980-5b9fd8e716e7.webp)
 
-### 2. [开源的中文量化百科](https://github.com/LLMQuant/quant-wiki)
+### 2. [Web](https://github.com/qianguyihao/Web)
 
-仓库致力于打造一个免费开放、持续更新的 量化金融（quantitative finance） 知识分享平台。在这里，可以学习量化交易的核心知识、常用模型、算法设计，以及交易中的实战策略。同时也准备了丰富的资料，包括因子模型、事件驱动策略、执行成本优化等内容，帮助快速掌握量化投资领域的核心技能，迈向专业化道路。
+千古前端图文教程，超详细的前端入门到进阶知识库。从零开始学前端，做一名精致优雅的前端工程师。
 
-![](./archive/2025/assets/0215-0221/1739837514150-ddb8a4ae-1f62-402c-a522-4eb4d9df81e6.webp)
+![](./archive/2023/assets/1693268832733.webp)
 
-### 3. [提示工程指南](https://www.promptingguide.ai/zh)
+### 3. [Docker Curriculum](https://github.com/prakhar1989/docker-curriculum)
 
-`ChatGPT` 的横空出世，造就了一种新的职业 - **人工智能提示工程师**。而如何学习相关知识就很重要了，此刻你肯定无比需要一份入门指南，指引你学习的方向。
+面向零基础新手、全程实操驱动的 Docker 完整教程，从容器基础、Dockerfile、多容器 Compose，到基于 AWS 云端部署 Web 与分布式应用，手把手带你掌握容器化全流程。
 
-而这个项目就提供了这样一份指南，介绍了大语言模型相关的论文研究、学习指南、模型、讲座、参考资料、大语言模型能力以及与其他与提示工程相关的工具。
-
-![](./archive/2023/assets/prompt-engineering-guide.png)
+![](./2026/assets/0815-0821/20260811113539031.webp)
 
 ## ✍️ 说明
 
