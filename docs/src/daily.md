@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 1 日
+# 每日推荐 · 2026 年 12 月 2 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,109 +28,114 @@ tag:
 
 ## 一、项目
 
-### 1. [GPT4-Free](https://github.com/xtekky/gpt4free)
+### 1. [AI System](https://github.com/chenzomi12/AISystem)
 
-提供免费的 `OpenAI` `GPT-4` `API`。
+主要指 AI 系统，包括 AI 芯片、AI 编译器、AI 推理和训练框架等 AI 全栈底层技术。
 
-![](./archive/2023/assets/image.6rxmkyt5b3w0.webp)
+项目旨在跟大家一起探讨和学习人工智能、深度学习的系统设计，而整个系统是围绕着 ZOMI 在工作当中所积累、梳理、构建 AI 系统全栈的内容。希望跟所有关注 AI 开源项目的好朋友一起探讨研究，共同促进学习讨论。
 
-### 2. [Spring Boot API Project Seed](https://github.com/lihengming/spring-boot-api-project-seed)
 
-一个基于 Spring Boot & MyBatis 的种子项目，用于快速构建中小型 API、RESTful API 项目，该种子项目已经有过多个真实项目的实践，稳定、简单、快速，使我们摆脱那些重复劳动，专注于业务代码的编写，减少加班。下面是一个简单的使用演示，看如何基于本项目在短短几十秒钟内实现一套简单的 API，并运行提供服务。
 
-![](./archive/2024/assets/1207-1213/1733961977800-887ca8d7-6ea7-4612-ab8c-27feebbf3af9.webp)
+![](./archive/2024/assets/0413-0419/1713225510525-daa75542-e12b-493c-92cd-8bb70945cfe9.webp)
 
-### 3. [AgileBoot](https://github.com/valarchie/AgileBoot-Back-End)
+### 2. [knife4j](https://gitee.com/xiaoym/knife4j)
 
-规范易于二开的全栈基础快速开发脚手架。采用 `SpringBoot` + `Vue3` + `Typescript` + `Mybatis Plus` + `Redis` + 更面向对象的业务建模 + 面向生产的项目。
+为 `Java` `MVC` 框架集成 `Swagger` 生成 `Api` 文档的增强解决方案，前身是 `swagger-bootstrap-ui`，取名 `knife4j` 是希望她能像一把匕首一样小巧，轻量，并且功能强悍！主要提供如下功能：
 
-![](./archive/2023/assets/1694476838686.webp)
+-   前后端 `Java` 代码以及前端 `UI` 模块进行分离,在微服务架构下使用更加灵活
+-   提供专注于 `Swagger` 的增强解决方案,不同于只是改善增强前端 `UI` 部分
+-   提供更多灵活的中间件方案\工具
+
+![](./archive/2023/assets/1694517818971.webp)
+
+### 3. [Anchor](https://github.com/zhfahim/anchor)
+
+一个离线优先、支持自托管的跨端笔记应用仓库，主打隐私性、速度、简洁性和可靠性，覆盖网页端与移动端，核心特点是笔记本地存储、离线可编辑，联网时自动跨设备同步。
+
+![](./2026/assets/0131-0206/1769425473393-01c985d7-9244-423e-9fa8-ea7c341c3f25.webp)
 
 ## 二、软件
 
-### 1. [WorkShadow](https://github.com/FutureUniant/WorkShadow)
+### 1. [Papr](https://github.com/l0ng-ai/papr)
 
-一款本地优先的桌面工作日志应用。左侧管理你的日志，右侧用富文本编辑器记录日常的工作、决策、问题与线索。数据保存在你自己的电脑上；若需要 AI 能力（搜索、总结、问答、图片说明等），由你在设置中接入自己的模型服务。
+一个本地优先的桌面 RSS 阅读器。所有订阅和阅读记录都保存在本地的一个 SQLite 文件里，无需账号，也不会上传云端。支持 OPML、全文抓取、FreshRSS 同步，以及可选的 AI 摘要。
 
-![](./2026/assets/0613-0619/20260606084847563.webp)
+![](./2026/assets/0718-0724/1781493990.webp)
 
-### 2. [Sumatra PDF Plus](https://github.com/dengxibo/sumatrapdf-plus)
+### 2. [EXCEL 必备工具箱](https://www.ahzll.top/)
 
-Windows 下的 PDF / 电子书阅读器，相比于 Sumatra PDF，针对中文 EPUB/MOBI、离线查词、主题与 PDF 智能暗黑模式等做了增强。
+最方便实用的 EXCEL 必备工具，自带免费多标签的 EXCEL 工具箱，同时支持 32 位及 64 位 office 和 WPS，新版现已接入 DeepSeek 功能，轻松实现表格的一键智能自动化处理。
 
-![](./2026/assets/1024-1030/20260806080607973.webp)
+![](./archive/2025/assets/0607-0613/1749206153667-a43e4461-d303-40a1-b9bf-4aa571ba4498.webp)
 
-### 3. [LunaTranslator](https://github.com/HIllya51/LunaTranslator)
+### 3. [开发速查](https://github.com/jqknono/reference-harmony)
 
-`Galgame` 翻译工具，支持剪贴板、`OCR`、`HOOK`，支持 40 余种翻译引擎。
+一个将上游「速查表 / 备忘清单」Markdown 预处理为离线卡片数据，并在 HarmonyOS 上以更适合手机阅读的方式展示的应用。
 
-![](./archive/2023/assets/1695706914976.webp)
+![](./2026/assets/0110-0116/1768263450029-faf171b7-a41b-4a94-a4b8-e4315645ed43.webp)
 
 ## 三、网站
 
-### 1. [中国卷烟博物馆](https://www.ciggies.app)
+### 1. [ColorDrop](https://colordrop.io/)
 
-一个香烟图鉴收藏类网站，仅收录展示国内外各类香烟图文参数。
+和 `Color Hunt` 类似的一个网站，只需要点击配色就会显示各个颜色的色值，但不同于 `Color Hunt` 的是，它不支持用户自己上传配色方案。
 
-![](./2026/assets/0725-0731/20260628212217787.webp)
+![](./archive/2023/assets/image.34vmjejwqkc0.webp)
 
-### 2. [Bracelet Book](https://www.braceletbook.com)
+### 2. [PPT 汇](https://www.ppthui.com/)
 
-一个专为友谊手环和手工编绳爱好者打造的学习分享平台。提供了多种图案设计、详细教程以及社区作品展示。从入门基础到进阶技巧，全部免费开放。
+`PPT` 模板网提供高品质 `PPT` 模板、`PPT` 背景、`PPT` 素材、`PPT` 课件等精美 `PPT` 模板免费下载资源。无需注册，完全免费，直接 `PPT` 模板免费下载。带来快速、高效、便捷的下载体验。
 
-![](./archive/2025/assets/0823-0829/1754405312079-4c49d218-de2d-4b6a-8698-4c7c0c3f77c9.webp)
+![](./archive/2023/assets/1693958907803.webp)
 
-### 3. [猫啃网](https://www.maoken.com)
+### 3. [AsPoem](https://aspoem.com/zh-Hans)
 
-最新最全的无版权可免费商用中文字体下载网站，致力于与大家分享无版权问题的免费商用字体信息。
+现代化的中国诗词学习网站，提供全站搜索、拼音标注、注释和白话文翻译等功能。无论您对唐诗宋词感兴趣还是想深入学习，都是您的理想选择，从这里开始您的诗歌之旅！
 
-![](./archive/2025/assets/0816-0822/1754402171308-6ad77d6d-09b3-405d-8aea-ff097e0e475e.webp)
+![](./archive/2024/assets/0330-0405/chrome_1710287619.webp)
 
 ## 四、插件
 
-### 1. [浮图秀](https://chromewebstore.google.com/detail/浮图秀/mgpdnhlllbpncjpgokgfogidhoegebod)
+### 1. [Super Dark Mode](https://chromewebstore.google.com/detail/super-dark-mode/nlgphodeccebbcnkgmokeegopgpnjfkc)
 
-一款帮助用户快速查看页面中缩略图对应“大图”的浏览器插件。对于所支持的网站，用户鼠标悬停在缩略图时即可看到相应的高分辨率图片。目前支持的网站包括京东、天猫、淘宝、知乎、微博等 140 余个网站/域名并在不断扩展中。
+支持给任意网站切换黑暗模式，有助于节省电量，降低眼睛压力。不过对于以下页面暂不支持：
 
-![](./archive/2023/assets/1702857917761.webp)
+- 新标签页
+- Chrome 商店页面
 
-### 2. [歪脖子新标签页](https://chromewebstore.google.com/detail/ackimleclkemolnfcfajficenpbnaiba)
+![](./archive/2024/assets/0203-0209/1705729680958.webp)
 
-一款可以预防颈椎病的新标签页扩展。具有如下功能：
+### 2. [Web Maker](https://chromewebstore.google.com/detail/web-maker/lkfkkhfhhdkiemehlpkgjeojomhpccnh)
 
-- 活动脖子，预防颈椎病
-- 三种模式支持，强度自己选择
-- 休息日指南，快速知晓下一个休息日
-- 当季蔬果提示，健康饮食每一天
-- 历史上的今天，回顾历史长河
+专业且易用的网页开发编辑 & 预览插件，支持讲浏览器选项卡转换为 Web 编译器，支持离线工作、内置工作台，能实时保持并加载你的修改。
 
-![](./archive/2024/assets/0622-0628/1719273710494-75e48b03-abe5-467a-8b73-c59a0d6475c3.webp)
+![](./archive/2024/assets/0615-0621/1718437906805-07fc225d-6550-4a1c-a752-f1761c294e95.webp)
 
-### 3. [翻译侠](https://chromewebstore.google.com/detail/翻译侠（translate-man）/fapgabkkfcaejckbfmfcdgnfefbmlion)
+### 3. [Material You NewTab](https://chromewebstore.google.com/detail/material-you-newtab/glloabhodjfmeoccmdngmhkpmdlakfbn)
 
-支持划词翻译，即指即译，自动识别语言，支持上百种语言，专为国内用户优化，采用谷歌翻译接口，人性化界面。
+一款受 Google 的 Material 设计语言启发的新标签页浏览器插件，注重简约和实用，拒绝花里胡哨。为用户提供了一个清新美观的浏览器新标签页，支持多种主题和实用工具。
 
-![](./archive/2024/assets/0302-0308/20240226-1708936338.webp)
+![](./archive/2024/assets/1130-1206/1733270539152-e82fd741-475a-4bb6-bd91-cba6addc416c.webp)
 
 ## 五、资料
 
-### 1. [1000 个中国独立开发者项目汇总](https://github.com/XiaomingX/1000-chinese-independent-developer-plus)
+### 1. [前端开发博客](https://github.com/kujian/frontendDaily)
 
-中国独立开发者项目列表，分享大家都在做什么。
+前端开发博客，分享互联网最精彩的前端技术。
 
-![](./archive/2025/assets/0531-0606/1748995407157-8b0351f3-290c-4e38-8980-5b9fd8e716e7.webp)
+![](./archive/2025/assets/0412-0418/1744675484116-7059c9db-76f8-46d9-9ecb-c6f70878b1c9.webp)
 
-### 2. [Web](https://github.com/qianguyihao/Web)
+### 2. [Cmake 中文实战教程](https://github.com/BrightXiaoHan/CMakeTutorial)
 
-千古前端图文教程，超详细的前端入门到进阶知识库。从零开始学前端，做一名精致优雅的前端工程师。
+项目以代码讲用法，旨在帮助初学者学习 CMake 的基本用法，也会结合实际开发经验将最核心最常用的用法使用实际的代码案例进行讲解。
 
-![](./archive/2023/assets/1693268832733.webp)
+![](./archive/2024/assets/1019-1025/1729685692068-188e38bf-5757-49b0-95be-cf315a620f56.webp)
 
-### 3. [Docker Curriculum](https://github.com/prakhar1989/docker-curriculum)
+### 3. [中文文案排版指北](https://github.com/sparanoid/chinese-copywriting-guidelines)
 
-面向零基础新手、全程实操驱动的 Docker 完整教程，从容器基础、Dockerfile、多容器 Compose，到基于 AWS 云端部署 Web 与分布式应用，手把手带你掌握容器化全流程。
+统一中文文案、排版的相关用法，降低团队成员之间的沟通成本，增强网站气质。
 
-![](./2026/assets/0815-0821/20260811113539031.webp)
+![](./archive/2025/assets/1018-1024/1761177469047-c30b9964-872d-4117-b9ef-b9359233af6e.webp)
 
 ## ✍️ 说明
 
