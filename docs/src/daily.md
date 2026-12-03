@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 2 日
+# 每日推荐 · 2026 年 12 月 3 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,114 +28,117 @@ tag:
 
 ## 一、项目
 
-### 1. [AI System](https://github.com/chenzomi12/AISystem)
+### 1. [send](https://github.com/bitiful/send)
 
-主要指 AI 系统，包括 AI 芯片、AI 编译器、AI 推理和训练框架等 AI 全栈底层技术。
+基于 Bitiful S4 对象存储的 “Simul-Transfer（即传即下）” 技术实现的大文件实时多人分享，可以当作是 Wetransfer 或奶牛快传的开源替代品。
 
-项目旨在跟大家一起探讨和学习人工智能、深度学习的系统设计，而整个系统是围绕着 ZOMI 在工作当中所积累、梳理、构建 AI 系统全栈的内容。希望跟所有关注 AI 开源项目的好朋友一起探讨研究，共同促进学习讨论。
+![](./archive/2024/assets/0615-0621/1718437061909-bf9e6ab1-b4df-40c8-a5bc-069a99e0a263.webp)
 
+### 2. [Web Chat](https://github.com/Jazee6/web-chat)
 
+基于 Cloudflare 生态构建的实时 Web 聊天与通话应用。采用 Monorepo 架构，集成 WebRTC 通话、Durable Objects 状态管理与 D1 数据库，提供低延迟、高可用的 Serverless 聊天体验。
 
-![](./archive/2024/assets/0413-0419/1713225510525-daa75542-e12b-493c-92cd-8bb70945cfe9.webp)
+![](./2026/assets/0627-0703/1782432460.webp)
 
-### 2. [knife4j](https://gitee.com/xiaoym/knife4j)
+### 3. [An Otter Wiki](https://github.com/redimp/otterwiki)
 
-为 `Java` `MVC` 框架集成 `Swagger` 生成 `Api` 文档的增强解决方案，前身是 `swagger-bootstrap-ui`，取名 `knife4j` 是希望她能像一把匕首一样小巧，轻量，并且功能强悍！主要提供如下功能：
+一款基于 Python、采用 Flask 微框架开发的协作式维基内容管理工具，以 Git 仓库存储并记录全部内容修改记录，使用 Markdown 标记语言，搭配 Halfmoon CSS 框架、CodeMirror 编辑器与免费 Font Awesome 图标库搭建而成。
 
--   前后端 `Java` 代码以及前端 `UI` 模块进行分离,在微服务架构下使用更加灵活
--   提供专注于 `Swagger` 的增强解决方案,不同于只是改善增强前端 `UI` 部分
--   提供更多灵活的中间件方案\工具
-
-![](./archive/2023/assets/1694517818971.webp)
-
-### 3. [Anchor](https://github.com/zhfahim/anchor)
-
-一个离线优先、支持自托管的跨端笔记应用仓库，主打隐私性、速度、简洁性和可靠性，覆盖网页端与移动端，核心特点是笔记本地存储、离线可编辑，联网时自动跨设备同步。
-
-![](./2026/assets/0131-0206/1769425473393-01c985d7-9244-423e-9fa8-ea7c341c3f25.webp)
+![](./2026/assets/0711-0717/20260705211413964.webp)
 
 ## 二、软件
 
-### 1. [Papr](https://github.com/l0ng-ai/papr)
+### 1. [OfferStar AI](https://www.offerstar.cn)
 
-一个本地优先的桌面 RSS 阅读器。所有订阅和阅读记录都保存在本地的一个 SQLite 文件里，无需账号，也不会上传云端。支持 OPML、全文抓取、FreshRSS 同步，以及可选的 AI 摘要。
+AI 时代面试笔试助手，秒杀八股文、手撕算法题、测评题，这些通通搞定！面试笔试都能用，真的很无敌。
 
-![](./2026/assets/0718-0724/1781493990.webp)
+![](./archive/2025/assets/0906-0912/1756558252009-8190e7c2-7280-4122-b539-c3205424fb80.webp)
 
-### 2. [EXCEL 必备工具箱](https://www.ahzll.top/)
+### 2. [Ditto](https://ditto-cp.sourceforge.io/)
 
-最方便实用的 EXCEL 必备工具，自带免费多标签的 EXCEL 工具箱，同时支持 32 位及 64 位 office 和 WPS，新版现已接入 DeepSeek 功能，轻松实现表格的一键智能自动化处理。
+一款开源、免费、强大的剪贴板增强工具，可以将复制过的所有内容（HTML、文本、图像等）保存起来，供后续使用。
 
-![](./archive/2025/assets/0607-0613/1749206153667-a43e4461-d303-40a1-b9bf-4aa571ba4498.webp)
+![](./archive/2024/assets/0921-0927/1727136978660-12b9034b-a4a6-43d9-a731-df2c12d6889b.webp)
 
-### 3. [开发速查](https://github.com/jqknono/reference-harmony)
+### 3. [文件蜈蚣](https://www.filecxx.com/)
 
-一个将上游「速查表 / 备忘清单」Markdown 预处理为离线卡片数据，并在 HarmonyOS 上以更适合手机阅读的方式展示的应用。
+一个全能网络文件上传 / 下载器，BitTorrent 客户端，WebDAV 客户端，FTP 客户端，和 SSH 客户端。
 
-![](./2026/assets/0110-0116/1768263450029-faf171b7-a41b-4a94-a4b8-e4315645ed43.webp)
+它快速，可定制，用户友好，多协议支持，同时也包含了很多有用的辅助工具如: HTTP 请求器，文件合并工具，编码 / 解码工具等。
+
+和网页浏览器进行集成，你可以从网页上下载音频和视频，甚至是加密视频。
+
+![](./archive/2024/assets/1130-1206/1733137920364-10481cf9-90ef-4def-9149-1a8b145f5610.webp)
 
 ## 三、网站
 
-### 1. [ColorDrop](https://colordrop.io/)
+### 1. [高校名录数据可视化](https://uni.utities.online)
 
-和 `Color Hunt` 类似的一个网站，只需要点击配色就会显示各个颜色的色值，但不同于 `Color Hunt` 的是，它不支持用户自己上传配色方案。
+探索中国顶尖大学的官方数据源。提供交互式的高校省份分布地图、多维度的办学数据统计分析，以及为高考毕业生打造的零代码个性化蹭饭图（毕业去向图）生成工具。
 
-![](./archive/2023/assets/image.34vmjejwqkc0.webp)
+![](./2026/assets/0627-0703/20260628205949806.webp)
 
-### 2. [PPT 汇](https://www.ppthui.com/)
+### 2. [西部落](https://www.xibuluo.com/)
 
-`PPT` 模板网提供高品质 `PPT` 模板、`PPT` 背景、`PPT` 素材、`PPT` 课件等精美 `PPT` 模板免费下载资源。无需注册，完全免费，直接 `PPT` 模板免费下载。带来快速、高效、便捷的下载体验。
+西部落软件搜索平台通过收录各类优质的软件下载网站索引，让用户快速找到对的软件的同时，也让用户告别流氓全家桶软件和捆绑安装广告软件的困扰。
 
-![](./archive/2023/assets/1693958907803.webp)
+![](./archive/2023/assets/1700526083607.webp)
 
-### 3. [AsPoem](https://aspoem.com/zh-Hans)
+### 3. [编程字体](https://www.codingfont.com/)
 
-现代化的中国诗词学习网站，提供全站搜索、拼音标注、注释和白话文翻译等功能。无论您对唐诗宋词感兴趣还是想深入学习，都是您的理想选择，从这里开始您的诗歌之旅！
+这里汇集了超多编程字体，快来寻找适合自己的字体吧。
 
-![](./archive/2024/assets/0330-0405/chrome_1710287619.webp)
+![](./archive/2024/assets/0427-0503/1714200136072-edb94d99-3f46-4a58-a6da-3c98c7829360.png)
 
 ## 四、插件
 
-### 1. [Super Dark Mode](https://chromewebstore.google.com/detail/super-dark-mode/nlgphodeccebbcnkgmokeegopgpnjfkc)
+### 1. [Adblock Plus](https://chromewebstore.google.com/detail/adblock-plus-免费的广告拦截器/cfhdojbkjhnklbpkdaibdccddilifddb)
 
-支持给任意网站切换黑暗模式，有助于节省电量，降低眼睛压力。不过对于以下页面暂不支持：
+阻止 `YouTube™` 广告、弹出窗口并抵御恶意软件！
 
-- 新标签页
-- Chrome 商店页面
+享受没有恼人广告的网络世界，插件会屏蔽以下内容
 
-![](./archive/2024/assets/0203-0209/1705729680958.webp)
+-   横幅 
+-   `YouTube` 视频广告
+-   `Facebook` 广告
+-   弹出窗口
+-   所有其他显眼的广告
 
-### 2. [Web Maker](https://chromewebstore.google.com/detail/web-maker/lkfkkhfhhdkiemehlpkgjeojomhpccnh)
+![](./archive/2023/assets/1694563749220.webp)
 
-专业且易用的网页开发编辑 & 预览插件，支持讲浏览器选项卡转换为 Web 编译器，支持离线工作、内置工作台，能实时保持并加载你的修改。
+### 2. [QR 码生成与识别](https://chromewebstore.google.com/detail/qr码生成与识别/cbimgpnbgalffiohilfglgkkhpegpjlo)
 
-![](./archive/2024/assets/0615-0621/1718437906805-07fc225d-6550-4a1c-a752-f1761c294e95.webp)
+轻松为网址、链接、文本生成 `QR` 码，同时支持右键菜单、本地文件和摄像头扫码。
 
-### 3. [Material You NewTab](https://chromewebstore.google.com/detail/material-you-newtab/glloabhodjfmeoccmdngmhkpmdlakfbn)
+核心功能：生成与识别 `QR` 码。所有功能完全在浏览器本地执行，扩展不会将任何数据发送到服务器，不收集任何信息。
 
-一款受 Google 的 Material 设计语言启发的新标签页浏览器插件，注重简约和实用，拒绝花里胡哨。为用户提供了一个清新美观的浏览器新标签页，支持多种主题和实用工具。
+![](./archive/2023/assets/1701172218653.webp)
 
-![](./archive/2024/assets/1130-1206/1733270539152-e82fd741-475a-4bb6-bd91-cba6addc416c.webp)
+### 3. [AirTranslate](https://github.com/himomohi/AirTranslate)
+
+适用于 macOS 的实时系统音频转写与翻译应用，可以捕获 Mac 正在播放的音频，实时转写并翻译，也可以通过悬浮字幕窗口显示结果。它适用于会议、课程、视频、采访和直播等场景，避免通过外部麦克风转录造成的麻烦和音质损失。
+
+![](./2026/assets/0516-0522/1779235521187.webp)
 
 ## 五、资料
 
-### 1. [前端开发博客](https://github.com/kujian/frontendDaily)
+### 1. [考研数学 2 Obsidian 笔记本](https://github.com/BlandAlpha/obsidian_math)
 
-前端开发博客，分享互联网最精彩的前端技术。
+基于考研数学 2025 张宇基础 30 讲总结而出的笔记，适合考研学习的朋友。
 
-![](./archive/2025/assets/0412-0418/1744675484116-7059c9db-76f8-46d9-9ecb-c6f70878b1c9.webp)
+![](./2026/assets/0704-0710/20260708081720800.webp)
 
-### 2. [Cmake 中文实战教程](https://github.com/BrightXiaoHan/CMakeTutorial)
+### 2. [DeepLearning Tutorial](https://github.com/Mikoto10032/DeepLearning)
 
-项目以代码讲用法，旨在帮助初学者学习 CMake 的基本用法，也会结合实际开发经验将最核心最常用的用法使用实际的代码案例进行讲解。
+深度学习入门教程，优秀文章。完备的 AI 学习路线，最详细的中英文资源整理。
 
-![](./archive/2024/assets/1019-1025/1729685692068-188e38bf-5757-49b0-95be-cf315a620f56.webp)
+![](./archive/2025/assets/1206-1212/1765325166426-4f6ec4e1-838b-4a8e-b90c-7b0eee22fb54.webp)
 
-### 3. [中文文案排版指北](https://github.com/sparanoid/chinese-copywriting-guidelines)
+### 3. [Awesome OpenClaw Tutorial](https://github.com/xianyu110/awesome-openclaw-tutorial)
 
-统一中文文案、排版的相关用法，降低团队成员之间的沟通成本，增强网站气质。
+从零开始打造你的 AI 工作助手：最全面的中文教程，涵盖安装、配置、实战案例和避坑指南。
 
-![](./archive/2025/assets/1018-1024/1761177469047-c30b9964-872d-4117-b9ef-b9359233af6e.webp)
+![](./2026/assets/0214-0220/1773187875745-0feaa458-e2b8-4d6e-9139-b3fbf92eca43.webp)
 
 ## ✍️ 说明
 
