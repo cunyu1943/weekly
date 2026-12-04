@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 3 日
+# 每日推荐 · 2026 年 12 月 4 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,117 +28,120 @@ tag:
 
 ## 一、项目
 
-### 1. [send](https://github.com/bitiful/send)
+### 1. [hsweb4](https://github.com/hs-web/hsweb-framework)
 
-基于 Bitiful S4 对象存储的 “Simul-Transfer（即传即下）” 技术实现的大文件实时多人分享，可以当作是 Wetransfer 或奶牛快传的开源替代品。
+一个基于 spring-boot 2.x 开发，首个使用全响应式编程的企业级后台管理系统基础项目。
 
-![](./archive/2024/assets/0615-0621/1718437061909-bf9e6ab1-b4df-40c8-a5bc-069a99e0a263.webp)
+![](./archive/2024/assets/0601-0607/1717589096980-06af5890-e8cd-424a-9d88-61e9096863ef.webp)
 
-### 2. [Web Chat](https://github.com/Jazee6/web-chat)
+### 2. [Video2PPT](https://github.com/Wangxs404/video2ppt)
 
-基于 Cloudflare 生态构建的实时 Web 聊天与通话应用。采用 Monorepo 架构，集成 WebRTC 通话、Durable Objects 状态管理与 D1 数据库，提供低延迟、高可用的 Serverless 聊天体验。
+一个免费的、注重隐私的在线工具，可以将任意来源的视频转换为PPT演示文稿。从本地视频文件、在线视频链接或实时录屏中提取关键信息，生成精美的PPT文档。
 
-![](./2026/assets/0627-0703/1782432460.webp)
+![](./archive/2025/assets/0809-0815/1754318496174-0c33c118-38c0-4c06-ae9e-7f90a877d951.webp)
 
-### 3. [An Otter Wiki](https://github.com/redimp/otterwiki)
+### 3. [DOCX Editor](https://github.com/eigenpal/docx-editor)
 
-一款基于 Python、采用 Flask 微框架开发的协作式维基内容管理工具，以 Git 仓库存储并记录全部内容修改记录，使用 Markdown 标记语言，搭配 Halfmoon CSS 框架、CodeMirror 编辑器与免费 Font Awesome 图标库搭建而成。
+一款跨 React/Vue/Nuxt 多框架、基于 OOXML 的开源可视化 docx 在线编辑器，支持修订追踪、协同编辑和 AI 接入，内核解耦易二次开发。
 
-![](./2026/assets/0711-0717/20260705211413964.webp)
+![](./2026/assets/0606-0612/1780358836073.webp)
 
 ## 二、软件
 
-### 1. [OfferStar AI](https://www.offerstar.cn)
+### 1. [Geek Uninstaller](https://geekuninstaller.com/)
 
-AI 时代面试笔试助手，秒杀八股文、手撕算法题、测评题，这些通通搞定！面试笔试都能用，真的很无敌。
+是一款 100% 免费且高效、快速、小而便携电脑清理卸载软件，易于使用的用户界面，执行深度和快速扫描并删除所有残留信息。保持你的电脑干净！支持卸载 `Windows` 8/8.1/10 上的 `Windows` 应用商店应用。
 
-![](./archive/2025/assets/0906-0912/1756558252009-8190e7c2-7280-4122-b539-c3205424fb80.webp)
+![](./archive/2023/assets/1694389024194.webp)
 
-### 2. [Ditto](https://ditto-cp.sourceforge.io/)
+### 2. [NoteGen](https://github.com/codexu/note-gen)
 
-一款开源、免费、强大的剪贴板增强工具，可以将复制过的所有内容（HTML、文本、图像等）保存起来，供后续使用。
+一款跨平台的 Markdown AI Agent 笔记软件，致力于使用 AI 建立记录和写作的桥梁。
 
-![](./archive/2024/assets/0921-0927/1727136978660-12b9034b-a4a6-43d9-a731-df2c12d6889b.webp)
+![](./2026/assets/0711-0717/1781052603.webp)
 
-### 3. [文件蜈蚣](https://www.filecxx.com/)
+### 3. [标记狮](https://www.marklion.cn)
 
-一个全能网络文件上传 / 下载器，BitTorrent 客户端，WebDAV 客户端，FTP 客户端，和 SSH 客户端。
+支持私有云部署的 UI 设计一站式协作平台，支持生成 Figma、Sketch、Adobe xd 自动标注切图,支持源文件版本管理，支持免费多端多设备实时预览设计稿，标记狮一键私有云部署在企业自有局域网或公有云服务器，让 UI 设计与开发更轻松高效地协作。
 
-它快速，可定制，用户友好，多协议支持，同时也包含了很多有用的辅助工具如: HTTP 请求器，文件合并工具，编码 / 解码工具等。
-
-和网页浏览器进行集成，你可以从网页上下载音频和视频，甚至是加密视频。
-
-![](./archive/2024/assets/1130-1206/1733137920364-10481cf9-90ef-4def-9149-1a8b145f5610.webp)
+![](./archive/2025/assets/0208-0214/1738912091965-5446381e-2b56-4693-b640-a7ef0a1a53ae.webp)
 
 ## 三、网站
 
-### 1. [高校名录数据可视化](https://uni.utities.online)
+### 1. [R3 字幕网](https://r3sub.com/)
 
-探索中国顶尖大学的官方数据源。提供交互式的高校省份分布地图、多维度的办学数据统计分析，以及为高考毕业生打造的零代码个性化蹭饭图（毕业去向图）生成工具。
+`R3` 字幕网提供最方便的字幕搜索、电影简介、电影剧照、电影评分。
 
-![](./2026/assets/0627-0703/20260628205949806.webp)
+![](./archive/2024/assets/0316-0322/20240227-1708992069.webp)
 
-### 2. [西部落](https://www.xibuluo.com/)
+### 2. [PDF24 Tools](https://tools.pdf24.org/zh/)
 
-西部落软件搜索平台通过收录各类优质的软件下载网站索引，让用户快速找到对的软件的同时，也让用户告别流氓全家桶软件和捆绑安装广告软件的困扰。
+合并、压缩、创建、编辑和转换PDF文件的免费在线PDF工具。快捷方便，无需安装，无需注册。
 
-![](./archive/2023/assets/1700526083607.webp)
+![](./archive/2023/assets/1701216835527.webp)
 
-### 3. [编程字体](https://www.codingfont.com/)
+### 3. [心晴网](http://www.ixinqing.com)
 
-这里汇集了超多编程字体，快来寻找适合自己的字体吧。
+专注于心理学入门与自我成长，与 66546 名心理学爱好者分享、交流心理学入门学习心得。当前共有心理学书籍 7595 本，而且还在不断增长中。
 
-![](./archive/2024/assets/0427-0503/1714200136072-edb94d99-3f46-4a58-a6da-3c98c7829360.png)
+![](./archive/2025/assets/0308-0314/1741174018082-f399e785-a5fd-4763-a2ac-6dac5ae12fb2.webp)
 
 ## 四、插件
 
-### 1. [Adblock Plus](https://chromewebstore.google.com/detail/adblock-plus-免费的广告拦截器/cfhdojbkjhnklbpkdaibdccddilifddb)
+### 1. [TextCortex](https://chromewebstore.google.com/detail/textcortex：个人ai助手ai作家/hahkojdegblcccihngmgndhdfheheofe)
 
-阻止 `YouTube™` 广告、弹出窗口并抵御恶意软件！
+一款旨在了解您和您的写作需求的 AI 伴侣：它会主动提供有关如何使您的内容更真实的选项，并从头到尾在您的创作过程中为您提供帮助。是专业人士、营销人员、作家、开发人员和学生的理想选择。
 
-享受没有恼人广告的网络世界，插件会屏蔽以下内容
+![](./archive/2025/assets/0308-0314/1741737474049-d6863ca2-3ef6-48ef-b220-88a878323632.webp)
 
--   横幅 
--   `YouTube` 视频广告
--   `Facebook` 广告
--   弹出窗口
--   所有其他显眼的广告
+### 2. [语鲸](https://chromewebstore.google.com/detail/knjfhjecbebplkalmikclbkgkmaggkci?utm_source=item-share-cb)
 
-![](./archive/2023/assets/1694563749220.webp)
+一款智能阅读辅助工具，帮你一键生成概述，快速纵览全文；提供多级展开式大纲，助你把握核心观点、定位原文信息；支持划线高亮、摘录，随时记录关键信息。
 
-### 2. [QR 码生成与识别](https://chromewebstore.google.com/detail/qr码生成与识别/cbimgpnbgalffiohilfglgkkhpegpjlo)
+![](./archive/2025/assets/0726-0801/1753833784501-17892c9c-610f-4d0a-b430-cad15b654760.webp)
 
-轻松为网址、链接、文本生成 `QR` 码，同时支持右键菜单、本地文件和摄像头扫码。
+### 3. [青柠起始页](https://microsoftedge.microsoft.com/addons/detail/青柠起始页/pcpnigdkpcgemocnjhebmajldpjlbeom)
 
-核心功能：生成与识别 `QR` 码。所有功能完全在浏览器本地执行，扩展不会将任何数据发送到服务器，不收集任何信息。
+青柠起始页是一个简洁、美观、实用的浏览器起始页，以优雅的界面容纳了多引擎搜索、网站捷径、便笺、壁纸、天气等诸多功能。
+您可依据喜好对青柠起始页进行高度自定义，让您的网上冲浪体验更加随心所欲。
 
-![](./archive/2023/assets/1701172218653.webp)
+此扩展由青柠起始页官方开发，主要功能包括：
 
-### 3. [AirTranslate](https://github.com/himomohi/AirTranslate)
+-   新标签页：将您的浏览器新标签页替换为青柠起始页。
+-   多引擎搜索：使用您喜欢的任意搜索引擎，或在百度、必应、谷歌等主流搜索引擎之间一键切换。
+-   网站捷径：添加您的常用网站，一键快捷访问。
+-   便笺：随时记录您的灵感、待办事项和备忘清单。还可将便笺固定到主屏幕，或创建倒数日计时。
+-   壁纸：将您喜爱的任意图片设为壁纸，或使用我们精心挑选的静态 / 动态风景壁纸、每日更新的必应壁纸。
+-   一言：每次打开新标签页时，随机显示一句诗词 / 格言。
+-   个性化设置：多达 30 余项自定义项目，打造专属于您的新标签页。
+-   云同步：网站捷径、便笺、个性化设置等支持跨设备云同步，帮助您在不同设备间流畅切换。
+-   美化百度搜索结果页面：为百度使用经过精心设计的界面样式和夜间模式 / 深色主题（默认关闭，可在扩展设置中开启）。
 
-适用于 macOS 的实时系统音频转写与翻译应用，可以捕获 Mac 正在播放的音频，实时转写并翻译，也可以通过悬浮字幕窗口显示结果。它适用于会议、课程、视频、采访和直播等场景，避免通过外部麦克风转录造成的麻烦和音质损失。
-
-![](./2026/assets/0516-0522/1779235521187.webp)
+![](./archive/2023/assets/image.491gz1gt3ok0.webp)
 
 ## 五、资料
 
-### 1. [考研数学 2 Obsidian 笔记本](https://github.com/BlandAlpha/obsidian_math)
+### 1. [王慧文的清华产品课笔记](https://nanqiang.feishu.cn/wiki/wikcncDyFTq1agB5UaEZnUGZD4g)
 
-基于考研数学 2025 张宇基础 30 讲总结而出的笔记，适合考研学习的朋友。
+《王慧文清华产品课》的整理笔记笔记，保函战略、运营经营、需求、供需关系等多个方面的内容。
 
-![](./2026/assets/0704-0710/20260708081720800.webp)
+![](./archive/2025/assets/0215-0221/1739837670873-8f955a02-973c-4680-95b1-b183847dc57e.webp)
 
-### 2. [DeepLearning Tutorial](https://github.com/Mikoto10032/DeepLearning)
+### 2. [Kubernetes 基础教程](https://github.com/rootsongjc/kubernetes-handbook)
 
-深度学习入门教程，优秀文章。完备的 AI 学习路线，最详细的中英文资源整理。
+全面介绍容器编排技术的实战手册，涵盖核心架构、关键组件和实际应用，涵盖容器、Kubernetes、服务网格、Serverless 等云原生的多个领域。
 
-![](./archive/2025/assets/1206-1212/1765325166426-4f6ec4e1-838b-4a8e-b90c-7b0eee22fb54.webp)
+![](./archive/2025/assets/0719-0725/1753270292984-880819b1-7586-4628-aff4-4ad0df5e6767.webp)
 
-### 3. [Awesome OpenClaw Tutorial](https://github.com/xianyu110/awesome-openclaw-tutorial)
+### 3. [剑指前端 Offer](https://github.com/hzfe/awesome-interview)
 
-从零开始打造你的 AI 工作助手：最全面的中文教程，涵盖安装、配置、实战案例和避坑指南。
+本书的受众群体：
 
-![](./2026/assets/0214-0220/1773187875745-0feaa458-e2b8-4d6e-9139-b3fbf92eca43.webp)
+- 有意冲刺互联网大厂的前端开发者，可参考本书题目和答案提纲，自主深入学习，查漏补缺。
+- 短时间内参加面试的前端开发者，可借助本书快速了解面试高频的技术问题和相关解答。
+- 前端面试官可参考本书的题型和题目，按岗位需求对候选人进行有梯度的考察。
+
+![](./archive/2024/assets/0413-0419/chrome_1710806875.webp)
 
 ## ✍️ 说明
 
