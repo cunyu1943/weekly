@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 6 日
+# 每日推荐 · 2026 年 12 月 7 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,139 +28,107 @@ tag:
 
 ## 一、项目
 
-### 1. [60s-web](https://github.com/dogxii/60s-web)
+### 1. [GitHub 2025 年度总结](https://github.com/liu-ziting/github-year-in-code)
 
-集成 60s API，支持每日简报、全网热榜、城市天气、实用数据、娱乐内容和常用工具整合导航页。
+结合 AI 大模型深度解析你的 GitHub 年度数据，生成专属开发者的赛博灵魂名片与代码报告。
 
-![](./2026/assets/0704-0710/20260628205502123.webp)
+![](./2026/assets/0110-0116/1767794819390-fc186d89-e8c0-48f8-ac5e-20e0074e08de.webp)
 
-### 2. [MeetSpot](https://github.com/JasonRobertDestiny/MeetSpot)
+### 2. [UJCMS](https://gitee.com/dromara/ujcms)
 
-一个智能的会面地点推荐 agent，旨在帮助用户根据多个参与者的位置和特定需求，快速找到最合适的会面场所。无论是寻找安静的咖啡馆进行商务会谈，还是热闹的餐厅朋友聚餐，或是适合学习的图书馆，聚点都能为您提供智能化的推荐。
+一款基于 Java 的开源企业级网站内容管理系统（Java CMS），采用 Spring Boot、MyBatis、Spring Security、Vue 3、Vite、Element Plus 等技术开发，支持 无头 CMS 架构。系统提供 模板 + 标签 和 Vue（React）+ API 两种开发模式，分别适用于传统模板渲染与现代化前后端分离场景，为网站的建设、管理与维护提供高效、灵活、可靠的解决方案。
 
-![](./archive/2025/assets/0913-0919/1758032951531-a3074fa2-192c-4a11-8662-f3b5c3e156be.webp)
+![](./2026/assets/0509-0515/20260514211019266.webp)
 
-### 3. [forum](https://github.com/cp3geek/forum)
+### 3. [cool-admin](https://github.com/cool-team-official/cool-admin-vue)
 
-大学校园交流论坛，前后端分离，采用 SpringBoot + Vue 开发。
+一个很酷的后台权限管理框架，模块化、插件化、CRUD 极速开发，永久开源免费，基于 Midway.js 3.0、Typeorm、MySQL、jwt、Element-ui、Vuex、Vue-router、Vue 等构建。
 
-![](./archive/2024/assets/1019-1025/1729555108106-7d5a9287-9ce2-4065-b18f-6457adc02cb5.webp)
+![](./archive/2024/assets/0518-0523/1716163315351-07a88479-cca8-43a2-9fef-ab06a1732a3b.webp)
 
 ## 二、软件
 
-### 1. [HackBrowserData](https://github.com/moonD4rk/HackBrowserData)
+### 1. [光鸭云盘](https://www.guangyapan.com/a?id=1&code=VGIXIV#/activity/invite/share)
 
-用于从浏览器解密和导出浏览器数据（密码、历史记录、cookie、书签、信用卡、下载历史记录、localStorage 和扩展程序）的命令行工具。支持当前主流浏览器，可在Windows、macOS 和 Linux 上运行。
+迅雷旗下的新网盘，2026-04-20 正式上线，主打永久 2TB 免费、会员不限速、100MB 以下免登录下载、强影音能力。
 
-![](./archive/2025/assets/0823-0829/1755307934325-c3c8bd24-8941-4dab-87f1-9d5607063db3.webp)
+![](./2026/assets/0502-0508/1777373363261.webp)
 
-### 2. [福昕 PDF 阅读器](https://www.foxitsoftware.cn/pdf-reader/)
+### 2. [VidBee](https://github.com/nexmoe/VidBee)
 
-全球用户超 7.5 亿，阅读 `PDF` 文档的最佳选择，具有以下特点：
+从任何地方下载视频，界面优雅极简，交互符合直觉的视频下载器。基于 yt-dlp 驱动，支持全球 1000+ 视频平台。
 
--   文档阅读
--   `PDF` 注释
--   格式转换
--   `PDF` 打印
--   页面管理
--   `PDF` 云服务
--   文字提取
--   划词翻译
+![](./archive/2025/assets/1101-1107/1761735508260-c7bba1c7-6d11-472e-bea2-cedea9d132b3.webp)
 
-![](./archive/2023/assets/image.tewchebdai8.webp)
+### 3. [FSNotes](https://github.com/glushchenko/fsnotes)
 
-### 3. [Allen Explorer](https://www.allenxiang.com/)
+适用于 macOS 和 iOS 的现代笔记管理器，使用 Swift 5 编写，采用 MIT 许可证开源。
 
-一款能够替代“我的电脑”的文件管理软件。类 `Chrome` 界面设计，简洁美观。
-- 支持多标签页、双工作区、收藏夹等功能
-- 可对文件/文件夹进行预览、置顶、标记、备注等操作
-- 集成多个功能强大的内置及第三方功能插件
-- 极大优化文件操作体验
-
-![](./archive/2024/assets/0113-0119/1702512381210.webp)
+![](./archive/2025/assets/1213-1219/1765366252325-1acf036e-ba7d-4bd4-b87b-bca3c373829a.webp)
 
 ## 三、网站
 
-### 1. [中国免费论文网](https://www.lunwendata.com/)
+### 1. [联合国数据库](https://www.un.org/zh/library/page/databases)
 
-可以免费下载论文的网站，涵括了以下类别的论文：
+包含发展、裁军、经济和金融、国际法、国际关系、和平与安全、社会事务等多个方面的内容。
 
--   经济论文
--   证券金融
--   管理论文
--   会计审计
--   法学论文
--   医药论文
--   社会论文
--   教育论文
--   计算机论文
--   艺术论文
--   哲学论文
+![](./archive/2023/assets/1694045873807.webp)
 
-![](./archive/2023/assets/image.a0vxsoqjymo.webp)
+### 2. [ScreenshotSnap](https://screenshotsnap.com)
 
-### 2. [九歌](https://jiuge.thunlp.org)
+免费的网站截图 API 服务。使用我们的 website screenshot generator 在线捕获任何网页截图。支持 WebP/PNG 格式，全球 CDN 加速，毫秒级响应。
 
-清华大学自然语言处理与社会人文计算实验室研发的人工智能诗歌写作系统。该系统采用最新的深度学习技术，结合多个为诗歌生成专门设计的模型，基于超过 80 万首人类诗人创作的诗歌进行训练学习。区别于其他诗歌生成系统，九歌具有多模态输入、多体裁多风格、人机交互创作模式等特点。
+![](./2026/assets/0131-0206/1769253375455-d25040c0-0d44-4468-b874-9df6e291e85b.webp)
 
-![](./archive/2025/assets/0419-0425/1744848368063-be711bf5-b112-448b-b344-0be0d94dedeb.webp)
+### 3. [EmojiSpark](https://emojispark.com)
 
-### 3. [中国亲戚关系计算器](https://passer-by.com/relationship/)
+支持搜索，复制和粘贴表情包快速。即时找到任何信息的完美表情符号，解析表情符号的含义，丰富你想要表达的信息。
 
-逢年过节遇到三姑六婆，拒绝叫不出口的尴尬！轻松搞定亲戚关系。当前亲戚称呼大全已收录约 **76602** 条亲戚关系。
-
-![](./archive/2023/assets/1691367608073.webp)
+![](./archive/2024/assets/0831-0906/1725018649622-27c2db95-2e6b-49d0-ad87-ccba498dd39d.webp)
 
 ## 四、插件
 
-### 1. [字幕精灵](https://microsoftedge.microsoft.com/addons/detail/%E5%AD%97%E5%B9%95%E7%B2%BE%E7%81%B5-%E5%AE%9E%E6%97%B6%E8%AF%AD%E9%9F%B3%E8%AF%86%E5%88%AB%E3%80%81ai%E5%AD%97%E5%B9%95%E7%BF%BB%E8%AF%91/hodednmbnoemidigafhfpbfcafhjlkki?hl=zh-CN)
+### 1. [Color Tab](https://chromewebstore.google.com/detail/color-tab/hchlgfaicmddilenlflajnmomalehbom)
 
-看海外网剧、学习两不误，新译字幕精灵来相助，基于浏览器的字幕翻译神器。
-您是否遭遇过这些烦恼：
+一款新标签页插件，每次打开新标签都会展示来自 Color Hunt 精选的精美随机配色方案。
 
-1.   想要学习国际前沿的技术提升自我，却苦于听不懂外语视频教程/资料？
-2.   终于等来了心爱产品的发布会，可惜没有中文字幕？
-3.   苦苦等到美剧、国外综艺、日漫更新，还要等中文字幕版？
+![](./2026/assets/0912-0918/20260917180625503.webp)
 
-以上烦恼，字幕精灵-AI 字幕翻译插件都能帮您解决！
+### 2. [Jiffy Reader](https://chromewebstore.google.com/detail/jiffy-reader/lljedihjnnjjefafchaljkhbpfhfkdic)
 
-字幕精灵由新译科技推出，可实时识别语音，自动翻译并展示双语字幕。
+插件通过对单词的首字母部分进行加粗，从而提高阅读效率，实现更轻松、快速地浏览英文网站、文章等内容。
 
-借助先进的语音识别和 `AI` 翻译技术，无论是听演讲、看课程，还是追剧、听歌，字幕精灵都能快速识别、翻译，并自动生成字幕，让您无惧外语，不再不知所云。
+![](./archive/2024/assets/1130-1206/1733270393842-4b270ca7-d2b1-4999-b7a7-2c0aec69faa0.webp)
 
-![](./archive/2023/assets/1693144622188.webp)
+### 3. [VideoTogether](https://chromewebstore.google.com/detail/videotogether/dpjiaamadbcfheiamdaamhgpomlkohbn)
 
-### 2. [Checker Plus for Gmail](https://chromewebstore.google.com/detail/checker-plus-for-gmail/oeopbcgkkoapgobdbedcemjljbihmemj)
+一起看视频，和你的家人朋友一起在线看视频。插件特点：
 
-无需打开 Gmail 或 Inbox，即可收到桌面邮件通知，方便地查看、收听或删除邮件，并且同时支持多账户。
+-   支持任意设备
+-   支持所有在线视频网站和本地视频
+-   通过一行代码即可为自己的网站添加一起看功能
 
-![](./archive/2024/assets/1005-1011/1728518722434-f1b216db-826c-4238-a888-3777e56fcb32.webp)
-
-### 3. [redirect-skipper](https://chromewebstore.google.com/detail/redirect-skipper/bcjldhihfjnhgmkmdeojigknladnbcek?authuser=0&hl=zh-CN)
-
-一款让你无感跳过各种提示外链中转页的浏览器插件，无感跳过 掘金、 知乎、 少数派、 CSDN 等站点的外链提示页，让你的网页浏览体验更加顺畅。
-
-![](./archive/2025/assets/0906-0912/1757428877168-6254400d-3c45-429e-a668-137e479d47ce.webp)
+![](./archive/2023/assets/image.webp)
 
 ## 五、资料
 
-### 1. [业余无线电执照考试模拟（2025 题库）](https://github.com/AlliotTech/ham-exam-web)
+### 1. [TypeScript 简洁之书](https://github.com/gibbok/typescript-book)
 
-基于官方最新题库构建的在线模拟与练习应用，支持 A / B / C 三类考试，提供真实规则抽题、计时交卷、练习搜索、答题卡与标记、PWA 安装等功能。
+全面而简洁地概述了 TypeScript 的功能。它提供了清晰的解释，涵盖了该语言最新版本中的所有方面，从强大的类型系统到高级功能。无论您是初学者还是经验丰富的开发人员，本书都是增强您对 TypeScript 的理解和熟练程度的宝贵资源。
 
-![](./archive/2025/assets/0816-0822/1755351258217-71ae371a-1482-4246-b960-562ca3fe9fbc.webp)
+![](./2026/assets/0328-0403/1775087839506-85f2af33-193f-4c38-8e2f-d802dfc01804.webp)
 
-### 2. [BingheGuide](https://github.com/binghe001/BingheGuide)
+### 2. [虫洞栈](https://bugstack.cn/)
 
-包含：编程语言，开发技术，分布式，微服务，高并发，高可用，高可扩展，高可维护，`JVM` 技术，`MySQL`，分布式数据库，分布式事务，云原生，大数据，云计算，渗透技术，各种面试题，面试技巧等方面内容。
+包含: `Java` 基础，面经手册，`Netty4.x`，手写 `Spring`，用 `Java` 实现 `JVM`，重学 `Java` 设计模式，`SpringBoot` 中间件开发，`IDEA` 插件开发，`DDD` 系统架构项目开发，字节码编程等方面的内容。
 
-![](./archive/2024/assets/0101-0105/1701389750846.webp)
+![](./archive/2023/assets/image.453dys16rmi0.webp)
 
-### 3. [Tidings RSS](https://github.com/fuxiaoai/tidings-rss)
+### 3. [一份硬核计算机科学 CS 自学计划](https://github.com/spring2go/cs_study_plan)
 
-把真正值得长期订阅的内容，整理成可以直接导入阅读器的 RSS 合集。精选包兼顾中文和英文内容，覆盖 AI、工程、安全、科技媒体、周刊、科研、新闻、产品、商业、博客、社区、文化、视频和播客。
+一份硬核计算机科学 CS 自学计划，偏向软件工程和系统架构方向，帮助自己夯实 CS 基本功。
 
-![](./2026/assets/0912-0918/20260828134845629.webp)
+![](./archive/2024/assets/0608-0614/1718064207882-807d5c94-0bfc-4268-a06d-f20b4638a0c3.webp)
 
 ## ✍️ 说明
 
