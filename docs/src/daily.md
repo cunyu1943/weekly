@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 7 日
+# 每日推荐 · 2026 年 12 月 8 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,107 +28,103 @@ tag:
 
 ## 一、项目
 
-### 1. [GitHub 2025 年度总结](https://github.com/liu-ziting/github-year-in-code)
+### 1. [wangEditor](https://github.com/wangeditor-team/wangEditor)
 
-结合 AI 大模型深度解析你的 GitHub 年度数据，生成专属开发者的赛博灵魂名片与代码报告。
+开源 Web 富文本编辑器，开箱即用，配置简单，支持 JS、Vue、React。
 
-![](./2026/assets/0110-0116/1767794819390-fc186d89-e8c0-48f8-ac5e-20e0074e08de.webp)
+![](./archive/2024/assets/0928-1004/1727588263115-8c6cd958-4e8f-4a87-80c2-fbc9bbe98907.webp)
 
-### 2. [UJCMS](https://gitee.com/dromara/ujcms)
+### 2. [HelloGithub](https://github.com/521xueweihan/HelloGitHub)
 
-一款基于 Java 的开源企业级网站内容管理系统（Java CMS），采用 Spring Boot、MyBatis、Spring Security、Vue 3、Vite、Element Plus 等技术开发，支持 无头 CMS 架构。系统提供 模板 + 标签 和 Vue（React）+ API 两种开发模式，分别适用于传统模板渲染与现代化前后端分离场景，为网站的建设、管理与维护提供高效、灵活、可靠的解决方案。
+分享 `GitHub` 上有趣、入门级的开源项目。每月 28 号以月刊的形式更新发布，内容包括：有趣、入门级的开源项目、开源书籍、实战项目、企业级项目等，让你用很短时间感受到开源的魅力，爱上开源！
 
-![](./2026/assets/0509-0515/20260514211019266.webp)
+![](./archive/2023/assets/1694488288681.webp)
 
-### 3. [cool-admin](https://github.com/cool-team-official/cool-admin-vue)
+### 3. [zlib](https://github.com/heartleo/zlib)
 
-一个很酷的后台权限管理框架，模块化、插件化、CRUD 极速开发，永久开源免费，基于 Midway.js 3.0、Typeorm、MySQL、jwt、Element-ui、Vuex、Vue-router、Vue 等构建。
+把 Z-Library 装进命令行，让你在终端就可以进入 Z-Library 进行图书下载。
 
-![](./archive/2024/assets/0518-0523/1716163315351-07a88479-cca8-43a2-9fef-ab06a1732a3b.webp)
+![](./2026/assets/0926-1002/20260909080005683.webp)
 
 ## 二、软件
 
-### 1. [光鸭云盘](https://www.guangyapan.com/a?id=1&code=VGIXIV#/activity/invite/share)
+### 1. [弹窗广告拦截器](http://adkiller.360drm.com/index.html)
 
-迅雷旗下的新网盘，2026-04-20 正式上线，主打永久 2TB 免费、会员不限速、100MB 以下免登录下载、强影音能力。
+弹窗广告拦截器是一款完全免费的弹窗广告拦截软件,智能屏蔽各种弹窗广告！
 
-![](./2026/assets/0502-0508/1777373363261.webp)
+![](./archive/2023/assets/1694129504604.webp)
 
-### 2. [VidBee](https://github.com/nexmoe/VidBee)
+### 2. [IObit Software Updater](https://www.iobit.com/en/iobit-software-updater.php)
 
-从任何地方下载视频，界面优雅极简，交互符合直觉的视频下载器。基于 yt-dlp 驱动，支持全球 1000+ 视频平台。
+一款更新软件工具的程序。帮助用户更新过时的程序，可一键扫描 Windows 系统，检测出过时的常用应用程序，并进行自动更新流程。
 
-![](./archive/2025/assets/1101-1107/1761735508260-c7bba1c7-6d11-472e-bea2-cedea9d132b3.webp)
+![](./archive/2025/assets/0726-0801/1753833383163-c8886786-53fe-42a5-9303-d5ac539e4721.webp)
 
-### 3. [FSNotes](https://github.com/glushchenko/fsnotes)
+### 3. [MacSai](https://github.com/iliyami/MacSai)
 
-适用于 macOS 和 iOS 的现代笔记管理器，使用 Swift 5 编写，采用 MIT 许可证开源。
+一款免费、开源的 macOS 应用，可以清理垃圾文件、清除恶意软件、优化性能、彻底卸载应用，并将磁盘占用可视化，全部集成在一个精美统一的界面中。它复刻了 CleanMyMac 的每一项主要功能，同时完全透明、由社区驱动。
 
-![](./archive/2025/assets/1213-1219/1765366252325-1acf036e-ba7d-4bd4-b87b-bca3c373829a.webp)
+![](./2026/assets/0919-0925/20260718203339567.webp)
 
 ## 三、网站
 
-### 1. [联合国数据库](https://www.un.org/zh/library/page/databases)
-
-包含发展、裁军、经济和金融、国际法、国际关系、和平与安全、社会事务等多个方面的内容。
-
-![](./archive/2023/assets/1694045873807.webp)
-
-### 2. [ScreenshotSnap](https://screenshotsnap.com)
+### 1. [ScreenshotSnap](https://screenshotsnap.com)
 
 免费的网站截图 API 服务。使用我们的 website screenshot generator 在线捕获任何网页截图。支持 WebP/PNG 格式，全球 CDN 加速，毫秒级响应。
 
 ![](./2026/assets/0131-0206/1769253375455-d25040c0-0d44-4468-b874-9df6e291e85b.webp)
 
-### 3. [EmojiSpark](https://emojispark.com)
+### 2. [Vectorcraftr](https://vectorcraftr.com)
 
-支持搜索，复制和粘贴表情包快速。即时找到任何信息的完美表情符号，解析表情符号的含义，丰富你想要表达的信息。
+一个免费可商用的插画库，风格多样，可以根据自己的需要取用。
 
-![](./archive/2024/assets/0831-0906/1725018649622-27c2db95-2e6b-49d0-ad87-ccba498dd39d.webp)
+![](./archive/2024/assets/1012-1018/1728691076965-abed936d-fd45-4100-92fb-94ba4dd8c55c.webp)
+
+### 3. [Icons8](https://igoutu.cn)
+
+Icons8 团队、设计软件和人工智能工具精心绘制的原创图片库。提供免费的图标、剪贴画插图、照片和音乐，为创作人员和开发人员准备的终极设计套件。
+
+![](./archive/2025/assets/0920-0926/1759057902521-7cbab59c-5b6c-4f9e-adaa-e45bd0bd09b1.webp)
 
 ## 四、插件
 
-### 1. [Color Tab](https://chromewebstore.google.com/detail/color-tab/hchlgfaicmddilenlflajnmomalehbom)
+### 1. [Picture-in-Picture Extension](https://chromewebstore.google.com/detail/picture-in-picture-extens/hkgfoiooedgoejojocmhlaklaeopbecg)
 
-一款新标签页插件，每次打开新标签都会展示来自 Color Hunt 精选的精美随机配色方案。
+画中画插件，当上班摸鱼浏览到好看的时候的或者直播，但又不敢明目张胆放大看的时候，就可以通过这个插件将内容缩放到屏幕的一个小框里观看。既不会引起别人的注意，也不影响工作。
 
-![](./2026/assets/0912-0918/20260917180625503.webp)
+![](./archive/2024/assets/0323-0329/chrome_1710980235.webp)
 
-### 2. [Jiffy Reader](https://chromewebstore.google.com/detail/jiffy-reader/lljedihjnnjjefafchaljkhbpfhfkdic)
+### 2. [身份验证器](https://chromewebstore.google.com/detail/身份验证器/bhghoamapcdpbohphigoooaddinpkbai?hl=zh-CN)
 
-插件通过对单词的首字母部分进行加粗，从而提高阅读效率，实现更轻松、快速地浏览英文网站、文章等内容。
+用于在浏览器中生成两步认证代码。如果你开启了 `Github` 的 `2FA` 验证，相信它对你一定有帮助。
 
-![](./archive/2024/assets/1130-1206/1733270393842-4b270ca7-d2b1-4999-b7a7-2c0aec69faa0.webp)
+![](./archive/2023/assets/1699834898649.webp)
 
-### 3. [VideoTogether](https://chromewebstore.google.com/detail/videotogether/dpjiaamadbcfheiamdaamhgpomlkohbn)
+### 3. [Denote](https://chromewebstore.google.com/detail/okieokifcnnigcgceookjighhplbhcip)
 
-一起看视频，和你的家人朋友一起在线看视频。插件特点：
+一键下载各种广告资料库的资源，包括 Facebook 广告资料库、Tiktok 广告资料库等，并且提供永久的云端存储，让你随时能够查看自己的广告库。
 
--   支持任意设备
--   支持所有在线视频网站和本地视频
--   通过一行代码即可为自己的网站添加一起看功能
-
-![](./archive/2023/assets/image.webp)
+![](./archive/2024/assets/0720-0726/1721647337814-8643dfe2-4736-40ac-bc2e-7df43593eb41.webp)
 
 ## 五、资料
 
-### 1. [TypeScript 简洁之书](https://github.com/gibbok/typescript-book)
+### 1. [Go 学习路线](https://github.com/yongxinz/gopher)
 
-全面而简洁地概述了 TypeScript 的功能。它提供了清晰的解释，涵盖了该语言最新版本中的所有方面，从强大的类型系统到高级功能。无论您是初学者还是经验丰富的开发人员，本书都是增强您对 TypeScript 的理解和熟练程度的宝贵资源。
+Go 学习路线图，包括基础专栏，进阶专栏，源码阅读，实战开发，面试刷题，必读书单等一系列资源。
 
-![](./2026/assets/0328-0403/1775087839506-85f2af33-193f-4c38-8e2f-d802dfc01804.webp)
+![](./archive/2024/assets/0601-0607/1717545661783-040468b3-e7f1-4031-8eed-d589671390d2.webp)
 
-### 2. [虫洞栈](https://bugstack.cn/)
+### 2. [信息系统项目管理师](https://github.com/xiaomabenten/ruankao_itpm)
 
-包含: `Java` 基础，面经手册，`Netty4.x`，手写 `Spring`，用 `Java` 实现 `JVM`，重学 `Java` 设计模式，`SpringBoot` 中间件开发，`IDEA` 插件开发，`DDD` 系统架构项目开发，字节码编程等方面的内容。
+目前全网最全面的 2025 年 信息系统项目管理师 （软考高级）备考资源库。
 
-![](./archive/2023/assets/image.453dys16rmi0.webp)
+![](./archive/2025/assets/0524-0530/1748303804927-22eb7cc9-f28d-43ce-8ef9-cb839d61582f.webp)
 
-### 3. [一份硬核计算机科学 CS 自学计划](https://github.com/spring2go/cs_study_plan)
+### 3. [blockchain-course](https://github.com/biquanlibai/blockchain-course)
 
-一份硬核计算机科学 CS 自学计划，偏向软件工程和系统架构方向，帮助自己夯实 CS 基本功。
+区块链课程资源分享，主要包含初级、中级、新技术分享、零知识证明等方面内容。
 
-![](./archive/2024/assets/0608-0614/1718064207882-807d5c94-0bfc-4268-a06d-f20b4638a0c3.webp)
+![](./archive/2023/assets/1701044420284.webp)
 
 ## ✍️ 说明
 
