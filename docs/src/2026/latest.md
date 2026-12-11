@@ -1,12 +1,12 @@
 
 
-# 好物周刊#177：专利神器
+# 好物周刊#183：Offer King
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
 > 不要哀求，学会争取，若是如此，终有所获
 > 
-> 原文：https://mp.weixin.qq.com/s/tanzHQ0bAAjfc35wo2g6xg
+> 原文：https://mp.weixin.qq.com/s/XoUC0U_rWKckf_SumXyyfg
 
 ## 🎈 号外 
 
@@ -19,105 +19,105 @@
 
 ## 一、项目
 
-### 1. [Naive Icons](https://github.com/guokaigdg/naive-icons)
+### 1.  [PastePlus](https://github.com/k7airos/PastePlus)
 
-一套 naive folk art 风格的 SVG 图标库。统一的 48×48 画布、3.5 粗描边与复古调色板， 刻意保留手绘特有的笨拙感。
+双端原生剪贴板历史、像素级截图标注与长截图、自动运镜区域录屏、屏幕钉图、拼图与本地待办 / 二维码工作台。
 
-![](assets/1024-1030/20261012081201815.webp) 
+![](assets/1205-1211/20261207085828911.webp)
 
-### 2. [一个字的一生](https://github.com/Ivan666jjj/yigezi)
+### 2. [Vibe Learning](https://github.com/Tasihi89/vibe-learning)
 
-展示了一个字从甲骨文 → 小篆 → 繁体 → 简体的演变过程，看一个汉字三千年中的样子。
+想学什么，写一句话。AI 回答你的时候，会一边讲一边把背后的道理画成一张图：有哪几样东西、它们怎么连、背后是哪条规律。看懂了图，你就能自己往下推。
 
-![](assets/1024-1030/20261019081903832.webp)
+![](assets/1205-1211/20261208143148944.webp)
 
-### 3. [bilibili-douyin-notes](https://github.com/lucky-Luor/bilibili-douyin-notes)
+### 3. [Knovum](https://github.com/madebyzan/knovum)
 
-把 B 站 / 抖音 / YouTube / 小红书视频一键整理成 Markdown 课堂笔记的 AI。
+一个本地优先的 AI 知识工作台，MIT 开源，把资料收进一块无限画布，再让 AI 的回答带出处。
 
-![](assets/1024-1030/20261019081825640.webp)
+![](assets/1205-1211/20261208144849365.webp)
 
 ## 二、软件
 
-### 1. [Ztools](https://github.com/ZToolsCenter/ZTools)
+### 1. [Offer 快](https://www.offerkuai.com)
 
-一个高性能、可扩展的应用启动器和插件平台 uTools 的开源实现，支持 macOS 和 Windows 平台。
+您的 24/7 AI 求职分身，国内首个 JobAgent，提供自动筛选职位、自动与 HR 沟通、自动网申填表等全流程托管服务，助您高效求职，不错过每一个机会。
 
-![](assets/1024-1030/20260803175251368.webp)
+![](assets/1205-1211/20260822083839682.webp)
 
-### 2. [墨奇输入法](https://github.com/gaboolic/moqi-im-windows)
+### 2. [DeskBox](https://github.com/Tianyu199509/DeskBox)
 
-Windows 平台全新自研的现代化输入法前端，基于 TSF 框架（兼容所有软件与游戏），通过 moqi-ime 后端接入 Rime 引擎。
+Windows 11 原生桌面整理工具，像系统自带的一样自然。文件、待办、随记、音乐、天气。所有你需要的，都在桌面上，不用切来切去。
 
-![](assets/1024-1030/20260805081119261.webp)
+![](assets/1205-1211/20260830083431203.webp)
 
-### 3. [Sumatra PDF Plus](https://github.com/dengxibo/sumatrapdf-plus)
+### 3. [OhMyShot](https://github.com/MMFoundation/OhMyShot)
 
-Windows 下的 PDF / 电子书阅读器，相比于 Sumatra PDF，针对中文 EPUB/MOBI、离线查词、主题与 PDF 智能暗黑模式等做了增强。
-
-![](assets/1024-1030/20260806080607973.webp)
+一个原生 macOS 截图工具：截图、录屏、标注、贴图和端侧 OCR，常驻菜单栏时几乎不耗电。
 
 
+
+![](assets/1205-1211/20261208185905055.webp)
 
 ## 三、网站
 
-### 1. [WebTools](https://www.wtoolskit.com)
+### 1. [Offer King](https://tooffer.cn/?ref=ITDI1X11)
 
-拥有 117 款浏览器端免费在线工具、无需注册、数据本地处理、支持 16 种语言，覆盖开发、设计、办公、多媒体、加密安全等多场景的一站式效率工具网站。
+面对多个 Offer 不知道怎么选？输入薪资信息，AI 帮你分析对比，让职业决策更简单、更科学。
 
-![](assets/1024-1030/20260804223404729.webp)
+![](assets/1205-1211/20260822082928178.webp)
 
-### 2. [蜻蜓工具](https://33tool.com)
+### 2. [职决](https://www.deephire.cn)
 
-一个在线工具网站，包含开发工具，转换工具，图片工具，视频工具，办公工具等，为大家提供免费的在线工具服务。
+BOSS 直聘推出的 AI 求职助手，可问答岗位要求、薪资、城市选择，分析求职情况并给出岗位匹配与简历优化建议，辅助用户做职业决策。
 
-![](assets/1024-1030/20260804222706379.webp)
+![](assets/1205-1211/20260822083501987.webp)
 
-### 3. [殆知阁](https://daizhige.org)
+### 3. [秒搜鸭](https://miosou.cc)
 
-免费开放的中国古典文献全文检索平台，收录一万七千余部经史子集、方志、佛道、医书等古籍，持续校勘增补、附刻本原书影像，供文史爱好者与研究者检索查阅古籍全文。
+专业的多网盘资源搜索平台，聚合夸克网盘、百度网盘等公开分享链接。支持电影、电视剧、软件、游戏与公考、申论等学习资料一键检索，提供影视库六万部影片、学习专区与新增资源页，完全免费无需注册，每日更新，助您快速找到可转存、可下载的网盘资源，提升获取效率。
 
-![](assets/1024-1030/20260806081851086.webp)
+![](assets/1205-1211/20260823203911296.webp)
 
 ## 四、插件
 
-### 1. [虚空搜索](https://chromewebstore.google.com/detail/xusearch-void-search/jhagfpadglmgcdenndafaaahfhhpflji)
+### 1. [UnReposter](https://chromewebstore.google.com/detail/unreposter-repost-remover/nhmpbbpmbfnllcfafikcdiheoeafooba)
 
-让搜索更快、更全面。让你同时调用多个 AI 批量进行搜索提问、进一步总结多个回答，实现快速比较、交叉验证。
+支持批量删除你在 TikTok 和 Instagram 上的转发（repost），支持按文案、创作者和日期筛选。
 
-![](assets/1024-1030/20261022134238806.webp)
+![](assets/1205-1211/20261208143831106.webp)
 
-### 2. [PlayFaster](https://chromewebstore.google.com/detail/playfaster/fppcbkhpahkbgijkdcpjgjmhpfbmfiih)
+### 2. [Page Rage](https://chromewebstore.google.com/detail/page-rage/edlncginakcbifmppeekenoenmlkebin)
 
-一款免费的视频倍速扩展，可以设置 0.1x 到 16x 之间的任意速度，在自带播放器最高只到 2x 的在线学习平台上也同样有效。
+一款浏览器趣味扩展游戏，可以把任意网页当成可破坏的解压游乐场。
 
-![](assets/1024-1030/20261029080506766.webp)
+![](assets/1205-1211/20261211080804484.webp)
 
-### 3. [会议实时翻译字幕](https://chromewebstore.google.com/detail/live-meeting-translation/eaheoieoelghhmebennamldmjmmfppjk)
+### 3. [Chess Overlay](https://chromewebstore.google.com/detail/chess-overlay/gkpfmfhnjnmpdcoaebipamicilkljhea)
 
-浏览器里的在线会议实时翻译工具。它把视频通话变成带翻译的字幕：在 Google Meet、Zoom（网页版）或 Microsoft Teams（网页版）的标签页中启动，选好你听到的语言和你阅读的语言，别人继续说话，你就能用自己的语言跟上整场通话。
+在棋盘上直接显示合法着法、战术风险、开局和 Stockfish 分析，让你基于 AI 帮助与对手对战。
 
-![](assets/1024-1030/20261029080758200.webp)
+![](assets/1205-1211/20261211080526133.webp)
 
 ## 五、资料
 
-### 1. [中国专利.skill](https://github.com/handsomestWei/patent-disclosure-skill)
+### 1. [玩转电报](https://ambiguoushe.win)
 
-专利点挖掘与交底书（发明/实用/外观）编写，通俗解读专利，嗅探政策动向，辅助审查答复。
+发现值得收藏的 Telegram 群组、频道与实用机器人。分类导航，一站直达。当前已收录 2,304 个资源入口 · 21 个主题分类。
 
-![](assets/1024-1030/20261027080702120.webp)
+![](assets/1205-1211/20261207085920305.webp)
 
-### 2. [Paper2Patent](https://github.com/7toCR/paper2patent)
+### 2. [Vibe Coding Together](https://github.com/szwango/CS146S_CN)
 
-面向科研成果转化的论文转专利智能模板库，提供 Flash/Pro Prompt、专利附图生成与 Agent Skills，辅助规范生成中国发明专利申请文本。
+动手学 CS146S 中文版课程，包含 assignments，vibe coding 工具等，项目长期持续维护，致力于打造中文最好的 vibe coding 教程。
 
-![](assets/1024-1030/20261027080841172.webp)
+![](assets/1205-1211/20261209171628813.webp)
 
-### 3.  [Learn Vim (the Smart Way)](https://github.com/iggredible/Learn-Vim)
+### 3. [Awesome AI Pedia](https://github.com/Awesome-AI-Pedia/Awesome-AI-Pedia)
 
-一份兼顾新手与进阶用户的开源 Vim 及 Vimscript 学习教程，提炼核心要点帮你高效掌握 Vim 编辑器。
+一个现代化 AI 知识库， 旨在为开发者提供全面的 AI 工具使用指南、最佳实践和实战经验分享。覆盖从 Claude Code、Cursor、MCP，到 Agent、Skills、Prompt 工程等主流 AI 方向。
 
-![](assets/1024-1030/20261027084831504.webp)
+![](assets/1205-1211/20261209173732915.webp)
 
 ## ✍️ 说明
 
