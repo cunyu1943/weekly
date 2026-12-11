@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 10 日
+# 每日推荐 · 2026 年 12 月 11 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,110 +28,103 @@ tag:
 
 ## 一、项目
 
-### 1. [MeterSphere](https://github.com/metersphere/metersphere)
+### 1. [盘小子](https://github.com/towelong/panxiaozi)
 
-一站式开源持续测试平台，涵盖测试跟踪、接口测试、`UI` 测试和性能测试等功能，全面兼容 `JMeter`、`Selenium` 等主流开源标准，有效助力开发和测试团队充分利用云弹性进行高度可扩展的自动化测试，加速高质量的软件交付，推动中国测试行业整体效率的提升。
+一个一站式网盘资源搜索引擎，支持夸克网盘、百度网盘、阿里云盘等多平台，快速精准搜索，一键直达。
 
-![](./archive/2024/assets/0406-0412/chrome_1710991100.webp)
+![](./archive/2025/assets/0419-0425/1745192826619-f9acddd0-f7ba-48fa-9b1a-0454b5beba52.webp)
 
-### 2. [八爪鱼](https://github.com/openocta/openocta)
+### 2. [TeXMe](https://github.com/susam/texme)
 
-基于 OpenClaw 的 Gateway 协议和 Control UI，重写为单一 Go 二进制后端 + 内嵌前端，面向无桌面服务器环境下的运维、可观测与自动化场景。
+一个轻量级的 JS 库，支持将 Markdown 自动渲染为网页内容。
 
-![](./2026/assets/0321-0327/1772755221895-fe349dc9-bb7c-4296-9857-48b3c62a6a80.webp)
+![](./archive/2024/assets/0720-0726/1721692638454-66110f3b-9d7d-4fdf-b5b0-c76ea1a0b527.webp)
 
-### 3. [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)
+### 3. [MeetSpot](https://github.com/JasonRobertDestiny/MeetSpot)
 
-一个强大的、本地托管的基于 Web 的 PDF 操作工具。它使您能够对 PDF 文件执行各种操作，包括拆分、合并、转换、重新组织、添加图像、旋转、压缩等。这个本地托管的 Web 应用程序已经发展到包含一套全面的功能，可以满足您的所有 PDF 需求。
+一个智能的会面地点推荐 agent，旨在帮助用户根据多个参与者的位置和特定需求，快速找到最合适的会面场所。无论是寻找安静的咖啡馆进行商务会谈，还是热闹的餐厅朋友聚餐，或是适合学习的图书馆，聚点都能为您提供智能化的推荐。
 
-![](./archive/2024/assets/0525-0531/1716854568938-56c58b05-d49a-4ada-90fa-b118beaa397a.webp)
+![](./archive/2025/assets/0913-0919/1758032951531-a3074fa2-192c-4a11-8662-f3b5c3e156be.webp)
 
 ## 二、软件
 
-### 1. [WinTools One](https://wintools.one)
+### 1. [Termius](https://termius.com/)
 
-一款面向普通用户、高级用户及计算机工程师的 Windows 系统优化工具。支持 Windows 11/10/8.1/8/7/VISTA（32/64 位），下载大小仅 3 MB。其集成 12 大核心工具，涵盖软件卸载、磁盘清理、注册表优化、隐私清除、启动项管理、文件加密与粉碎、虚拟磁盘创建等功能，旨在提升系统性能、释放存储空间、修复系统错误并保护机密数据，同时提供灵活的系统参数调校选项。
+一款跨平台的开源 SSH 连接客户端软件。 提供包括状态栏显示、自动保存密码、URL 超链接、可移植会话、会话过滤器、DLL 前端、时间戳、窗口透明度等功能。
 
-![](./archive/2025/assets/0412-0418/1744628331967-a9347075-bcc8-4e2d-bb81-447602273798.webp)
+![](./archive/2024/assets/0210-0216/image-20240108082005617.webp)
 
-### 2. [Billbook 记账](https://billbook.net.cn)
+### 2. [小绿鲸英文文献阅读器](https://www.xljsci.com?regCode=7dOjVN)
 
-无广告、无后台、无理财，专业的生活记账 App，让记账成为一种习惯。
+一款集翻译、笔记、文献管理、文献汇报、写作功能于一体的云端英文文献阅读器，专注提高英文文献阅读效率，专为科研人员阅读文献而准备。
 
-![](./archive/2025/assets/0621-0627/1749599889768-c96db83b-69e8-4686-b2df-c3b24bd29bbe.webp)
+![](./archive/2025/assets/0308-0314/1741652315796-3fa27c4c-ebf0-4ba0-a0d9-b30a98e97c72.webp)
 
-### 3. [Amarok-Hider](https://github.com/deltazefiro/Amarok-Hider)
+### 3. [EXCEL 必备工具箱](https://www.ahzll.top/)
 
-一款轻量级隐私保护工具，一键隐藏你的隐私文件和应用，具有以下特点：
+最方便实用的 EXCEL 必备工具，自带免费多标签的 EXCEL 工具箱，同时支持 32 位及 64 位 office 和 WPS，新版现已接入 DeepSeek 功能，轻松实现表格的一键智能自动化处理。
 
-- 简单易用: 文件应用，一键隐藏。
-- 高速大文件隐藏: 只混淆文件名和文件签名，文件大小并不影响隐藏速度。
-- 免 Root 应用隐藏: 从桌面隐藏应用程序。目前支持 Root、Shizuku、Dhizuku 和 DSM 模式。
-- 老板键: 在紧急情况下使用浮动按钮隐藏应用和文件。
-- 快捷开关: 控制中心开关，无需打开应用即可隐藏。
-- 赏心悦目的界面: 简洁干净的 Material3 设计。
-
-![](./archive/2024/assets/1221-1227/1734606798467-65294210-9d7c-4711-88ba-0364e13f2797.webp)
+![](./archive/2025/assets/0607-0613/1749206153667-a43e4461-d303-40a1-b9bf-4aa571ba4498.webp)
 
 ## 三、网站
 
-### 1. [磐代 AI](https://pandai.pro/?ref=I4LJDoy0)
+### 1. [夸夸](https://kuakua.app/zh-CN)
 
-磐代 AI 是多模型并行的 AI PPT 自动生成工具：输入一句话，Deepseek / Kimi / 通义千问 / 智谱 / MiniMax / 豆包 / MiMo / StepFun 等多个大模型同时生成 PPT，对比选优，免费试用，导出可二次编辑的真实 .pptx 文件。
+探索简单心理学、AI 工具、正念、治疗资源和生活方式。寻找简单的积极心理学、快乐的词汇、理论、任务和研究，提升幸福体验和幸福感。
 
-![](./2026/assets/0815-0821/20260716081949091.webp)
+![](./archive/2025/assets/0510-0516/1747008357706-0ef7387e-ba46-4d82-8ba7-26a9f8d0078a.webp)
 
-### 2. [退休计算器](https://daojishi.fun)
+### 2. [轻壁纸](https://qingbizhi.com)
 
-输入出生日期，即可精确计算您的法定退休年龄，并可视化您距离退休的时间。提供全屏显示、屏保模式、数据保存和深色模式等功能。助您提前规划，从容迎接退休生活。适用于各行业、各年龄段的中国工作者。
+高质量电脑壁纸分享，免费分享电脑壁纸、横屏壁纸、Bing 壁纸等等。
 
-![](./archive/2024/assets/0921-0927/1727177042883-20292774-634d-4b52-aa62-ec0185631192.webp)
+![](./archive/2025/assets/1011-1017/1760141441271-9f8d7ee8-ef7e-4986-852a-a6e01ba98fad.webp)
 
-### 3. [一份爱小工具](https://www.an2.net/)
+### 3. [新趣集](https://xinquji.com)
 
-田字格字帖生成器系列工具，给低年级学生准备的练字神器。自 2013 年上线以来，一致致力于为您提供更优质全面的中文学习资源和更好的用户体验，并坚持完全免费。
+一个产品发现社区，发现最新的网站，移动 App 和技术产品。
 
-![](./archive/2024/assets/0511-0517/1715846395474-0a110ef5-8730-4277-9573-41fa3bda454b.png)
+![](./2026/assets/0509-0515/20260514211252763.webp)
 
 ## 四、插件
 
-### 1. [Mote：语音笔记和反馈](https://chromewebstore.google.com/detail/mote：语音笔记和反馈/ajphlblkfpppdpkgokiejbjfohfohhmk)
+### 1. [手机模拟器 - 测试响应式网站](https://chromewebstore.google.com/detail/ckejmhbmlajgoklhgbapkiccekfoccmk?utm_source=item-share-cb)
 
-快速、友好的语音消息。使用 `Mote` 可以轻松地将语音评论和音频内容添加到共享文档、作业、电子邮件和表单中。已集成到 `Google Docs`、`Slides`、`Sheets`、`Forms`、`Classroom` 和 `Gmail` 中，更加便于录制和播放。
+在电脑上模拟智能手机和平板电脑，提供多种型号以测试您的移动网站和响应式网站。在多种设备上检查显示效果，为客户创建令人印象深刻的演示，并在测试中节省时间。
 
-![](./archive/2023/assets/1697068442166.webp)
+![](./archive/2025/assets/1101-1107/1762387193031-2c79aad2-9724-4b9f-a12b-11b90e0ecd3e.webp)
 
-### 2. [Bilibili AI Skip](https://chromewebstore.google.com/detail/bilibili-ai-skip/lkhedimikicklpjmldabifgkhchnjjan)
+### 2. [cMouse](https://chromewebstore.google.com/detail/hjgakbkajdehinkmocngjmbpolaaockm?utm_source=item-share-cb)
 
-通过 AI 识别并自动跳过 Bilibili 视频中植入的广告。它支持字幕和音频分析，能够精准定位广告的开始和结束时间，并提供手动或自动跳过广告的功能。用户可以通过设置 API 密钥和模型来自定义 AI 分析行为。
+一款面向高频浏览用户的 Chrome 鼠标手势扩展。它把鼠标手势、超级拖拽、摇杆手势和滚轮增强整合到一个轻量工具里，让后退、前进、关闭标签页、恢复标签页、搜索、翻译、复制和打开链接等常用操作更快完成。
 
-![](./archive/2025/assets/0621-0627/1750723005534-52864a6a-4940-4258-b257-66703979e91a.webp)
+![](./2026/assets/1114-1120/20261119105631819.webp)
 
-### 3. [Nonstop](https://microsoftedge.microsoft.com/addons/detail/nonstop/ncjhljkmeagghpgekhdkaedcbippeaog?hl=zh-CN)
+### 3. [XML 格式化工具](https://chromewebstore.google.com/detail/nogokoemmdgggiojcpalgneggpijacea?utm_source=item-share-cb)
 
-用于无感跳转到知乎，微博，掘金，豆瓣，CSDN，简书，QQ 邮箱等无法直接跳转的外链，免去手动跳转的烦恼；同时支持拦截知乎登录弹窗。
+将 XML 文件格式化，以便于阅读和编辑。这个在线  XML 格式化工具确保您的代码整齐有序，缩进正确，从而更容易理解和处理。
 
-![](./archive/2024/assets/0727-0802/1721692567034-d3c57a6b-f11e-4773-abbd-2204fa8387bc.webp)
+![](./2026/assets/0425-0501/1777249330357.webp)
 
 ## 五、资料
 
-### 1. [前端 Python 3.12](https://python-docs.yysuni.com/)
+### 1. [Thinking_in_Java_MindMapping](https://github.com/LjyYano/Thinking_in_Java_MindMapping)
 
-给中高级前端准备的 Python 精简教程：快速建立语义与工程习惯，并把本站当作日常脚本和标准库的速查入口。
+一个包含了博主的编程笔记、观影指南、读书笔记、生活感悟、Switch 游戏等内容的仓库。
 
-![](./2026/assets/0620-0626/1782259546.webp)
+![](./archive/2023/assets/1693200276259.webp)
 
-### 2. [IDC 笔记](https://www.idcnote.com/)
+### 2. [Quick Reference](https://github.com/jaywcjlove/reference)
 
-一个面向开发者的技术笔记网站。自创建以来，一直致力并专注于为开发者打造一个技术分享区，通过互联网分享知识，从而让更多开发者从中受益。
+为了方便开发人员查阅技术栈，作者分享了这份快速参考备忘清单【速查表】，旨在帮助大家更好地使用相关技术。
 
-![](./archive/2024/assets/0727-0802/1722336750873-ff02ec59-e109-433c-a197-8031113293c9.webp)
+![](./archive/2025/assets/0419-0425/1745224191574-450f3ae0-1f95-423b-8e8d-786a19014fbc.webp)
 
-### 3. [fe-interview](https://github.com/haizlin/fe-interview)
+### 3. [WorkBuddy 实战蓝皮书](https://github.com/AlephAITech/WorkBuddyGuide)
 
-前端面试每日 3+1，以面试题来驱动学习，提倡每日学习与思考，每天进步一点！每天早上 5 点纯手工发布面试题（死磕自己，愉悦大家），6000+ 道前端面试题全面覆盖。
+开源的 WorkBuddy 实战蓝皮书：教程、真实工作流、Skills、MCP、自动化与多智能体实践。
 
-![](./archive/2023/assets/1700654862398.webp)
+![](./2026/assets/0829-0904/20260817094231624.webp)
 
 ## ✍️ 说明
 
