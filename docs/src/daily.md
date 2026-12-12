@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 11 日
+# 每日推荐 · 2026 年 12 月 12 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,103 +28,109 @@ tag:
 
 ## 一、项目
 
-### 1. [盘小子](https://github.com/towelong/panxiaozi)
+### 1. [XiaoMusic](https://github.com/hanxi/xiaomusic)
 
-一个一站式网盘资源搜索引擎，支持夸克网盘、百度网盘、阿里云盘等多平台，快速精准搜索，一键直达。
+解放小爱音箱，使用小爱音箱无限播放音乐，音乐使用 yt-dlp 下载。
 
-![](./archive/2025/assets/0419-0425/1745192826619-f9acddd0-f7ba-48fa-9b1a-0454b5beba52.webp)
+![](./archive/2025/assets/0222-0228/1740096871986-442a24ff-25d2-4e3a-b561-a9ffd718411b.webp)
 
-### 2. [TeXMe](https://github.com/susam/texme)
+### 2. [EhTagTranslation 译文数据库](https://github.com/EhTagTranslation/Database)
 
-一个轻量级的 JS 库，支持将 Markdown 自动渲染为网页内容。
+EhTagTranslation 项目的翻译数据。
 
-![](./archive/2024/assets/0720-0726/1721692638454-66110f3b-9d7d-4fdf-b5b0-c76ea1a0b527.webp)
+![](./archive/2024/assets/1221-1227/1734999131190-dbd053a1-b8eb-425a-aa19-3850fcaf98e6.webp)
 
-### 3. [MeetSpot](https://github.com/JasonRobertDestiny/MeetSpot)
+### 3. [水果导航](https://github.com/wubh2012/navsite)
 
-一个智能的会面地点推荐 agent，旨在帮助用户根据多个参与者的位置和特定需求，快速找到最合适的会面场所。无论是寻找安静的咖啡馆进行商务会谈，还是热闹的餐厅朋友聚餐，或是适合学习的图书馆，聚点都能为您提供智能化的推荐。
+一个基于飞书多维表格数据的导航网站。
 
-![](./archive/2025/assets/0913-0919/1758032951531-a3074fa2-192c-4a11-8662-f3b5c3e156be.webp)
+![](./archive/2025/assets/1108-1114/1762819468829-0a015faa-4376-443a-ac80-0c1ee9a0c7eb.webp)
 
 ## 二、软件
 
-### 1. [Termius](https://termius.com/)
+### 1. [FluentCleaner](https://github.com/builtbybel/FluentCleaner)
 
-一款跨平台的开源 SSH 连接客户端软件。 提供包括状态栏显示、自动保存密码、URL 超链接、可移植会话、会话过滤器、DLL 前端、时间戳、窗口透明度等功能。
+一款开源免费、基于 winapp2.ini 规则、对标 CCleaner 的 Windows 系统垃圾清理工具，提供 WinUI 现代版与 WinForms 经典双版本，无广告捆绑、轻量化安全纯净。
 
-![](./archive/2024/assets/0210-0216/image-20240108082005617.webp)
+![](./2026/assets/1010-1016/20260729080450450.webp)
 
-### 2. [小绿鲸英文文献阅读器](https://www.xljsci.com?regCode=7dOjVN)
+### 2. [Lattics](https://lattics.zineapi.com/zh-CN)
 
-一款集翻译、笔记、文献管理、文献汇报、写作功能于一体的云端英文文献阅读器，专注提高英文文献阅读效率，专为科研人员阅读文献而准备。
+「类脑式」知识管理笔记与卡片式写作。增强人类知识、提升知识创造效率。
 
-![](./archive/2025/assets/0308-0314/1741652315796-3fa27c4c-ebf0-4ba0-a0d9-b30a98e97c72.webp)
+![](./archive/2023/assets/1698018989642.webp)
 
-### 3. [EXCEL 必备工具箱](https://www.ahzll.top/)
+### 3. [fadetop](http://www.fadetop.com/)
 
-最方便实用的 EXCEL 必备工具，自带免费多标签的 EXCEL 工具箱，同时支持 32 位及 64 位 office 和 WPS，新版现已接入 DeepSeek 功能，轻松实现表格的一键智能自动化处理。
+定时提醒护眼屏保软件，设置后，可以在一定时间弹出屏保，提醒我们让眼睛休息一会儿。
 
-![](./archive/2025/assets/0607-0613/1749206153667-a43e4461-d303-40a1-b9bf-4aa571ba4498.webp)
+![](https://cdn.jsdelivr.net/gh/cunyu1943/weekly@main/docs/src/2024/assets/1116-1122/1732061064875-f899301e-3e05-458c-bfce-48dfddf085bf.webp)
 
 ## 三、网站
 
-### 1. [夸夸](https://kuakua.app/zh-CN)
+### 1. [官网下](https://guanwangxia.com)
 
-探索简单心理学、AI 工具、正念、治疗资源和生活方式。寻找简单的积极心理学、快乐的词汇、理论、任务和研究，提升幸福体验和幸福感。
+官网下人工核验软件厂商的官方 HTTPS 下载来源，快速找到 Windows、macOS、Linux 和移动端软件的官方下载入口。
 
-![](./archive/2025/assets/0510-0516/1747008357706-0ef7387e-ba46-4d82-8ba7-26a9f8d0078a.webp)
+![](./2026/assets/0926-1002/20260726091412133.webp)
 
-### 2. [轻壁纸](https://qingbizhi.com)
+### 2. [乡间郎中](https://www.xjlz365.com)
 
-高质量电脑壁纸分享，免费分享电脑壁纸、横屏壁纸、Bing 壁纸等等。
+中医文化，让养生深入你我健康生活，女性、男性、老人、儿童，我们用心让中医养生深入每个国人的点滴生活，更加健康、快乐，养生防病于未然，健康成就你我生活！
 
-![](./archive/2025/assets/1011-1017/1760141441271-9f8d7ee8-ef7e-4986-852a-a6e01ba98fad.webp)
+![](./archive/2025/assets/1011-1017/1760141582940-4f1c82c5-8240-4c8a-8cc3-c1467992a82d.webp)
 
-### 3. [新趣集](https://xinquji.com)
+### 3. [360 查字体](https://fonts.safe.360.cn/)
 
-一个产品发现社区，发现最新的网站，移动 App 和技术产品。
+查询字体版权，能否用于商业用途，避免侵权纠纷。
 
-![](./2026/assets/0509-0515/20260514211252763.webp)
+![](./archive/2023/assets/1701044292822.webp)
 
 ## 四、插件
 
-### 1. [手机模拟器 - 测试响应式网站](https://chromewebstore.google.com/detail/ckejmhbmlajgoklhgbapkiccekfoccmk?utm_source=item-share-cb)
+### 1. [新简录屏](https://chromewebstore.google.com/detail/新简录屏-新一代在线录屏演示工具/dihjfiakmdjknpoejlnocicebohlijpg?hl=zh-CN)
 
-在电脑上模拟智能手机和平板电脑，提供多种型号以测试您的移动网站和响应式网站。在多种设备上检查显示效果，为客户创建令人印象深刻的演示，并在测试中节省时间。
+新一代在线录屏演示工具，支持人像模式的屏幕录制，适合团队、销售、电商、在线课堂等各种类型场景！并且提供超长的使用时长，以及几乎无限的存储空间！而这些目前仅需要您现在安装插件即可享用，无需付费以及更多繁琐的订阅操作！支持如下核心功能：
 
-![](./archive/2025/assets/1101-1107/1762387193031-2c79aad2-9724-4b9f-a12b-11b90e0ecd3e.webp)
+-   流畅使用，一键开始
+-   云端录制，内存无忧
+-   自由水印，谨防盗版
+-   多种格式，快速标注
+-   异步协作，加速理解
 
-### 2. [cMouse](https://chromewebstore.google.com/detail/hjgakbkajdehinkmocngjmbpolaaockm?utm_source=item-share-cb)
+![](./archive/2023/assets/1699834120129.webp)
 
-一款面向高频浏览用户的 Chrome 鼠标手势扩展。它把鼠标手势、超级拖拽、摇杆手势和滚轮增强整合到一个轻量工具里，让后退、前进、关闭标签页、恢复标签页、搜索、翻译、复制和打开链接等常用操作更快完成。
+### 2. [Color Tab](https://chromewebstore.google.com/detail/color-tab/hchlgfaicmddilenlflajnmomalehbom)
 
-![](./2026/assets/1114-1120/20261119105631819.webp)
+一款新标签页插件，每次打开新标签都会展示来自 Color Hunt 精选的精美随机配色方案。
 
-### 3. [XML 格式化工具](https://chromewebstore.google.com/detail/nogokoemmdgggiojcpalgneggpijacea?utm_source=item-share-cb)
+![](./2026/assets/0912-0918/20260917180625503.webp)
 
-将 XML 文件格式化，以便于阅读和编辑。这个在线  XML 格式化工具确保您的代码整齐有序，缩进正确，从而更容易理解和处理。
+### 3. [酷学术](https://chromewebstore.google.com/detail/酷学术/angphjdghkpkjdbljdfabiphhkolenbn)
 
-![](./2026/assets/0425-0501/1777249330357.webp)
+智能在线辅助工具是专业的自主学习和学术研究辅助工具，该工具可以实现智能化的文献检索、即时翻译服务以及高效的引用管理功能适用于多种学习和研究应用场景。
+
+![](./archive/2024/assets/1123-1129/1732706923343-d393ce29-f76f-41b6-885f-39d1dca86707.webp)
 
 ## 五、资料
 
-### 1. [Thinking_in_Java_MindMapping](https://github.com/LjyYano/Thinking_in_Java_MindMapping)
+### 1. [容器网络](https://github.com/zhangguanzhang/simple-container-network-book)
 
-一个包含了博主的编程笔记、观影指南、读书笔记、生活感悟、Switch 游戏等内容的仓库。
+面向网络小白的基础容器网络科普，以作者从小白到现在的经历，积累的经验总结而来。
 
-![](./archive/2023/assets/1693200276259.webp)
+![](./archive/2024/assets/0810-0816/1723549035457-23cbbc84-c676-4fe7-981d-c86d81b17bd1.webp)
 
-### 2. [Quick Reference](https://github.com/jaywcjlove/reference)
+### 2. [AI 精准操作手册：从 Prompt 工程到认知导航](https://github.com/1Haschwalth/prompt-engineering)
 
-为了方便开发人员查阅技术栈，作者分享了这份快速参考备忘清单【速查表】，旨在帮助大家更好地使用相关技术。
+书中汇集了作者操作 deepseek 等模型的一手经验，将看似神秘的“提示词技巧”系统化为可学习、可复用的方法论。无论你是学生、创作者、开发者还是企业家，这些方法都能帮你把AI转化为持续的竞争优势。
 
-![](./archive/2025/assets/0419-0425/1745224191574-450f3ae0-1f95-423b-8e8d-786a19014fbc.webp)
+![](./archive/2025/assets/1122-1128/1763942950281-bd02922a-58c7-4bcc-aeb1-664291957195.webp)
 
-### 3. [WorkBuddy 实战蓝皮书](https://github.com/AlephAITech/WorkBuddyGuide)
+### 3. [前端笔试面试题](https://github.com/paddingme/Front-end-Web-Development-Interview-Question)
 
-开源的 WorkBuddy 实战蓝皮书：教程、真实工作流、Skills、MCP、自动化与多智能体实践。
+前端开发面试题大收集，收集了坐着做过的所有的前端面试笔试题，并根据自己的理解提供解答，以及一些关于前端找工作方面的经验等。
 
-![](./2026/assets/0829-0904/20260817094231624.webp)
+![](./archive/2024/assets/0928-1004/1727568104174-1dca0c80-b828-460a-be0d-1bed22db1755.webp)
 
 ## ✍️ 说明
 
