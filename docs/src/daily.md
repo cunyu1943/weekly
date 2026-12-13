@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 12 日
+# 每日推荐 · 2026 年 12 月 13 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,109 +28,110 @@ tag:
 
 ## 一、项目
 
-### 1. [XiaoMusic](https://github.com/hanxi/xiaomusic)
+### 1. [岛屿编辑器](https://github.com/isboyjc/isle-editor)
 
-解放小爱音箱，使用小爱音箱无限播放音乐，音乐使用 yt-dlp 下载。
+一款开源 Web 编辑器，支持富文本、块、markdown 编辑，高效且开箱即用，基于 prosemirror 和 tiptap。
 
-![](./archive/2025/assets/0222-0228/1740096871986-442a24ff-25d2-4e3a-b561-a9ffd718411b.webp)
+![](./2026/assets/0103-0109/1767572434298-9f7629b8-e49a-4b91-8e58-d53cd374e1f3.webp)
 
-### 2. [EhTagTranslation 译文数据库](https://github.com/EhTagTranslation/Database)
+### 2. [GoView](https://gitee.com/dromara/go-view)
 
-EhTagTranslation 项目的翻译数据。
+一个 `Vue3` 搭建的低代码数据可视化开发平台，将图表或页面元素封装为基础组件，无需编写代码即可完成业务需求。
 
-![](./archive/2024/assets/1221-1227/1734999131190-dbd053a1-b8eb-425a-aa19-3850fcaf98e6.webp)
+![](./archive/2024/assets/0101-0105/1701774668856.webp)
 
-### 3. [水果导航](https://github.com/wubh2012/navsite)
+### 3. [Muyang Flat Animation](https://github.com/yokel1121/muyang-flat-animation)
 
-一个基于飞书多维表格数据的导航网站。
+把一句中文口播、观点或抽象概念，制作成适合知识讲解视频的 “纸上钢笔线稿 + 选择性彩铅填色” 动画素材。
 
-![](./archive/2025/assets/1108-1114/1762819468829-0a015faa-4376-443a-ac80-0c1ee9a0c7eb.webp)
+![](./2026/assets/0822-0828/20260730182753729.webp)
 
 ## 二、软件
 
-### 1. [FluentCleaner](https://github.com/builtbybel/FluentCleaner)
+### 1. [Revezone](https://github.com/revezone/revezone)
 
-一款开源免费、基于 winapp2.ini 规则、对标 CCleaner 的 Windows 系统垃圾清理工具，提供 WinUI 现代版与 WinForms 经典双版本，无广告捆绑、轻量化安全纯净。
+一款以图形为中心、轻量级、本地优先的用于构建第二大脑的效率工具。支持 Excalidraw、Tldraw 白板和类 Notion 笔记。
 
-![](./2026/assets/1010-1016/20260729080450450.webp)
+![](./archive/2024/assets/0824-0830/1724889994510-6615b91a-fe9d-4686-8a67-3e5b6eab4ec4.webp)
 
-### 2. [Lattics](https://lattics.zineapi.com/zh-CN)
+### 2. [TraceTime 笔记](https://tracetime.xyz)
 
-「类脑式」知识管理笔记与卡片式写作。增强人类知识、提升知识创造效率。
+记录时刻，追踪生活。帮您轻松记录每一天的点滴，让美好瞬间永不遗忘。
 
-![](./archive/2023/assets/1698018989642.webp)
+![](./archive/2025/assets/0726-0801/1753833081630-1b0e9441-99c0-444a-8941-17020b077175.webp)
 
-### 3. [fadetop](http://www.fadetop.com/)
+### 3. [LinkAndroid](https://github.com/modstart-lib/linkandroid)
 
-定时提醒护眼屏保软件，设置后，可以在一定时间弹出屏保，提醒我们让眼睛休息一会儿。
+一个全能手机连接助手，方便快捷的连接 Android 和电脑，连接手机后可投屏、GIF/MP4 录屏、截屏、文件管理、手机操作等功能。
 
-![](https://cdn.jsdelivr.net/gh/cunyu1943/weekly@main/docs/src/2024/assets/1116-1122/1732061064875-f899301e-3e05-458c-bfce-48dfddf085bf.webp)
+![](./archive/2024/assets/1102-1108/1730766276653-9e2c8188-8dde-4919-b1c4-057325104fbd.webp)
 
 ## 三、网站
 
-### 1. [官网下](https://guanwangxia.com)
+### 1. [灵夕翻译](https://lingxifanyi.com)
 
-官网下人工核验软件厂商的官方 HTTPS 下载来源，快速找到 Windows、macOS、Linux 和移动端软件的官方下载入口。
+专业的 AI 文档翻译工具，支持多语言翻译、文档问答和智能润色。
 
-![](./2026/assets/0926-1002/20260726091412133.webp)
+![](./archive/2025/assets/1206-1212/1765238012725-13ac2bf6-4495-456f-a3eb-cd70721cdb1c.webp)
 
-### 2. [乡间郎中](https://www.xjlz365.com)
+### 2. [PDF24 Tools](https://tools.pdf24.org/zh/)
 
-中医文化，让养生深入你我健康生活，女性、男性、老人、儿童，我们用心让中医养生深入每个国人的点滴生活，更加健康、快乐，养生防病于未然，健康成就你我生活！
+合并、压缩、创建、编辑和转换PDF文件的免费在线PDF工具。快捷方便，无需安装，无需注册。
 
-![](./archive/2025/assets/1011-1017/1760141582940-4f1c82c5-8240-4c8a-8cc3-c1467992a82d.webp)
+![](./archive/2023/assets/1701216835527.webp)
 
-### 3. [360 查字体](https://fonts.safe.360.cn/)
+### 3. [ScreenshotSnap](https://screenshotsnap.com)
 
-查询字体版权，能否用于商业用途，避免侵权纠纷。
+免费的网站截图 API 服务。使用我们的 website screenshot generator 在线捕获任何网页截图。支持 WebP/PNG 格式，全球 CDN 加速，毫秒级响应。
 
-![](./archive/2023/assets/1701044292822.webp)
+![](./2026/assets/0131-0206/1769253375455-d25040c0-0d44-4468-b874-9df6e291e85b.webp)
 
 ## 四、插件
 
-### 1. [新简录屏](https://chromewebstore.google.com/detail/新简录屏-新一代在线录屏演示工具/dihjfiakmdjknpoejlnocicebohlijpg?hl=zh-CN)
+### 1. [Wikiwand](https://chromewebstore.google.com/detail/wikiwand-wikipedia-and-be/emffkefkbkpkgpdeeooapgaicgmcbolj)
 
-新一代在线录屏演示工具，支持人像模式的屏幕录制，适合团队、销售、电商、在线课堂等各种类型场景！并且提供超长的使用时长，以及几乎无限的存储空间！而这些目前仅需要您现在安装插件即可享用，无需付费以及更多繁琐的订阅操作！支持如下核心功能：
+基于 Wiki 已有的数据进行页面优化，相当于 Wiki 的增强主题，给用户带来更好的阅读体验。
 
--   流畅使用，一键开始
--   云端录制，内存无忧
--   自由水印，谨防盗版
--   多种格式，快速标注
--   异步协作，加速理解
+![](./archive/2024/assets/1102-1108/1730852188601-4bdcb738-1475-41c2-8144-1ca1a1c769ea.webp)
 
-![](./archive/2023/assets/1699834120129.webp)
+### 2. [RSShub Radar](https://chromewebstore.google.com/detail/rsshub-radar/kefjpfngnndepjbopdmoebkipbgkggaa)
 
-### 2. [Color Tab](https://chromewebstore.google.com/detail/color-tab/hchlgfaicmddilenlflajnmomalehbom)
+轻松查找和订阅 RSS 和 RSSHub，支持如下功能：
 
-一款新标签页插件，每次打开新标签都会展示来自 Color Hunt 精选的精美随机配色方案。
+-   轻松地发现并订阅与当前页面相关的 RSS 源。
+-   迅速探索并订阅当前页面支持的 RSSHub。
+-   快速识别当前网站支持的 RSSHub。
+-   支持一键式在各种平台上进行 RSS 订阅
 
-![](./2026/assets/0912-0918/20260917180625503.webp)
+![](./archive/2025/assets/0614-0620/1750205622823-aa909ec9-f8c1-412c-8207-361f34b04df2.webp)
 
-### 3. [酷学术](https://chromewebstore.google.com/detail/酷学术/angphjdghkpkjdbljdfabiphhkolenbn)
+### 3. [搜款助手](https://chromewebstore.google.com/detail/ekpdlaocahddpljdjpfefgpkpbbdpchl?utm_source=item-share-cb)
 
-智能在线辅助工具是专业的自主学习和学术研究辅助工具，该工具可以实现智能化的文献检索、即时翻译服务以及高效的引用管理功能适用于多种学习和研究应用场景。
+一款专业的图片搜同款货源工具，专为电商卖家、代购、采购人员等需要快速找货的用户设计。通过上传图片或区域截图，您可以快速找到同款商品和货源，大大提高找货效率。
 
-![](./archive/2024/assets/1123-1129/1732706923343-d393ce29-f76f-41b6-885f-39d1dca86707.webp)
+![](./2026/assets/0103-0109/1767571822241-29cada9b-4630-43c7-9f00-55abba6b0733.webp)
 
 ## 五、资料
 
-### 1. [容器网络](https://github.com/zhangguanzhang/simple-container-network-book)
+### 1. [Python 开发人员指南](https://github.com/python/devguide)
 
-面向网络小白的基础容器网络科普，以作者从小白到现在的经历，积累的经验总结而来。
+面向开发者的 CPython 官方贡献指南网站，讲解参与 Python 项目代码、文档、Issue 处理等开源贡献的完整流程与规范。
 
-![](./archive/2024/assets/0810-0816/1723549035457-23cbbc84-c676-4fe7-981d-c86d81b17bd1.webp)
+![](./2026/assets/0919-0925/20260827081008843.webp)
 
-### 2. [AI 精准操作手册：从 Prompt 工程到认知导航](https://github.com/1Haschwalth/prompt-engineering)
+### 2. [PyTorchDocs](https://github.com/fendouai/PyTorchDocs)
 
-书中汇集了作者操作 deepseek 等模型的一手经验，将看似神秘的“提示词技巧”系统化为可学习、可复用的方法论。无论你是学生、创作者、开发者还是企业家，这些方法都能帮你把AI转化为持续的竞争优势。
+PyTorch 官方中文教程包含 60 分钟快速入门教程，强化教程，计算机视觉，自然语言处理，生成对抗网络，强化学习。
 
-![](./archive/2025/assets/1122-1128/1763942950281-bd02922a-58c7-4bcc-aeb1-664291957195.webp)
+![](./archive/2025/assets/0111-0117/1736985568967-51d39699-9f86-4533-a995-5f28ef178a80.webp)
 
-### 3. [前端笔试面试题](https://github.com/paddingme/Front-end-Web-Development-Interview-Question)
+### 3. [强化学习教程](https://github.com/datawhalechina/easy-rl)
 
-前端开发面试题大收集，收集了坐着做过的所有的前端面试笔试题，并根据自己的理解提供解答，以及一些关于前端找工作方面的经验等。
+本书结合了李宏毅老师的 “深度强化学习”、周博磊老师的 “强化学习纲要”、李科浇老师的 “世界冠军带你从零实践强化学习” 公开课的精华内容，在理论严谨的基础上深入浅出地介绍马尔可夫决策过程、蒙特卡洛方法、时序差分方法、`Sarsa`、Q 学习等传统强化学习算法，以及策略梯度、近端策略优化、深度 Q 网络、深度确定性策略梯度等常见深度强化学习算法的基本概念和方法，并以大量生动有趣的例子帮助读者理解强化学习问题的建模过程以及核心算法的细节。
 
-![](./archive/2024/assets/0928-1004/1727568104174-1dca0c80-b828-460a-be0d-1bed22db1755.webp)
+此外，本书还提供较为全面的习题解答以及 `Python` 代码实现，可以让读者进行端到端、从理论到轻松实践的全生态学习，充分掌握强化学习算法的原理并能进行实战。
+
+![](./archive/2023/assets/1695708301057.webp)
 
 ## ✍️ 说明
 
