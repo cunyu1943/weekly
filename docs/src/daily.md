@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 13 日
+# 每日推荐 · 2026 年 12 月 14 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,110 +28,134 @@ tag:
 
 ## 一、项目
 
-### 1. [岛屿编辑器](https://github.com/isboyjc/isle-editor)
+### 1. [知了](https://github.com/wquguru/cicada)
 
-一款开源 Web 编辑器，支持富文本、块、markdown 编辑，高效且开箱即用，基于 prosemirror 和 tiptap。
+何会议、任何直播，没有语言障碍。听得懂，说得出，记得住。Mac、Windows、Linux 和 Android 上的实时纪要、双语记录、字幕与同声传译。
 
-![](./2026/assets/0103-0109/1767572434298-9f7629b8-e49a-4b91-8e58-d53cd374e1f3.webp)
+![](./2026/assets/1128-1204/20261124135044233.webp)
 
-### 2. [GoView](https://gitee.com/dromara/go-view)
+### 2. [Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin)
 
-一个 `Vue3` 搭建的低代码数据可视化开发平台，将图表或页面元素封装为基础组件，无需编写代码即可完成业务需求。
+给 Codex 桌面端换一张会呼吸的脸。外部主题/换肤工具，通过本机 CDP 注入，不改官方安装包。
 
-![](./archive/2024/assets/0101-0105/1701774668856.webp)
+![](./2026/assets/0718-0724/20260717074434190.webp)
 
-### 3. [Muyang Flat Animation](https://github.com/yokel1121/muyang-flat-animation)
+### 3. [BMM](https://github.com/Y80/bmm)
 
-把一句中文口播、观点或抽象概念，制作成适合知识讲解视频的 “纸上钢笔线稿 + 选择性彩铅填色” 动画素材。
+收纳、分享、探索优质网站，你的专属书签管家。
 
-![](./2026/assets/0822-0828/20260730182753729.webp)
+![](./archive/2025/assets/1004-1010/1759104321721-736ab83b-99ae-4dd1-847d-efd1a1e503ca.webp)
 
 ## 二、软件
 
-### 1. [Revezone](https://github.com/revezone/revezone)
+### 1. [微商截图侠](https://www.wsjtxia.com)
 
-一款以图形为中心、轻量级、本地优先的用于构建第二大脑的效率工具。支持 Excalidraw、Tldraw 白板和类 Notion 笔记。
+在线制作微信对话生成器和支付宝转账，微信聊天记录生成，免费微信对话在线制作，微信转账，支付宝聊天，微信余额，微信零钱，微信红包等截图，一款微商截图神器。
 
-![](./archive/2024/assets/0824-0830/1724889994510-6615b91a-fe9d-4686-8a67-3e5b6eab4ec4.webp)
+![](./archive/2025/assets/0405-0411/1744025204414-16ec753b-e924-44b8-a66b-4fa84b4241cc.webp)
 
-### 2. [TraceTime 笔记](https://tracetime.xyz)
+### 2. [File Converter](https://file-converter.org/)
 
-记录时刻，追踪生活。帮您轻松记录每一天的点滴，让美好瞬间永不遗忘。
+支持批量文件转换和压缩的软件，可集成到系统右键菜单中，支持电子书、视频、图片、文档、音频等多种类型文件转换。而且同时支持转换云端和离线文件，耗能少，速度也快，最重要的一点，完全免费！
 
-![](./archive/2025/assets/0726-0801/1753833081630-1b0e9441-99c0-444a-8941-17020b077175.webp)
+![](./archive/2023/assets/file-converter-usage.gif)
 
-### 3. [LinkAndroid](https://github.com/modstart-lib/linkandroid)
+### 3. [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR)
 
-一个全能手机连接助手，方便快捷的连接 Android 和电脑，连接手机后可投屏、GIF/MP4 录屏、截屏、文件管理、手机操作等功能。
+`OCR` 图片转文字识别软件，完全离线。截屏/批量导入图片，支持多国语言、合并段落、竖排文字。可排除水印区域，提取干净的文本，基于 `PaddleOCR` 。
 
-![](./archive/2024/assets/1102-1108/1730766276653-9e2c8188-8dde-4919-b1c4-057325104fbd.webp)
+![](./archive/2023/assets/1695177438928.webp)
 
 ## 三、网站
 
-### 1. [灵夕翻译](https://lingxifanyi.com)
+### 1. [异次元软件](https://www.iplaysoft.com/)
 
-专业的 AI 文档翻译工具，支持多语言翻译、文档问答和智能润色。
+极具人气和特色的软件网站！专注于推荐优秀软件、`APP` 应用和互联网资源，每篇图文评测都极其用心，并提供大量软件资源下载。
 
-![](./archive/2025/assets/1206-1212/1765238012725-13ac2bf6-4495-456f-a3eb-cd70721cdb1c.webp)
+![](./archive/2023/assets/1693873680114.webp)
 
-### 2. [PDF24 Tools](https://tools.pdf24.org/zh/)
+### 2. [中指云](https://www.cih-index.com/)
 
-合并、压缩、创建、编辑和转换PDF文件的免费在线PDF工具。快捷方便，无需安装，无需注册。
+中指云为中指研究院官网，为房地产企业、物业公司、金融机构、政府机关、高校等用户提供专业的房地产数据查询和房地产市场研究服务。
 
-![](./archive/2023/assets/1701216835527.webp)
+![](./archive/2024/assets/0615-0621/1718414959736-fbbeb44e-845c-40b5-97ec-62211539534d.webp)
 
-### 3. [ScreenshotSnap](https://screenshotsnap.com)
+### 3. [Badger](https://badges.toozhao.com/)
 
-免费的网站截图 API 服务。使用我们的 website screenshot generator 在线捕获任何网页截图。支持 WebP/PNG 格式，全球 CDN 加速，毫秒级响应。
+为你的网站生成独一无二的 `SVG` 图片，只要将该图片放到你网站的对应界面，就能通过它统计出该页面被访问的次数，一般用在 `Github` 主页统计访客数。
 
-![](./2026/assets/0131-0206/1769253375455-d25040c0-0d44-4468-b874-9df6e291e85b.webp)
+![](./archive/2023/assets/badger.png)
 
 ## 四、插件
 
-### 1. [Wikiwand](https://chromewebstore.google.com/detail/wikiwand-wikipedia-and-be/emffkefkbkpkgpdeeooapgaicgmcbolj)
+### 1. [Language Reactor](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)
 
-基于 Wiki 已有的数据进行页面优化，相当于 Wiki 的增强主题，给用户带来更好的阅读体验。
+一个强大的语言学习工具箱。 它可帮您发现、理解母语材料并从中学习。通过观看您正在学习的语言的电影和剧集，有效且愉快地提升您的语言技能。
 
-![](./archive/2024/assets/1102-1108/1730852188601-4bdcb738-1475-41c2-8144-1ca1a1c769ea.webp)
+![](./archive/2025/assets/0802-0808/1754316158380-e1e15e2e-dce2-41fc-b8d5-219d7c6f1db0.webp)
 
-### 2. [RSShub Radar](https://chromewebstore.google.com/detail/rsshub-radar/kefjpfngnndepjbopdmoebkipbgkggaa)
+### 2. [Global Speed: 视频速度控制](https://microsoftedge.microsoft.com/addons/detail/global-speed-视频速度控制/mjhlabbcmjflkpjknnicihkfnmbdfced)
 
-轻松查找和订阅 RSS 和 RSSHub，支持如下功能：
+1. **速度控制**
 
--   轻松地发现并订阅与当前页面相关的 RSS 源。
--   迅速探索并订阅当前页面支持的 RSSHub。
--   快速识别当前网站支持的 RSSHub。
--   支持一键式在各种平台上进行 RSS 订阅
+- 与几乎所有视频和音频流媒体站点兼容，包括 `Youtube`，`Netflix`，哔哩哔哩，腾讯视频，百度网盘，爱奇艺等。
+- 如果固定，标签可以有自己的播放速率。
+- `URL` 规则，可根据网站自动设置自定义播放速率。
+- 可选的快捷键来控制速度。
 
-![](./archive/2025/assets/0614-0620/1750205622823-aa909ec9-f8c1-412c-8207-361f34b04df2.webp)
+2. **媒体热键**
 
-### 3. [搜款助手](https://chromewebstore.google.com/detail/ekpdlaocahddpljdjpfefgpkpbbdpchl?utm_source=item-share-cb)
+- 倒带/前进，逐帧分析，调整音量，设置标记，转到标记，`AB` 重复等。
+- 选择您要优先用于媒体热键的视频/音频。
+- 热键可以处于全局模式，该模式允许您在使用其他程序时控制背景音乐或 `PiP` 视频。
 
-一款专业的图片搜同款货源工具，专为电商卖家、代购、采购人员等需要快速找货的用户设计。通过上传图片或区域截图，您可以快速找到同款商品和货源，大大提高找货效率。
+3. **筛选器**
 
-![](./2026/assets/0103-0109/1767571822241-29cada9b-4630-43c7-9f00-55abba6b0733.webp)
+- 在视频甚至整个页面上应用滤镜（反转，灰度，亮度，对比度，镜像等）。
+- 配置热键以切换反转，调整亮度或对比度等。
+
+4. **音效**
+
+- 效果包括音高变化，音量增强，`EQ` 等。
+- 可以延迟音频以解决同步问题。
+- 配置热键来调整音调，音量增强等。
+
+5. **隐私**
+
+- 无数据收集，无追踪器。
+
+6.   **使用场景**
+
+-   快速刷课
+-   学习教程视频时加速等
+
+![Global Speed：视频速度控制](./archive/2023/assets/global-speed.png)
+
+### 3. [允许复制](https://chromewebstore.google.com/detail/允许复制-启用右键/mmpljcghnbpkokhbkmfdmoagllopfmlm)
+
+在受保护的网站上启用复制：允许右键，解锁上下文菜单，启用文本高亮并允许复制。
+
+![](./archive/2024/assets/1221-1227/1735085328287-306eed2c-e2e2-4433-a791-930dad1c115c.webp)
 
 ## 五、资料
 
-### 1. [Python 开发人员指南](https://github.com/python/devguide)
+### 1. [手写字体制作教程](https://qingsu.link)
 
-面向开发者的 CPython 官方贡献指南网站，讲解参与 Python 项目代码、文档、Issue 处理等开源贡献的完整流程与规范。
+从零基础开始，手把手教你把手写字做成字体。涵盖手写样本准备、扫描矢量化、FontForge & Glyphs 全流程教程，打造独一无二的个人专属手写字体。
 
-![](./2026/assets/0919-0925/20260827081008843.webp)
+![](./2026/assets/0613-0619/1781001962.webp)
 
-### 2. [PyTorchDocs](https://github.com/fendouai/PyTorchDocs)
+### 2. [游戏开发-技术图谱](https://github.com/gonglei007/GameDevMind)
 
-PyTorch 官方中文教程包含 60 分钟快速入门教程，强化教程，计算机视觉，自然语言处理，生成对抗网络，强化学习。
+最全面的游戏开发技术图谱。帮助游戏开发者们在已知问题上节省时间，省出更多的精力投入到更有创造性的工作中去。
 
-![](./archive/2025/assets/0111-0117/1736985568967-51d39699-9f86-4533-a995-5f28ef178a80.webp)
+![](./archive/2024/assets/0420-0426/chrome_1710979127.webp)
 
-### 3. [强化学习教程](https://github.com/datawhalechina/easy-rl)
+### 3. [Awesome AI Pedia](https://github.com/Awesome-AI-Pedia/Awesome-AI-Pedia)
 
-本书结合了李宏毅老师的 “深度强化学习”、周博磊老师的 “强化学习纲要”、李科浇老师的 “世界冠军带你从零实践强化学习” 公开课的精华内容，在理论严谨的基础上深入浅出地介绍马尔可夫决策过程、蒙特卡洛方法、时序差分方法、`Sarsa`、Q 学习等传统强化学习算法，以及策略梯度、近端策略优化、深度 Q 网络、深度确定性策略梯度等常见深度强化学习算法的基本概念和方法，并以大量生动有趣的例子帮助读者理解强化学习问题的建模过程以及核心算法的细节。
+一个现代化 AI 知识库， 旨在为开发者提供全面的 AI 工具使用指南、最佳实践和实战经验分享。覆盖从 Claude Code、Cursor、MCP，到 Agent、Skills、Prompt 工程等主流 AI 方向。
 
-此外，本书还提供较为全面的习题解答以及 `Python` 代码实现，可以让读者进行端到端、从理论到轻松实践的全生态学习，充分掌握强化学习算法的原理并能进行实战。
-
-![](./archive/2023/assets/1695708301057.webp)
+![](./2026/assets/1205-1211/20261209173732915.webp)
 
 ## ✍️ 说明
 
