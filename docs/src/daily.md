@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 14 日
+# 每日推荐 · 2026 年 12 月 15 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,134 +28,125 @@ tag:
 
 ## 一、项目
 
-### 1. [知了](https://github.com/wquguru/cicada)
+### 1. [LogicFlow](https://github.com/didi/LogicFlow)
 
-何会议、任何直播，没有语言障碍。听得懂，说得出，记得住。Mac、Windows、Linux 和 Android 上的实时纪要、双语记录、字幕与同声传译。
+一款流程图编辑框架，提供了一系列流程图交互、编辑所必需的功能和灵活的节点自定义、插件等拓展机制。`LogicFlow` 支持前端研发自定义开发各种逻辑编排场景，如流程图、`ER` 图、`BPMN` 流程等。在工作审批配置、机器人逻辑编排、无代码平台流程配置都有较好的应用。
 
-![](./2026/assets/1128-1204/20261124135044233.webp)
+![](./archive/2023/assets/weekly2023-32-2.webp)
 
-### 2. [Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin)
+### 2. [FastBee](https://gitee.com/kerwincui/fastbee)
 
-给 Codex 桌面端换一张会呼吸的脸。外部主题/换肤工具，通过本机 CDP 注入，不改官方安装包。
+开源物联网平台，简单易用，更适合中小企业和个人学习使用。适用于智能家居、智慧办公、智慧社区、农业监测、水利监测、工业控制等。
 
-![](./2026/assets/0718-0724/20260717074434190.webp)
+后端采用 Spring boot；前端采用 Vue；消息服务器采用 EMQX；移动端支持微信小程序、安卓、苹果和 H5 采用 Uniapp；数据库采用 Mysql、TDengine 和 Redis；设备端支持 ESP32、ESP8266、树莓派、合宙等。
 
-### 3. [BMM](https://github.com/Y80/bmm)
+![](./archive/2024/assets/0420-0426/1713880230760-1574565a-9252-4022-97d9-d88fe32ed3f5.png)
 
-收纳、分享、探索优质网站，你的专属书签管家。
+### 3. [OneLook](https://github.com/QingJ01/onelook)
 
-![](./archive/2025/assets/1004-1010/1759104321721-736ab83b-99ae-4dd1-847d-efd1a1e503ca.webp)
+一款专注于沉浸式创作的思维导图应用。它摒弃了繁杂的 UI 干扰，结合了 Markdown 的流畅输入与 SVG 的高性能渲染，为您提供所见即所得的思考空间。数据完全存储于本地，隐私无忧。
+
+![](./2026/assets/0124-0130/1769423788891-c39ebe6b-0c1a-40f7-99e0-71fff1a24a66.webp)
 
 ## 二、软件
 
-### 1. [微商截图侠](https://www.wsjtxia.com)
+### 1. [ShareX](https://getsharex.com/)
 
-在线制作微信对话生成器和支付宝转账，微信聊天记录生成，免费微信对话在线制作，微信转账，支付宝聊天，微信余额，微信零钱，微信红包等截图，一款微商截图神器。
+一款支持截图、文件分享、图片上传的生产力工具，不过目前仅支持 `Windows` 平台。
 
-![](./archive/2025/assets/0405-0411/1744025204414-16ec753b-e924-44b8-a66b-4fa84b4241cc.webp)
+具有如下特点：
 
-### 2. [File Converter](https://file-converter.org/)
+-   完全开源免费
+-   轻巧却不失强大
+-   无广告
+-   支持录制 `Gif`
+-   支持多种截图方式（全屏、活动窗口、自定义、窗口菜单、滚动……）
+-   支持截图后的后续任务（贴图、打印、编辑、保存到文件、上传、`OCR`、粘贴到剪贴板、扫描二维码……）
+-   ……
 
-支持批量文件转换和压缩的软件，可集成到系统右键菜单中，支持电子书、视频、图片、文档、音频等多种类型文件转换。而且同时支持转换云端和离线文件，耗能少，速度也快，最重要的一点，完全免费！
+![](./archive/2023/assets/ShareX_Screenshot.png)
 
-![](./archive/2023/assets/file-converter-usage.gif)
+### 2. [VirtualBox](https://www.virtualbox.org/)
 
-### 3. [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR)
+一款开源免费的虚拟机管理软件，支持但不限于 Windows（NT 4.0、2000、XP、Server 2003、Vista、7、8、Windows 10 和 Windows 11)、DOS/Windows 3.x、Linux（2.4、2.6、3.x、4.x、5.x 和 6.x）、Solaris 和 OpenSolaris、OS/2、OpenBSD、NetBSD 和 FreeBSD 等系统中运行。
 
-`OCR` 图片转文字识别软件，完全离线。截屏/批量导入图片，支持多国语言、合并段落、竖排文字。可排除水印区域，提取干净的文本，基于 `PaddleOCR` 。
+![](./archive/2024/assets/0203-0209/1704710624981.webp)
 
-![](./archive/2023/assets/1695177438928.webp)
+### 3. [Tai](https://github.com/Planshit/Tai)
+
+在 Windows 上统计软件使用时长和网站浏览时长，帮助你了解自己把时间花在了什么地方，从而更好地做一些计划。或者，为了每周回顾自己的摸鱼成果。
+
+![](./archive/2024/assets/1123-1129/1732665911521-1dd45fa8-e684-4e1a-8bfd-2bfba5a3f527.webp)
 
 ## 三、网站
 
-### 1. [异次元软件](https://www.iplaysoft.com/)
+### 1. [Isocons](https://www.isocons.app)
 
-极具人气和特色的软件网站！专注于推荐优秀软件、`APP` 应用和互联网资源，每篇图文评测都极其用心，并提供大量软件资源下载。
+3D 等角图标库，提供了高质量的图标素材，设计师必备。
 
-![](./archive/2023/assets/1693873680114.webp)
+![](./archive/2025/assets/1220-1226/1766447813585-d76ff076-191a-4631-8f26-dc6870151fd4.webp)
 
-### 2. [中指云](https://www.cih-index.com/)
+### 2. [MingCute Icon](https://www.mingcute.com/)
 
-中指云为中指研究院官网，为房地产企业、物业公司、金融机构、政府机关、高校等用户提供专业的房地产数据查询和房地产市场研究服务。
+一套简洁精致的开源图标库，无论您是设计师还是开发人员，它都非常适合在网页和移动设备中使用。
 
-![](./archive/2024/assets/0615-0621/1718414959736-fbbeb44e-845c-40b5-97ec-62211539534d.webp)
+![](./archive/2024/assets/1012-1018/1728605489196-e69288ee-39f1-4888-b854-dad445122efb.webp)
 
-### 3. [Badger](https://badges.toozhao.com/)
+### 3. [白日梦](https://aibrm.com)
 
-为你的网站生成独一无二的 `SVG` 图片，只要将该图片放到你网站的对应界面，就能通过它统计出该页面被访问的次数，一般用在 `Github` 主页统计访客数。
+一款领先的文生视频类 AIGC 创作平台，专注于 AI 视频内容生成，提供 AI 生成视频教程、AI 文生视频、AI 动态画面、AI 形象生成、人物/场景一致性等创作技巧及成功案例，助您快速上手并打造专业级视频内容。
 
-![](./archive/2023/assets/badger.png)
+![](./archive/2025/assets/0111-0117/1736813303003-757aa25a-e9d8-40ba-9225-049478d7b254.webp)
 
 ## 四、插件
 
-### 1. [Language Reactor](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)
+### 1. [GS Helper](https://chromewebstore.google.com/detail/gs-helper-谷歌搜索和谷歌学术助手/jknbccibkbeiakegoengboimefmadcpn)
 
-一个强大的语言学习工具箱。 它可帮您发现、理解母语材料并从中学习。通过观看您正在学习的语言的电影和剧集，有效且愉快地提升您的语言技能。
+专为科研人员、学术组织、高校学生提供科学研究、学术查询，进行论文、文献、期刊等资料查询、研究学习的一款免费工具。
 
-![](./archive/2025/assets/0802-0808/1754316158380-e1e15e2e-dce2-41fc-b8d5-219d7c6f1db0.webp)
+![](./archive/2024/assets/1123-1129/1732706827577-79d5034b-87f0-46fc-96c4-30c1c44509db.webp)
 
-### 2. [Global Speed: 视频速度控制](https://microsoftedge.microsoft.com/addons/detail/global-speed-视频速度控制/mjhlabbcmjflkpjknnicihkfnmbdfced)
+### 2. [超级复制](https://chromewebstore.google.com/detail/supercopy-超级复制/onepmapfbjohnegdmfhndpefjkppbjkm)
 
-1. **速度控制**
+在禁止复制、禁止右键、禁止选择的站点，一键复制，一键粘贴，一键选择，启用右键，启用复制，启用选择，启用粘贴。
 
-- 与几乎所有视频和音频流媒体站点兼容，包括 `Youtube`，`Netflix`，哔哩哔哩，腾讯视频，百度网盘，爱奇艺等。
-- 如果固定，标签可以有自己的播放速率。
-- `URL` 规则，可根据网站自动设置自定义播放速率。
-- 可选的快捷键来控制速度。
+主要特性：
 
-2. **媒体热键**
+1、一键破解 `js` 方式的禁止复制网站。
 
-- 倒带/前进，逐帧分析，调整音量，设置标记，转到标记，`AB` 重复等。
-- 选择您要优先用于媒体热键的视频/音频。
-- 热键可以处于全局模式，该模式允许您在使用其他程序时控制背景音乐或 `PiP` 视频。
+2、一键破解 `css` 方式的禁止复制网站。
 
-3. **筛选器**
+3、具有记忆功能，下次打开相同页面自动破解禁止复制。
 
-- 在视频甚至整个页面上应用滤镜（反转，灰度，亮度，对比度，镜像等）。
-- 配置热键以切换反转，调整亮度或对比度等。
+4、具有联想功能，打开同站点其他页面自动破解禁止复制。
 
-4. **音效**
+![](./archive/2023/assets/1701172656126.webp)
 
-- 效果包括音高变化，音量增强，`EQ` 等。
-- 可以延迟音频以解决同步问题。
-- 配置热键来调整音调，音量增强等。
+### 3. [心流鼠标手势](https://chromewebstore.google.com/detail/fnldhkfidchnjiokpoemdhoejmaojkgp?utm_source=item-share-cb)
 
-5. **隐私**
+一款追求极致流畅与隐私保护的开源 Chrome 鼠标手势扩展。通过自然的鼠标滑动，助您无缝操控浏览器，真正进入专注高效的“心流”状态。
 
-- 无数据收集，无追踪器。
-
-6.   **使用场景**
-
--   快速刷课
--   学习教程视频时加速等
-
-![Global Speed：视频速度控制](./archive/2023/assets/global-speed.png)
-
-### 3. [允许复制](https://chromewebstore.google.com/detail/允许复制-启用右键/mmpljcghnbpkokhbkmfdmoagllopfmlm)
-
-在受保护的网站上启用复制：允许右键，解锁上下文菜单，启用文本高亮并允许复制。
-
-![](./archive/2024/assets/1221-1227/1735085328287-306eed2c-e2e2-4433-a791-930dad1c115c.webp)
+![](./2026/assets/0131-0206/1770250158497-2aa115e8-d146-41e1-bdf7-13cb840227a7.webp)
 
 ## 五、资料
 
-### 1. [手写字体制作教程](https://qingsu.link)
+### 1. [WorkBuddy 实战蓝皮书](https://github.com/AlephAITech/WorkBuddyGuide)
 
-从零基础开始，手把手教你把手写字做成字体。涵盖手写样本准备、扫描矢量化、FontForge & Glyphs 全流程教程，打造独一无二的个人专属手写字体。
+开源的 WorkBuddy 实战蓝皮书：教程、真实工作流、Skills、MCP、自动化与多智能体实践。
 
-![](./2026/assets/0613-0619/1781001962.webp)
+![](./2026/assets/0829-0904/20260817094231624.webp)
 
-### 2. [游戏开发-技术图谱](https://github.com/gonglei007/GameDevMind)
+### 2. [Web](https://github.com/Daotin/Web)
 
-最全面的游戏开发技术图谱。帮助游戏开发者们在已知问题上节省时间，省出更多的精力投入到更有创造性的工作中去。
+从零开始学 `Web` 前端系列图文教程，从零开始一步步带你进入前端的世界。
 
-![](./archive/2024/assets/0420-0426/chrome_1710979127.webp)
+![](./archive/2023/assets/1700525288808.webp)
 
-### 3. [Awesome AI Pedia](https://github.com/Awesome-AI-Pedia/Awesome-AI-Pedia)
+### 3. [Dive into LangGraph](https://github.com/luochang212/dive-into-langgraph)
 
-一个现代化 AI 知识库， 旨在为开发者提供全面的 AI 工具使用指南、最佳实践和实战经验分享。覆盖从 Claude Code、Cursor、MCP，到 Agent、Skills、Prompt 工程等主流 AI 方向。
+LangGraph 是由 LangChain 团队开发的开源智能体框架，责工作流和状态管理，仓库着重介绍该框架的实践。
 
-![](./2026/assets/1205-1211/20261209173732915.webp)
+![](./archive/2025/assets/1129-1205/1764634020665-e0d06341-aa5e-4b59-b766-4fee0bae83d2.webp)
 
 ## ✍️ 说明
 
