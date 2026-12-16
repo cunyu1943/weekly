@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 15 日
+# 每日推荐 · 2026 年 12 月 16 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,125 +28,113 @@ tag:
 
 ## 一、项目
 
-### 1. [LogicFlow](https://github.com/didi/LogicFlow)
+### 1. [hexo-bilibili-bangumi](https://github.com/HCLonely/hexo-bilibili-bangumi)
 
-一款流程图编辑框架，提供了一系列流程图交互、编辑所必需的功能和灵活的节点自定义、插件等拓展机制。`LogicFlow` 支持前端研发自定义开发各种逻辑编排场景，如流程图、`ER` 图、`BPMN` 流程等。在工作审批配置、机器人逻辑编排、无代码平台流程配置都有较好的应用。
+通过简单配置，即可为 Hexo 博客添加哔哩哔哩/Bangumi 追番/追剧页面，让你的博客不再单调。
 
-![](./archive/2023/assets/weekly2023-32-2.webp)
+![](./archive/2025/assets/0308-0314/1741650710901-27ec4f8e-7e0a-408f-b55a-44200739224a.webp)
 
-### 2. [FastBee](https://gitee.com/kerwincui/fastbee)
+### 2. [打滑作业平台](https://github.com/cubewhy/skid-homework)
 
-开源物联网平台，简单易用，更适合中小企业和个人学习使用。适用于智能家居、智慧办公、智慧社区、农业监测、水利监测、工业控制等。
+开源 AI 家庭作业解答器, 为自学者节省时间的学习平台。
 
-后端采用 Spring boot；前端采用 Vue；消息服务器采用 EMQX；移动端支持微信小程序、安卓、苹果和 H5 采用 Uniapp；数据库采用 Mysql、TDengine 和 Redis；设备端支持 ESP32、ESP8266、树莓派、合宙等。
+![](./archive/2025/assets/1108-1114/1762819365662-16b9500b-0308-45b0-b6c5-ae098fa5d77c.webp)
 
-![](./archive/2024/assets/0420-0426/1713880230760-1574565a-9252-4022-97d9-d88fe32ed3f5.png)
+### 3. [Green Wall](https://github.com/Codennnn/Green-Wall)
 
-### 3. [OneLook](https://github.com/QingJ01/onelook)
+一个强大的 Web 工具，帮你更轻松地回顾自己在 GitHub 上多年来的贡献记录。它可以把你的贡献数据生成精美的图片，还能提供 AI 驱动的年度报告，方便保存与分享。
 
-一款专注于沉浸式创作的思维导图应用。它摒弃了繁杂的 UI 干扰，结合了 Markdown 的流畅输入与 SVG 的高性能渲染，为您提供所见即所得的思考空间。数据完全存储于本地，隐私无忧。
-
-![](./2026/assets/0124-0130/1769423788891-c39ebe6b-0c1a-40f7-99e0-71fff1a24a66.webp)
+![](./2026/assets/0110-0116/1767794599498-538d6e74-aa9f-4226-80ce-4a8a8c20901b.webp)
 
 ## 二、软件
 
-### 1. [ShareX](https://getsharex.com/)
+### 1. [TeamViewer](https://www.teamviewer.cn/cn/)
 
-一款支持截图、文件分享、图片上传的生产力工具，不过目前仅支持 `Windows` 平台。
+一个能在任何防火墙和 `NAT` 代理的后台用于远程控制，桌面共享和文件传输的简单且快速的解决方案。为了连接到另一台计算机，只需要在两台计算机上同时运行 `TeamViewer` 即可，而不需要进行安装。该软件第一次启动在两台计算机上自动生成 `ID`。只需要输入对方 `ID` 到 `TeamViewer` 即可建立连接。
 
-具有如下特点：
+目前，该软件面向个人使用免费，不过有广告弹窗，而且如果长期使用还会判定为商业行为，会在 5 分钟内强制断连。
 
--   完全开源免费
--   轻巧却不失强大
--   无广告
--   支持录制 `Gif`
--   支持多种截图方式（全屏、活动窗口、自定义、窗口菜单、滚动……）
--   支持截图后的后续任务（贴图、打印、编辑、保存到文件、上传、`OCR`、粘贴到剪贴板、扫描二维码……）
--   ……
+![](./archive/2023/assets/image.74xq3tmbi0o0.webp)
 
-![](./archive/2023/assets/ShareX_Screenshot.png)
+### 2. [res-downloader](https://github.com/putyy/res-downloader)
 
-### 2. [VirtualBox](https://www.virtualbox.org/)
+一款基于 Go + Wails 的跨平台资源下载工具，简洁易用，支持多种资源嗅探与下载。
 
-一款开源免费的虚拟机管理软件，支持但不限于 Windows（NT 4.0、2000、XP、Server 2003、Vista、7、8、Windows 10 和 Windows 11)、DOS/Windows 3.x、Linux（2.4、2.6、3.x、4.x、5.x 和 6.x）、Solaris 和 OpenSolaris、OS/2、OpenBSD、NetBSD 和 FreeBSD 等系统中运行。
+![](./2026/assets/0620-0626/20260607191107003.webp)
 
-![](./archive/2024/assets/0203-0209/1704710624981.webp)
+### 3. [EV 录屏](https://www.ieway.cn/evcapture.html)
 
-### 3. [Tai](https://github.com/Planshit/Tai)
+一款免费无水印，集视频录制与直播功能于一身的桌面录屏软件。
 
-在 Windows 上统计软件使用时长和网站浏览时长，帮助你了解自己把时间花在了什么地方，从而更好地做一些计划。或者，为了每周回顾自己的摸鱼成果。
+官方号称无水印、无限制，想录就录！承诺以下功能使用无限制，永久免费：
 
-![](./archive/2024/assets/1123-1129/1732665911521-1dd45fa8-e684-4e1a-8bfd-2bfba5a3f527.webp)
+1.   组合录制
+2.   音频采集
+3.   场景编辑
+4.   直播推流
+5.   定时录制
+
+![](./archive/2023/assets/ev-capture.png)
 
 ## 三、网站
 
-### 1. [Isocons](https://www.isocons.app)
+### 1. [doyoudo](https://www.doyoudo.com)
 
-3D 等角图标库，提供了高质量的图标素材，设计师必备。
+专注于创意设计软件学习的网站，里边有 PS、PR、AE 等各种后期软件的教程。
 
-![](./archive/2025/assets/1220-1226/1766447813585-d76ff076-191a-4631-8f26-dc6870151fd4.webp)
+![](./2026/assets/0214-0220/1769599295328-df783421-3a90-4db7-a08c-19c1f917571f.webp)
 
-### 2. [MingCute Icon](https://www.mingcute.com/)
+### 2. [素材 SoSo](https://clipso.agilestudio.cn)
 
-一套简洁精致的开源图标库，无论您是设计师还是开发人员，它都非常适合在网页和移动设备中使用。
+一个 AI 智能素材搜索引擎，能帮助内容创作者快速找到免版权视频和图片素材。
 
-![](./archive/2024/assets/1012-1018/1728605489196-e69288ee-39f1-4888-b854-dad445122efb.webp)
+![](./archive/2025/assets/0705-0711/1751635546083-3300af3d-8b89-44b8-a7d3-747660139dd9.webp)
 
-### 3. [白日梦](https://aibrm.com)
+### 3. [摸摸鱼热榜](https://momoyu.cc/)
 
-一款领先的文生视频类 AIGC 创作平台，专注于 AI 视频内容生成，提供 AI 生成视频教程、AI 文生视频、AI 动态画面、AI 形象生成、人物/场景一致性等创作技巧及成功案例，助您快速上手并打造专业级视频内容。
+提供了各大热门网站的聚合信息、热榜、榜单，包括了知乎、微博、虎扑、V2EX、贴吧、抖音、今日头条等等，一分钟轻松了解全网最新资讯。
 
-![](./archive/2025/assets/0111-0117/1736813303003-757aa25a-e9d8-40ba-9225-049478d7b254.webp)
+![](./archive/2025/assets/0208-0214/20250207105304624.webp)
 
 ## 四、插件
 
-### 1. [GS Helper](https://chromewebstore.google.com/detail/gs-helper-谷歌搜索和谷歌学术助手/jknbccibkbeiakegoengboimefmadcpn)
+### 1. [Odoo Debug](https://chromewebstore.google.com/detail/odoo-debug/hmdmhilocobgohohpdpolmibjklfgkbi)
 
-专为科研人员、学术组织、高校学生提供科学研究、学术查询，进行论文、文献、期刊等资料查询、研究学习的一款免费工具。
+一款简洁轻快的 Odoo 插件，支持鼠标点击与快捷键一键切换 Odoo 调试模式和带资源的调试模式，快捷键可自定义。
 
-![](./archive/2024/assets/1123-1129/1732706827577-79d5034b-87f0-46fc-96c4-30c1c44509db.webp)
+![](./2026/assets/0912-0918/20260917180929712.webp)
 
-### 2. [超级复制](https://chromewebstore.google.com/detail/supercopy-超级复制/onepmapfbjohnegdmfhndpefjkppbjkm)
+### 2. [多重 URL 打开器](https://chromewebstore.google.com/detail/multiple-url-opener/jfanmjbbnmijbkhgnkpbaclkfeliinob)
 
-在禁止复制、禁止右键、禁止选择的站点，一键复制，一键粘贴，一键选择，启用右键，启用复制，启用选择，启用粘贴。
+快速打开 URL，批量 URL  打开器彻底改变你的浏览方式，最大限度地提高你的在线效率。
 
-主要特性：
+![](./archive/2025/assets/1220-1226/1766534444273-b60896bf-19aa-4dd5-a9cc-a2851e4fd675.webp)
 
-1、一键破解 `js` 方式的禁止复制网站。
+### 3. [暗色主题 - 网络暗色阅读器](https://chromewebstore.google.com/detail/ljjmnbjaapnggdiibfleeiaookhcodnl?utm_source=item-share-cb)
 
-2、一键破解 `css` 方式的禁止复制网站。
+可以将任何网页切换到暗色模式。使用暗色阅读器或改变屏幕亮度，照顾你的眼睛。
 
-3、具有记忆功能，下次打开相同页面自动破解禁止复制。
-
-4、具有联想功能，打开同站点其他页面自动破解禁止复制。
-
-![](./archive/2023/assets/1701172656126.webp)
-
-### 3. [心流鼠标手势](https://chromewebstore.google.com/detail/fnldhkfidchnjiokpoemdhoejmaojkgp?utm_source=item-share-cb)
-
-一款追求极致流畅与隐私保护的开源 Chrome 鼠标手势扩展。通过自然的鼠标滑动，助您无缝操控浏览器，真正进入专注高效的“心流”状态。
-
-![](./2026/assets/0131-0206/1770250158497-2aa115e8-d146-41e1-bdf7-13cb840227a7.webp)
+![](./2026/assets/1010-1016/20261012081538786.webp)
 
 ## 五、资料
 
-### 1. [WorkBuddy 实战蓝皮书](https://github.com/AlephAITech/WorkBuddyGuide)
+### 1. [ML-NLP](https://github.com/NLP-LOVE/ML-NLP)
 
-开源的 WorkBuddy 实战蓝皮书：教程、真实工作流、Skills、MCP、自动化与多智能体实践。
+机器学习 (Machine Learning)、深度学习 (Deep Learning)、NLP 面试中常考到的知识点和代码实现，也是作为一个算法工程师必会的理论基础知识。
 
-![](./2026/assets/0829-0904/20260817094231624.webp)
+![](./archive/2025/assets/0329-0404/1743639241220-72494dd8-dff1-4469-8340-1a448068dbf8.webp)
 
-### 2. [Web](https://github.com/Daotin/Web)
+### 2. [具身智能技术指南](https://github.com/TianxingChen/Embodied-AI-Guide)
 
-从零开始学 `Web` 前端系列图文教程，从零开始一步步带你进入前端的世界。
+具身智能入门的路径以及高质量信息的总结，期望是按照路线学习走完后，能够帮助新手快速建立关于这个领域的认知，帮助他们入门。
 
-![](./archive/2023/assets/1700525288808.webp)
+![](./archive/2025/assets/0802-0808/1754564560631-2c45d916-fa0c-4171-aadf-6ee1510a45ba.webp)
 
-### 3. [Dive into LangGraph](https://github.com/luochang212/dive-into-langgraph)
+### 3. [动手学大模型](https://github.com/Lordog/dive-into-llms)
 
-LangGraph 是由 LangChain 团队开发的开源智能体框架，责工作流和状态管理，仓库着重介绍该框架的实践。
+《动手学大模型》系列编程实践教程，由上海交通大学 2024 年春季《人工智能安全技术》课程（NIS3353）讲义拓展而来，旨在提供大模型相关的入门编程参考。本教程属公益性质、完全免费。通过简单实践，帮助同学们快速入门大模型，更好地开展课程设计或学术研究。
 
-![](./archive/2025/assets/1129-1205/1764634020665-e0d06341-aa5e-4b59-b766-4fee0bae83d2.webp)
+![](./archive/2025/assets/0705-0711/1752019942257-4961fb54-59f8-404e-82a0-324f093e8075.webp)
 
 ## ✍️ 说明
 
