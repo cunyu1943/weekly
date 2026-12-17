@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 16 日
+# 每日推荐 · 2026 年 12 月 17 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,113 +28,122 @@ tag:
 
 ## 一、项目
 
-### 1. [hexo-bilibili-bangumi](https://github.com/HCLonely/hexo-bilibili-bangumi)
+### 1. [迅排设计](https://github.com/palxiao/poster-design)
 
-通过简单配置，即可为 Hexo 博客添加哔哩哔哩/Bangumi 追番/追剧页面，让你的博客不再单调。
+一款漂亮且功能强大的在线海报设计器，图片编辑器，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频 / 公众号封面等。
 
-![](./archive/2025/assets/0308-0314/1741650710901-27ec4f8e-7e0a-408f-b55a-44200739224a.webp)
+![](./archive/2024/assets/0330-0405/chrome_1710979429.webp)
 
-### 2. [打滑作业平台](https://github.com/cubewhy/skid-homework)
+### 2. [TLog](https://gitee.com/dromara/TLog)
 
-开源 AI 家庭作业解答器, 为自学者节省时间的学习平台。
+一个轻量级的分布式日志标记追踪神器，10 分钟即可接入，自动对日志打标签完成微服务的链路追踪。支持 `log4j`，`log4j2`，`logback` 三大日志框架，支持 `Dubbo`，`Dubbox`，`Spring Cloud` 三大 `RPC` 框架。
 
-![](./archive/2025/assets/1108-1114/1762819365662-16b9500b-0308-45b0-b6c5-ae098fa5d77c.webp)
+![](./archive/2023/assets/1692069223547.webp)
 
-### 3. [Green Wall](https://github.com/Codennnn/Green-Wall)
+### 3. [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy)
 
-一个强大的 Web 工具，帮你更轻松地回顾自己在 GitHub 上多年来的贡献记录。它可以把你的贡献数据生成精美的图片，还能提供 AI 驱动的年度报告，方便保存与分享。
+在自述文件中添加动态生成的 `GitHub Stat` 奖杯，支持多种主题，还支持自定义大小。
 
-![](./2026/assets/0110-0116/1767794599498-538d6e74-aa9f-4226-80ce-4a8a8c20901b.webp)
+![](./archive/2023/assets/image.3f55tam17940.webp)
 
 ## 二、软件
 
-### 1. [TeamViewer](https://www.teamviewer.cn/cn/)
+### 1. [LKY Office Tools](https://github.com/OdysseusYuan/LKY_OfficeTools)
 
-一个能在任何防火墙和 `NAT` 代理的后台用于远程控制，桌面共享和文件传输的简单且快速的解决方案。为了连接到另一台计算机，只需要在两台计算机上同时运行 `TeamViewer` 即可，而不需要进行安装。该软件第一次启动在两台计算机上自动生成 `ID`。只需要输入对方 `ID` 到 `TeamViewer` 即可建立连接。
+一键自动化 下载、安装、激活 Office 的利器。绿色、开源、安全、无毒。目前支持以下功能：
 
-目前，该软件面向个人使用免费，不过有广告弹窗，而且如果长期使用还会判定为商业行为，会在 5 分钟内强制断连。
+- 一键快速下载、安装、激活最新版 Microsoft Office 软件。
+- 用户可在安装 Word、PPT、Excel 的同时，根据软件提示，自助安装其它组件，包括： Outlook、OneNote、Access、Visio、Project、Publisher、Teams、OneDrive、Lync/Skype。
+- 工具可自动识别不同的操作系统架构，自动下载适配版本的 Office。
+- 本工具激活 Office 的方式为正版激活模式，不会篡改任何系统文件。
+- 当系统中存在多个冗余 Office 版本时，本工具在用户同意的情况下，可实现自动升级。
 
-![](./archive/2023/assets/image.74xq3tmbi0o0.webp)
+![](./archive/2024/assets/0217-0223/1704887762613.webp)
 
-### 2. [res-downloader](https://github.com/putyy/res-downloader)
+### 2. [智谱 AI 输入法](https://autoglm.zhipuai.cn/autotyper)
 
-一款基于 Go + Wails 的跨平台资源下载工具，简洁易用，支持多种资源嗅探与下载。
+智谱 AI 输入法是一款智能的 AI 语音输入工具，通过说话就能实现高效创作，告别繁琐打字，说话即成文。
 
-![](./2026/assets/0620-0626/20260607191107003.webp)
+![](./archive/2025/assets/1213-1219/1765930269013-579bfc2c-5443-47d6-a0ad-711b21833a62.webp)
 
-### 3. [EV 录屏](https://www.ieway.cn/evcapture.html)
+### 3. [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher)
 
-一款免费无水印，集视频录制与直播功能于一身的桌面录屏软件。
+Windows 快速文件搜索和应用启动器，支持插件。
 
-官方号称无水印、无限制，想录就录！承诺以下功能使用无限制，永久免费：
-
-1.   组合录制
-2.   音频采集
-3.   场景编辑
-4.   直播推流
-5.   定时录制
-
-![](./archive/2023/assets/ev-capture.png)
+![](./2026/assets/0131-0206/1769682687948-081befdc-02e7-4401-8047-832da9334cc1.webp)
 
 ## 三、网站
 
-### 1. [doyoudo](https://www.doyoudo.com)
+### 1. [发现 TV](https://faxiantv.com)
 
-专注于创意设计软件学习的网站，里边有 PS、PR、AE 等各种后期软件的教程。
+一个免费在线影视搜索与观看平台，支持多个影视源搜索与观看，无需注册即可使用。
 
-![](./2026/assets/0214-0220/1769599295328-df783421-3a90-4db7-a08c-19c1f917571f.webp)
+![](./archive/2025/assets/0524-0530/1748217867146-1d03aff6-c672-45f8-9195-d11a66813f17.webp)
 
-### 2. [素材 SoSo](https://clipso.agilestudio.cn)
+### 2. [琅琅配音](https://www.lang123.top)
 
-一个 AI 智能素材搜索引擎，能帮助内容创作者快速找到免版权视频和图片素材。
+一款卓越的智能文本转语音工具，提供语音合成服务。拥有全网最受欢迎的 1100+ AI 主播，支持中文、英语、德语、法语等 80 多种语言，以及高兴、悲伤、兴奋等 10 多种情感风格。
 
-![](./archive/2025/assets/0705-0711/1751635546083-3300af3d-8b89-44b8-a7d3-747660139dd9.webp)
+![](./archive/2025/assets/0419-0425/1744718347552-e07644a8-bd9e-48c8-86ce-b95916b63e60.webp)
 
-### 3. [摸摸鱼热榜](https://momoyu.cc/)
+### 3. [MSDN-山己几子木](https://msdn.sjjzm.com/)
 
-提供了各大热门网站的聚合信息、热榜、榜单，包括了知乎、微博、虎扑、V2EX、贴吧、抖音、今日头条等等，一分钟轻松了解全网最新资讯。
+站内提供 `Windows 11`、`Windows 10`、`Windows 8.1`、`Windows 8`、`Windows 7`、`Windows XP` 的 `MSDN` 镜像资源展示及下载。
 
-![](./archive/2025/assets/0208-0214/20250207105304624.webp)
+![](./archive/2024/assets/0113-0119/image-20231201081936486.webp)
 
 ## 四、插件
 
-### 1. [Odoo Debug](https://chromewebstore.google.com/detail/odoo-debug/hmdmhilocobgohohpdpolmibjklfgkbi)
+### 1. [Fatkun 图片批量下载](https://chromewebstore.google.com/detail/mojcdcedhidldcgaokbelcmffoaengkj?utm_source=item-share-cb)
 
-一款简洁轻快的 Odoo 插件，支持鼠标点击与快捷键一键切换 Odoo 调试模式和带资源的调试模式，快捷键可自定义。
+批量下载图片，支持如下功能：
 
-![](./2026/assets/0912-0918/20260917180929712.webp)
+-   自动分组图片
+-   下载高清图片
+-   支持主流电商网站
+-   可以打开多个页面，然后通过下载所有页面下载所有图片。
 
-### 2. [多重 URL 打开器](https://chromewebstore.google.com/detail/multiple-url-opener/jfanmjbbnmijbkhgnkpbaclkfeliinob)
+![](./archive/2025/assets/1206-1212/1765325431481-71149a57-64ec-4811-9379-141c53820028.webp)
 
-快速打开 URL，批量 URL  打开器彻底改变你的浏览方式，最大限度地提高你的在线效率。
+### 2. [Smart TOC](https://chrome.google.com/webstore/detail/smart-toc/lifgeihcfpkmmlfjbailfpfhbahhibba)
 
-![](./archive/2025/assets/1220-1226/1766534444273-b60896bf-19aa-4dd5-a9cc-a2851e4fd675.webp)
+根据打开网页的内容自动生成目录，便于我们浏览与跳转。
 
-### 3. [暗色主题 - 网络暗色阅读器](https://chromewebstore.google.com/detail/ljjmnbjaapnggdiibfleeiaookhcodnl?utm_source=item-share-cb)
+-   按需使用
+-   生成的目录面板支持拖动
+-   点击标题可跳转对应位置
+-   高亮当前标题
+-   ……
 
-可以将任何网页切换到暗色模式。使用暗色阅读器或改变屏幕亮度，照顾你的眼睛。
+![](./archive/2023/assets/image.2ysxr06oyjm0.webp)
 
-![](./2026/assets/1010-1016/20261012081538786.webp)
+### 3. [NotebookLM 转为 PDF](https://chromewebstore.google.com/detail/notebooklm-to-pdf/micfpbhlllbdpgdkkgdimdpmpeefoamk)
+
+使用 NotebookLM 聊天，并将将您的 NotebookLM AI 对话转换为格式优雅的 PDF 文档保存。
+
+![](./2026/assets/0117-0123/1768953826829-1d0b992e-5c1f-4fdd-b3a6-37674ecd7457.webp)
 
 ## 五、资料
 
-### 1. [ML-NLP](https://github.com/NLP-LOVE/ML-NLP)
+### 1. [LLM-Action](https://github.com/liguodongiot/llm-action)
 
-机器学习 (Machine Learning)、深度学习 (Deep Learning)、NLP 面试中常考到的知识点和代码实现，也是作为一个算法工程师必会的理论基础知识。
+分享大模型相关技术原理以及实战经验，`Slogan` 是让天下没有难学的大模型。
 
-![](./archive/2025/assets/0329-0404/1743639241220-72494dd8-dff1-4469-8340-1a448068dbf8.webp)
+![](./archive/2024/assets/0323-0329/chrome_1710287832.webp)
 
-### 2. [具身智能技术指南](https://github.com/TianxingChen/Embodied-AI-Guide)
+### 2. [强化学习教程](https://github.com/datawhalechina/easy-rl)
 
-具身智能入门的路径以及高质量信息的总结，期望是按照路线学习走完后，能够帮助新手快速建立关于这个领域的认知，帮助他们入门。
+本书结合了李宏毅老师的 “深度强化学习”、周博磊老师的 “强化学习纲要”、李科浇老师的 “世界冠军带你从零实践强化学习” 公开课的精华内容，在理论严谨的基础上深入浅出地介绍马尔可夫决策过程、蒙特卡洛方法、时序差分方法、`Sarsa`、Q 学习等传统强化学习算法，以及策略梯度、近端策略优化、深度 Q 网络、深度确定性策略梯度等常见深度强化学习算法的基本概念和方法，并以大量生动有趣的例子帮助读者理解强化学习问题的建模过程以及核心算法的细节。
 
-![](./archive/2025/assets/0802-0808/1754564560631-2c45d916-fa0c-4171-aadf-6ee1510a45ba.webp)
+此外，本书还提供较为全面的习题解答以及 `Python` 代码实现，可以让读者进行端到端、从理论到轻松实践的全生态学习，充分掌握强化学习算法的原理并能进行实战。
 
-### 3. [动手学大模型](https://github.com/Lordog/dive-into-llms)
+![](./archive/2023/assets/1695708301057.webp)
 
-《动手学大模型》系列编程实践教程，由上海交通大学 2024 年春季《人工智能安全技术》课程（NIS3353）讲义拓展而来，旨在提供大模型相关的入门编程参考。本教程属公益性质、完全免费。通过简单实践，帮助同学们快速入门大模型，更好地开展课程设计或学术研究。
+### 3. [SQL 样式指南](https://www.sqlstyle.guide/)
 
-![](./archive/2025/assets/0705-0711/1752019942257-4961fb54-59f8-404e-82a0-324f093e8075.webp)
+教你如何写出规范的 SQL 语句，用于规范项目中代码的一致性，使得代码简单、可读和易于维护，从一定程度上提高代码质量。
+
+![](./archive/2024/assets/1221-1227/1734915566907-41f6386c-a9d1-4bce-84d1-be66ddf61a2b.webp)
 
 ## ✍️ 说明
 
