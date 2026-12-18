@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 17 日
+# 每日推荐 · 2026 年 12 月 18 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,122 +28,124 @@ tag:
 
 ## 一、项目
 
-### 1. [迅排设计](https://github.com/palxiao/poster-design)
+### 1. [网页打印机](https://github.com/hanxi/cups-web)
 
-一款漂亮且功能强大的在线海报设计器，图片编辑器，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频 / 公众号封面等。
+一个功能完善的网页版打印机管理工具。它允许你通过浏览器远程控制打印机，支持多用户管理、打印记录追踪等功能，轻松实现家庭或小型办公室的打印管理需求。
 
-![](./archive/2024/assets/0330-0405/chrome_1710979429.webp)
+![](./2026/assets/0502-0508/1777421629203.webp)
 
-### 2. [TLog](https://gitee.com/dromara/TLog)
+### 2. [PostBot 内容同步助手](https://github.com/gitcoffee-os/postbot)
 
-一个轻量级的分布式日志标记追踪神器，10 分钟即可接入，自动对日志打标签完成微服务的链路追踪。支持 `log4j`，`log4j2`，`logback` 三大日志框架，支持 `Dubbo`，`Dubbox`，`Spring Cloud` 三大 `RPC` 框架。
+一款开源的多平台内容同步分发生产力工具。支持将文章、笔记、动态、图片、视频、音频等内容，一键同步发布至主流媒体平台。
 
-![](./archive/2023/assets/1692069223547.webp)
+![](./2026/assets/0808-0814/20260725102403426.webp)
 
-### 3. [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy)
+### 3. [ChatGPT-Next-Web](https://github.com/Yidadaa/ChatGPT-Next-Web)
 
-在自述文件中添加动态生成的 `GitHub Stat` 奖杯，支持多种主题，还支持自定义大小。
+只要能申请到 `OpenAI API` 的 `key`，就能够通过该项目一键拥有你自己的 `ChatGPT` 网页服务，主要有以下功能：
 
-![](./archive/2023/assets/image.3f55tam17940.webp)
+-   在 1 分钟内使用 `Vercel` **免费一键部署**
+-   精心设计的 `UI`，响应式设计，支持深色模式，支持 `PWA`
+-   极快的首屏加载速度（~`100kb`），支持流式响应
+-   隐私安全，所有数据保存在用户浏览器本地
+-   海量的内置 `prompt` 列表
+-   自动压缩上下文聊天记录，在节省 `Token` 的同时支持超长对话
+-   一键导出聊天记录，完整的 `Markdown` 支持
+-   拥有自己的域名？好上加好，绑定后即可在任何地方无障碍快速访问
+
+![](./archive/2023/assets/chatgpt-next-web.png)
 
 ## 二、软件
 
-### 1. [LKY Office Tools](https://github.com/OdysseusYuan/LKY_OfficeTools)
+### 1. [Smart Cleaner](https://github.com/lifedever/smart-cleaner)
 
-一键自动化 下载、安装、激活 Office 的利器。绿色、开源、安全、无毒。目前支持以下功能：
+一款采用 Tauri v2 + Vue 3 + Rust 开发的现代化、轻量级 Mac 目录清理工具。致力于帮助用户快速扫描任意文件夹，根据多种自定义属性过滤并清理庞大的垃圾文件。
 
-- 一键快速下载、安装、激活最新版 Microsoft Office 软件。
-- 用户可在安装 Word、PPT、Excel 的同时，根据软件提示，自助安装其它组件，包括： Outlook、OneNote、Access、Visio、Project、Publisher、Teams、OneDrive、Lync/Skype。
-- 工具可自动识别不同的操作系统架构，自动下载适配版本的 Office。
-- 本工具激活 Office 的方式为正版激活模式，不会篡改任何系统文件。
-- 当系统中存在多个冗余 Office 版本时，本工具在用户同意的情况下，可实现自动升级。
+![](./2026/assets/0328-0403/1772958554664-37263850-3286-4738-9a0d-8b84d73c628e.webp)
 
-![](./archive/2024/assets/0217-0223/1704887762613.webp)
+### 2. [千问办公](https://qwenwork.cn)
 
-### 2. [智谱 AI 输入法](https://autoglm.zhipuai.cn/autotyper)
+阿里推出的一站式 AI 办公智能体平台，主打对话即交付，可直接生成可编辑的 Office 文档、网页，具备多模态理解、企业协作、岗位技能套件等能力，支持网页与桌面端使用。
 
-智谱 AI 输入法是一款智能的 AI 语音输入工具，通过说话就能实现高效创作，告别繁琐打字，说话即成文。
+![](./2026/assets/1121-1127/20260820080615897.webp)
 
-![](./archive/2025/assets/1213-1219/1765930269013-579bfc2c-5443-47d6-a0ad-711b21833a62.webp)
+### 3. [必剪](https://bcut.bilibili.cn)
 
-### 3. [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher)
+哔哩哔哩官方推出的一款免费视频剪辑软件，它集成了录屏、剪辑、一键投稿等功能，专为 B 站用户和 up 主设计。包括高清录屏、录音提词、全能剪辑、语音转字幕、热门素材、画面特效和一键投稿等功能，让视频创作更加便捷。
 
-Windows 快速文件搜索和应用启动器，支持插件。
-
-![](./2026/assets/0131-0206/1769682687948-081befdc-02e7-4401-8047-832da9334cc1.webp)
+![](./archive/2025/assets/0719-0725/1753228813648-f6b7d433-43de-498e-a8b2-888642af692f.webp)
 
 ## 三、网站
 
-### 1. [发现 TV](https://faxiantv.com)
+### 1. [WorldIP.io](https://worldip.io)
 
-一个免费在线影视搜索与观看平台，支持多个影视源搜索与观看，无需注册即可使用。
+查找 43 亿个 IPv4 地址中任意一个的所有者、ASN、国家、州 / 地区、城市、反向 DNS、PTR 记录和分配历史。按 IP、CIDR、ASN、组织、国家、州或城市搜索。无需注册，无需 API 密钥。
 
-![](./archive/2025/assets/0524-0530/1748217867146-1d03aff6-c672-45f8-9195-d11a66813f17.webp)
+![](./2026/assets/0704-0710/1782174513.webp)
 
-### 2. [琅琅配音](https://www.lang123.top)
+### 2. [趣搜哦](https://qusoo.xyz)
 
-一款卓越的智能文本转语音工具，提供语音合成服务。拥有全网最受欢迎的 1100+ AI 主播，支持中文、英语、德语、法语等 80 多种语言，以及高兴、悲伤、兴奋等 10 多种情感风格。
+资源搜索分享网站，想看什么就搜什么。
 
-![](./archive/2025/assets/0419-0425/1744718347552-e07644a8-bd9e-48c8-86ce-b95916b63e60.webp)
+![](./2026/assets/0321-0327/1772063906409-0c371502-2b67-41c3-ae5d-0c3020009a4d.webp)
 
-### 3. [MSDN-山己几子木](https://msdn.sjjzm.com/)
+### 3. [在线工具](https://tool.lu/)
 
-站内提供 `Windows 11`、`Windows 10`、`Windows 8.1`、`Windows 8`、`Windows 7`、`Windows XP` 的 `MSDN` 镜像资源展示及下载。
+主要有工具、文库、码库、软件、网址、话题等方面的内容。而其中，在线工具又可以分为以下类别：
 
-![](./archive/2024/assets/0113-0119/image-20231201081936486.webp)
+-   文本类
+-   文档类
+-   图像类
+-   音频类
+-   视频类
+-   开发类
+-   运维类
+-   设计类
+-   学术类
+-   查询类
+-   其他
+
+![](./archive/2023/assets/image.3ih39gox03c0.webp)
 
 ## 四、插件
 
-### 1. [Fatkun 图片批量下载](https://chromewebstore.google.com/detail/mojcdcedhidldcgaokbelcmffoaengkj?utm_source=item-share-cb)
+### 1. [会议实时翻译字幕](https://chromewebstore.google.com/detail/live-meeting-translation/eaheoieoelghhmebennamldmjmmfppjk)
 
-批量下载图片，支持如下功能：
+浏览器里的在线会议实时翻译工具。它把视频通话变成带翻译的字幕：在 Google Meet、Zoom（网页版）或 Microsoft Teams（网页版）的标签页中启动，选好你听到的语言和你阅读的语言，别人继续说话，你就能用自己的语言跟上整场通话。
 
--   自动分组图片
--   下载高清图片
--   支持主流电商网站
--   可以打开多个页面，然后通过下载所有页面下载所有图片。
+![](./2026/assets/1024-1030/20261029080758200.webp)
 
-![](./archive/2025/assets/1206-1212/1765325431481-71149a57-64ec-4811-9379-141c53820028.webp)
+### 2. [Adblock](https://chromewebstore.google.com/detail/adblock-免费广告拦截器/dgjbaljgolmlcmmklmmeafecikidmjpi)
 
-### 2. [Smart TOC](https://chrome.google.com/webstore/detail/smart-toc/lifgeihcfpkmmlfjbailfpfhbahhibba)
+适用于 `Chrome`、`Firefox` 和 `Edge` 的最佳广告拦截器。在 `YouTube`、网站上屏蔽广告，享受无广告的浏览体验。
 
-根据打开网页的内容自动生成目录，便于我们浏览与跳转。
+与其他广告拦截器相比，`Adblock` 使用的内存更少，并能处理大多数广告拦截的规避脚本。其时尚和现代的界面使其易于使用，其跟踪保护功能通过阻止常见的第三方跟踪系统来确保你的隐私。社交媒体过滤器甚至可以帮助你从网页上删除不需要的社交媒体小部件。
 
--   按需使用
--   生成的目录面板支持拖动
--   点击标题可跳转对应位置
--   高亮当前标题
--   ……
+![](./archive/2023/assets/1701161594214.webp)
 
-![](./archive/2023/assets/image.2ysxr06oyjm0.webp)
+### 3. [小黑 OmniBox](https://chromewebstore.google.com/detail/omnibox/gckiocdfdaofgabchobljcdimjieookl)
 
-### 3. [NotebookLM 转为 PDF](https://chromewebstore.google.com/detail/notebooklm-to-pdf/micfpbhlllbdpgdkkgdimdpmpeefoamk)
+一款轻量级、功能强大的浏览器扩展，帮助你高效收集、管理并调用网页内容。无论是整页保存、局部摘录，还是按项目、主题整理，OmniBox 都能让你的知识资产随时可用，告别信息碎片化。
 
-使用 NotebookLM 聊天，并将将您的 NotebookLM AI 对话转换为格式优雅的 PDF 文档保存。
-
-![](./2026/assets/0117-0123/1768953826829-1d0b992e-5c1f-4fdd-b3a6-37674ecd7457.webp)
+![](./2026/assets/0523-0529/1779884062294.webp)
 
 ## 五、资料
 
-### 1. [LLM-Action](https://github.com/liguodongiot/llm-action)
+### 1. [计算机教育中缺失的一课](https://missing-semester-cn.github.io/)
 
-分享大模型相关技术原理以及实战经验，`Slogan` 是让天下没有难学的大模型。
+![](./archive/2024/assets/0907-0913/1725361842647-bc7977a5-f093-4e15-a268-95e18c2c0a1d.webp)
 
-![](./archive/2024/assets/0323-0329/chrome_1710287832.webp)
+### 2. [广东工业大学计算机学院课程攻略](https://github.com/brenner8023/gdut-course)
 
-### 2. [强化学习教程](https://github.com/datawhalechina/easy-rl)
+广东工业大学计算机学院课程攻略 - 毕业设计、校招、课程设计、实验、经验分享、论文模板、试卷、习题解答等等。
 
-本书结合了李宏毅老师的 “深度强化学习”、周博磊老师的 “强化学习纲要”、李科浇老师的 “世界冠军带你从零实践强化学习” 公开课的精华内容，在理论严谨的基础上深入浅出地介绍马尔可夫决策过程、蒙特卡洛方法、时序差分方法、`Sarsa`、Q 学习等传统强化学习算法，以及策略梯度、近端策略优化、深度 Q 网络、深度确定性策略梯度等常见深度强化学习算法的基本概念和方法，并以大量生动有趣的例子帮助读者理解强化学习问题的建模过程以及核心算法的细节。
+![](./archive/2023/assets/1697414116651.webp)
 
-此外，本书还提供较为全面的习题解答以及 `Python` 代码实现，可以让读者进行端到端、从理论到轻松实践的全生态学习，充分掌握强化学习算法的原理并能进行实战。
+### 3. [PassJava 学习教程](https://github.com/Jackson0714/PassJava-Platform)
 
-![](./archive/2023/assets/1695708301057.webp)
+一款面试刷题的 `Spring Cloud` 开源系统。零碎时间利用小程序查看常见面试题，夯实 `Java` 基础。 该项目可以教会你如何搭建 `SpringBoot` 项目，`Spring Cloud` 项目。 采用流行的技术，如 `SpringBoot`、`MyBatis`、`Redis`、 `MySql`、 `MongoDB`、 `RabbitMQ`、`Elasticsearch`，采用 `Docker` 容器化部署。
 
-### 3. [SQL 样式指南](https://www.sqlstyle.guide/)
-
-教你如何写出规范的 SQL 语句，用于规范项目中代码的一致性，使得代码简单、可读和易于维护，从一定程度上提高代码质量。
-
-![](./archive/2024/assets/1221-1227/1734915566907-41f6386c-a9d1-4bce-84d1-be66ddf61a2b.webp)
+![](./archive/2023/assets/1699833990352.webp)
 
 ## ✍️ 说明
 
