@@ -1,12 +1,12 @@
 
 
-# 好物周刊#183：Offer King
+# 好物周刊#184：教辅百宝箱
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
 > 不要哀求，学会争取，若是如此，终有所获
 > 
-> 原文：https://mp.weixin.qq.com/s/XoUC0U_rWKckf_SumXyyfg
+> 原文：https://mp.weixin.qq.com/s/o5gzkKEg79yFyeQQhQdjrA
 
 ## 🎈 号外 
 
@@ -19,105 +19,106 @@
 
 ## 一、项目
 
-### 1.  [PastePlus](https://github.com/k7airos/PastePlus)
+### 1. [纸湖](https://github.com/bizihucom/zihu)
 
-双端原生剪贴板历史、像素级截图标注与长截图、自动运镜区域录屏、屏幕钉图、拼图与本地待办 / 二维码工作台。
+单文件、零依赖、可离线运行的超轻量本地 txt 小说阅读器。
 
-![](assets/1205-1211/20261207085828911.webp)
+![](assets/1212-1218/20261211145531856.webp)
 
-### 2. [Vibe Learning](https://github.com/Tasihi89/vibe-learning)
+### 2. [Filee](https://github.com/KnifeLemon/Filee)
 
-想学什么，写一句话。AI 回答你的时候，会一边讲一边把背后的道理画成一张图：有哪几样东西、它们怎么连、背后是哪条规律。看懂了图，你就能自己往下推。
+用拖放操作的免费开源文件格式转换器。按住一个键（Ctrl，macOS 为 Option）拖动文件，光标处会弹出格式圆环，放到想要的格式上即可。
 
-![](assets/1205-1211/20261208143148944.webp)
+![](assets/1212-1218/20261102081405024.webp)
 
-### 3. [Knovum](https://github.com/madebyzan/knovum)
+### 3. [Lekis Music](https://github.com/aoxzh/lekis-music)
 
-一个本地优先的 AI 知识工作台，MIT 开源，把资料收进一块无限画布，再让 AI 的回答带出处。
+一款隐私优先、开源免费（MPL-2.0）的高解析音乐播放器，由 Rust 音频与曲库核心 + Flutter 跨平台界面 驱动。无需在 NAS 上部署任何服务端，直接局域网自动发现并播放本机和 SMB / WebDAV / NFS / SFTP 无损曲库；同时也原生接入 Navidrome / OpenSubsonic、Jellyfin、Emby、Plex 并支持双向写回与歌单同步。专为 10 万首级大曲库（~0.3 秒冷启动）、样本级无缝播放与比特完美输出打造。
 
-![](assets/1205-1211/20261208144849365.webp)
+![](assets/1212-1218/20261216210100684.webp)
 
 ## 二、软件
 
-### 1. [Offer 快](https://www.offerkuai.com)
+### 1. [PixiEditor](https://github.com/PixiEditor/PixiEditor)
 
-您的 24/7 AI 求职分身，国内首个 JobAgent，提供自动筛选职位、自动与 HR 沟通、自动网申填表等全流程托管服务，助您高效求职，不错过每一个机会。
+一款开源全能 2D 编辑器，支持像素绘画、位图绘制、矢量创作、逐帧动画与节点式程序化图形制作，可在同一画布混用光栅与矢量图形，适合制作游戏精灵、动画、图标图像。
 
-![](assets/1205-1211/20260822083839682.webp)
+![](assets/1212-1218/20260904075544676.webp)
 
-### 2. [DeskBox](https://github.com/Tianyu199509/DeskBox)
+### 2. [Navop](https://github.com/feigeCode/navop)
 
-Windows 11 原生桌面整理工具，像系统自带的一样自然。文件、待办、随记、音乐、天气。所有你需要的，都在桌面上，不用切来切去。
+一站式开发运维工作台，集数据库、SSH、SFTP、终端、远程桌面、监控与 AI 一体化的原生桌面工作台。
 
-![](assets/1205-1211/20260830083431203.webp)
+![](assets/1212-1218/20260906211336003.webp)
 
-### 3. [OhMyShot](https://github.com/MMFoundation/OhMyShot)
+### 3. [轻阅 Markdown](https://github.com/liuhang798/quillite-markdown)
 
-一个原生 macOS 截图工具：截图、录屏、标注、贴图和端侧 OCR，常驻菜单栏时几乎不耗电。
+本地优先的跨平台 Markdown 阅读与编辑器，支持实时预览、语法高亮、目录、Mermaid/ECharts 图表、LaTeX/化学公式、AI 编辑与文档检查，以及 Word/PDF/HTML/长图等多格式导出。
 
+![](assets/1212-1218/20260907185739785.webp)
 
-
-![](assets/1205-1211/20261208185905055.webp)
 
 ## 三、网站
 
-### 1. [Offer King](https://tooffer.cn/?ref=ITDI1X11)
+### 1. [小分身](https://xiaofenshen.com/?ref=65EA6E99)
 
-面对多个 Offer 不知道怎么选？输入薪资信息，AI 帮你分析对比，让职业决策更简单、更科学。
+训练一个会越来越像你的写手分身。它学你的语气、句式与偏好，帮你把下一篇写得更像自己。
 
-![](assets/1205-1211/20260822082928178.webp)
+![](assets/1212-1218/20260823204331941.webp)
 
-### 2. [职决](https://www.deephire.cn)
+### 2. [花间集](https://gushici.dicomp.net)
 
-BOSS 直聘推出的 AI 求职助手，可问答岗位要求、薪资、城市选择，分析求职情况并给出岗位匹配与简历优化建议，辅助用户做职业决策。
+一个极简的在线古诗词学习与浏览工具，提供按朝代、作者和诗词名检索浏览中国古典诗词的功能。
 
-![](assets/1205-1211/20260822083501987.webp)
+![](assets/1212-1218/20260824195838440.webp)
 
-### 3. [秒搜鸭](https://miosou.cc)
+### 3. [教辅百宝箱](https://edu.zmpai.com)
 
-专业的多网盘资源搜索平台，聚合夸克网盘、百度网盘等公开分享链接。支持电影、电视剧、软件、游戏与公考、申论等学习资料一键检索，提供影视库六万部影片、学习专区与新增资源页，完全免费无需注册，每日更新，助您快速找到可转存、可下载的网盘资源，提升获取效率。
+面向家长与老师的免费教辅工具网站，可按年级智能生成口算、字帖、练习卷等各类练习纸，支持调参预览、打印导出 PDF，涵盖多学科工具，还提供 AI 出题、手抄报模板、儿童科普等资源。
 
-![](assets/1205-1211/20260823203911296.webp)
+![](assets/1212-1218/20260824202655759.webp)
 
 ## 四、插件
 
-### 1. [UnReposter](https://chromewebstore.google.com/detail/unreposter-repost-remover/nhmpbbpmbfnllcfafikcdiheoeafooba)
+### 1. [LexiMixer 快捷跳转](https://chromewebstore.google.com/detail/leximixer-quickjump-selec/mddlokbokgdcfcdabimfhjmbplokgkif)
 
-支持批量删除你在 TikTok 和 Instagram 上的转发（repost），支持按文案、创作者和日期筛选。
+随处选中让信息处理变得更简单，选中网页任意文本，即可快速发送到 LexiMixer、Google、ChatGPT 等常用工具，大幅减少重复操作，全面提升浏览、学习、研究效率。
 
-![](assets/1205-1211/20261208143831106.webp)
+![](assets/1212-1218/20261216211340488.webp)
 
-### 2. [Page Rage](https://chromewebstore.google.com/detail/page-rage/edlncginakcbifmppeekenoenmlkebin)
+### 2. [侧边书签工作台](https://microsoftedge.microsoft.com/addons/detail/侧边书签工作台-拼音秒搜、垂直标签与隐私空间/majimepbnikamfnpdjomklcjaimmelcm)
 
-一款浏览器趣味扩展游戏，可以把任意网页当成可破坏的解压游乐场。
+把书签、阅读和标签页整理进随手唤出的浏览器侧边栏。插件坚持「模块化与本地优先」原则：默认只开启基础书签，任务、RSS、笔记等功能全在加号里，用到再开；数据默认存放在本机，轻快、省内存、不打扰。
 
-![](assets/1205-1211/20261211080804484.webp)
+![](assets/1212-1218/20261216211919194.webp)
 
-### 3. [Chess Overlay](https://chromewebstore.google.com/detail/chess-overlay/gkpfmfhnjnmpdcoaebipamicilkljhea)
+### 3. [Sign Learner](https://chromewebstore.google.com/detail/sign-learner/enmecoidnopldfilbnncjecohoppgafp)
 
-在棋盘上直接显示合法着法、战术风险、开局和 Stockfish 分析，让你基于 AI 帮助与对手对战。
+一款手语学习扩展，浏览网页时悬浮查看单词对应的 ASL/BSL 手语视频，碎片时间学手语。
 
-![](assets/1205-1211/20261211080526133.webp)
+![](assets/1212-1218/20261216212351809.webp)
 
 ## 五、资料
 
-### 1. [玩转电报](https://ambiguoushe.win)
+### 1. [沃尔玛电商运营知识库](https://my.feishu.cn/wiki/IQqywdr8BiqUC2k0QlXcK7MtnNd) 
 
-发现值得收藏的 Telegram 群组、频道与实用机器人。分类导航，一站直达。当前已收录 2,304 个资源入口 · 21 个主题分类。
+涵盖沃尔玛美国站入驻、店铺运营、广告投放、WFS 物流、品牌保护、合规与风控等全链路运营资料，持续更新中。
 
-![](assets/1205-1211/20261207085920305.webp)
+![](assets/1212-1218/20261216210527911.webp)
 
-### 2. [Vibe Coding Together](https://github.com/szwango/CS146S_CN)
+### 2. [Excel 函数赋能手册](https://www.yuque.com/94benyi/funeng)
 
-动手学 CS146S 中文版课程，包含 assignments，vibe coding 工具等，项目长期持续维护，致力于打造中文最好的 vibe coding 教程。
+免费的 Excel 教程，囊括了几乎所有常用的 Excel 函数。
 
-![](assets/1205-1211/20261209171628813.webp)
+![](assets/1212-1218/20261216210644710.webp)
 
-### 3. [Awesome AI Pedia](https://github.com/Awesome-AI-Pedia/Awesome-AI-Pedia)
+### 3. [公考知识库](https://saduck.top)
 
-一个现代化 AI 知识库， 旨在为开发者提供全面的 AI 工具使用指南、最佳实践和实战经验分享。覆盖从 Claude Code、Cursor、MCP，到 Agent、Skills、Prompt 工程等主流 AI 方向。
+内容融合了各大顶尖机构与考试领域专家的深度见解，保证信息的权威性、正确性。同时加入高效学习工具，让备考更加高效、有的放矢。
 
-![](assets/1205-1211/20261209173732915.webp)
+无论你是初出茅庐的应届生，还是久经沙场的职场人士，站点都能始终为你的备考之旅保驾护航。
+
+![](assets/1212-1218/20261216210942256.webp)
 
 ## ✍️ 说明
 
@@ -128,7 +129,7 @@ BOSS 直聘推出的 AI 求职助手，可问答岗位要求、薪资、城市�
 
 如果你阅读到这里，说明我的工作没有白费。如果你想推荐项目/网站/软件/资源，欢迎提交 **[issue](https://github.com/cunyu1943/weekly/issues)** 或者添加我 **个人微信：coder_cunYu** 与我交流。
 
----
+
 
 
 

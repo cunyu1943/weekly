@@ -15,7 +15,8 @@ export const sidebar: DefaultTheme.Config['sidebar'] = {
             text: '2026 年刊',
             collapsed: true,
             items: [
-                { text: '第 183 期', link: '/2026/latest' },
+                { text: '第 184 期', link: '/2026/latest' },
+                { text: '第 183 期', link: '/2026/1205-1211' },
                 { text: '第 182 期', link: '/2026/1128-1204' },
                 { text: '第 181 期', link: '/2026/1121-1127' },
                 { text: '第 180 期', link: '/2026/1114-1120' },
