@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 18 日
+# 每日推荐 · 2026 年 12 月 19 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,124 +28,110 @@ tag:
 
 ## 一、项目
 
-### 1. [网页打印机](https://github.com/hanxi/cups-web)
+### 1. [微信支付 API v3 Python SDK](https://github.com/minibear2021/wechatpayv3)
 
-一个功能完善的网页版打印机管理工具。它允许你通过浏览器远程控制打印机，支持多用户管理、打印记录追踪等功能，轻松实现家庭或小型办公室的打印管理需求。
+微信支付接口 V3 版 python 库。
 
-![](./2026/assets/0502-0508/1777421629203.webp)
+![](./archive/2025/assets/0614-0620/1750118665505-1c73b4cb-0c0b-4cd9-b392-2223d19ac70f.webp)
 
-### 2. [PostBot 内容同步助手](https://github.com/gitcoffee-os/postbot)
+### 2. [WX-DUMP-4J](https://github.com/xuchengsheng/wx-dump-4j)
 
-一款开源的多平台内容同步分发生产力工具。支持将文章、笔记、动态、图片、视频、音频等内容，一键同步发布至主流媒体平台。
+一款基于 Java 开发的微信数据分析工具。它准确显示好友数、群聊数和当日消息总量，提供过去 15 天每日消息统计，了解社交活跃度。识别展示最近一个月内互动频繁的前 10 位联系人。支持导出聊天记录、联系人、群聊信息，及查看超过三天限制的朋友圈历史记录和找回微信好友。
 
-![](./2026/assets/0808-0814/20260725102403426.webp)
+![](./archive/2025/assets/0104-0110/1736208732739-6b8f8c34-f93f-464e-a164-8a667835a8a5.webp)
 
-### 3. [ChatGPT-Next-Web](https://github.com/Yidadaa/ChatGPT-Next-Web)
+### 3. [小羊贴纸铺](https://github.com/xw-meow/mie-iconner)
 
-只要能申请到 `OpenAI API` 的 `key`，就能够通过该项目一键拥有你自己的 `ChatGPT` 网页服务，主要有以下功能：
+一款 macOS 文件夹图标修改工具: 把喜欢的图片设为文件夹图标, 也可以随时还原为系统默认。挑一张贴纸, 贴到文件夹上——就像逛贴纸铺一样简单。
 
--   在 1 分钟内使用 `Vercel` **免费一键部署**
--   精心设计的 `UI`，响应式设计，支持深色模式，支持 `PWA`
--   极快的首屏加载速度（~`100kb`），支持流式响应
--   隐私安全，所有数据保存在用户浏览器本地
--   海量的内置 `prompt` 列表
--   自动压缩上下文聊天记录，在节省 `Token` 的同时支持超长对话
--   一键导出聊天记录，完整的 `Markdown` 支持
--   拥有自己的域名？好上加好，绑定后即可在任何地方无障碍快速访问
-
-![](./archive/2023/assets/chatgpt-next-web.png)
+![](./2026/assets/1003-1009/20260913220936341.webp)
 
 ## 二、软件
 
-### 1. [Smart Cleaner](https://github.com/lifedever/smart-cleaner)
+### 1. [Snow Shot](https://github.com/mg-chao/snow-shot)
 
-一款采用 Tauri v2 + Vue 3 + Rust 开发的现代化、轻量级 Mac 目录清理工具。致力于帮助用户快速扫描任意文件夹，根据多种自定义属性过滤并清理庞大的垃圾文件。
+一款功能强大的截图工具，集成了文字识别、翻译和 AI 对话等功能。它采用简洁优雅的设计理念，致力于为用户带来流畅高效的使用体验。
 
-![](./2026/assets/0328-0403/1772958554664-37263850-3286-4738-9a0d-8b84d73c628e.webp)
+![](./archive/2025/assets/0614-0620/1749206475089-89e55da5-d0f0-4665-9c91-1038f37dc653.webp)
 
-### 2. [千问办公](https://qwenwork.cn)
+### 2. [Apifox](https://apifox.com/)
 
-阿里推出的一站式 AI 办公智能体平台，主打对话即交付，可直接生成可编辑的 Office 文档、网页，具备多模态理解、企业协作、岗位技能套件等能力，支持网页与桌面端使用。
+API 设计、开发、测试一体化协作平台，可以将其看作是 Postman + Swagger + Mock + JMeter 等工具的集合。
 
-![](./2026/assets/1121-1127/20260820080615897.webp)
+![](./archive/2024/assets/0518-0523/1716163992619-c373c2bb-72ac-4bf4-8498-d8dd13c61f6c.webp)
 
-### 3. [必剪](https://bcut.bilibili.cn)
+### 3. [觅影](https://github.com/nandieling/OmniPlay)
 
-哔哩哔哩官方推出的一款免费视频剪辑软件，它集成了录屏、剪辑、一键投稿等功能，专为 B 站用户和 up 主设计。包括高清录屏、录音提词、全能剪辑、语音转字幕、热门素材、画面特效和一键投稿等功能，让视频创作更加便捷。
+一款原生开发的海报墙播放器，支持 mac、win 双系统。mac 采用 swift 开发，win 采用C# + .net + Avalonia UI。底层播放器核心为 MPVKit-GPL / libmpv / FFmpeg 相关组件。 
 
-![](./archive/2025/assets/0719-0725/1753228813648-f6b7d433-43de-498e-a8b2-888642af692f.webp)
+![](./2026/assets/0509-0515/20260514211152990.webp)
 
 ## 三、网站
 
-### 1. [WorldIP.io](https://worldip.io)
+### 1. [什么值得读](https://book.jiandan.link/)
 
-查找 43 亿个 IPv4 地址中任意一个的所有者、ASN、国家、州 / 地区、城市、反向 DNS、PTR 记录和分配历史。按 IP、CIDR、ASN、组织、国家、州或城市搜索。无需注册，无需 API 密钥。
+专注于书单的好书推荐网站，内容包括书单、视频书、电子书下载导航、专栏好文。网站持续更新优质书单、读书笔记、读书心得、创业思考、资源网站等内容，包含名人推荐书单、知乎豆瓣高分好书、高分小说等。当你不知道读什么的时候，就来什么值得读吧，这里有高质量书籍推荐，也有超过 10万人的读书社群！在这里，你可以发现真正值得读的内容，找到你想读的那本书。
 
-![](./2026/assets/0704-0710/1782174513.webp)
+![](./archive/2024/assets/1123-1129/1732707254606-340bee02-1a90-4aa9-bb5f-d886bde24d40.webp)
 
-### 2. [趣搜哦](https://qusoo.xyz)
+### 2. [DSH 商店](https://dsh.deepseek404.com)
 
-资源搜索分享网站，想看什么就搜什么。
+DSH 插件商店收录 GitHub 上全部 topic:dsh-plugin 开源项目，为 DeepSeek Harness（DSH）提供插件搜索、分类浏览与详情查看，涵盖 Agent 技能、开发工具、模型与 MCP、消息通讯等 11 大分类。
 
-![](./2026/assets/0321-0327/1772063906409-0c371502-2b67-41c3-ae5d-0c3020009a4d.webp)
+![](./2026/assets/1128-1204/20260821080534734.webp)
 
-### 3. [在线工具](https://tool.lu/)
+### 3. [大图居](https://www.datuju.com)
 
-主要有工具、文库、码库、软件、网址、话题等方面的内容。而其中，在线工具又可以分为以下类别：
+收录了最好看的美女图片、高清手机壁纸，是壁纸爱好者必备的网站。
 
--   文本类
--   文档类
--   图像类
--   音频类
--   视频类
--   开发类
--   运维类
--   设计类
--   学术类
--   查询类
--   其他
-
-![](./archive/2023/assets/image.3ih39gox03c0.webp)
+![](./archive/2025/assets/1108-1114/1761735728295-88a35ab1-480c-4eb4-8bc8-5fcbd821b986.webp)
 
 ## 四、插件
 
-### 1. [会议实时翻译字幕](https://chromewebstore.google.com/detail/live-meeting-translation/eaheoieoelghhmebennamldmjmmfppjk)
+### 1. [YouTube Dubbing](https://www.youtube-dubbing.com/)
 
-浏览器里的在线会议实时翻译工具。它把视频通话变成带翻译的字幕：在 Google Meet、Zoom（网页版）或 Microsoft Teams（网页版）的标签页中启动，选好你听到的语言和你阅读的语言，别人继续说话，你就能用自己的语言跟上整场通话。
+一个帮你把外语视频变成中文视频的神奇插件，具有如下特点：
 
-![](./2026/assets/1024-1030/20261029080758200.webp)
+-   **中文优化**
+-   **多语种支持**
+-   **更自然的声音**
+-   **多种语音风格**
+-   **多平台支持**
+-   **视频下载**
 
-### 2. [Adblock](https://chromewebstore.google.com/detail/adblock-免费广告拦截器/dgjbaljgolmlcmmklmmeafecikidmjpi)
+![](./archive/2023/assets/1693556784310.webp)
 
-适用于 `Chrome`、`Firefox` 和 `Edge` 的最佳广告拦截器。在 `YouTube`、网站上屏蔽广告，享受无广告的浏览体验。
+### 2. [Prelook](https://github.com/xrr2016/extensions)
 
-与其他广告拦截器相比，`Adblock` 使用的内存更少，并能处理大多数广告拦截的规避脚本。其时尚和现代的界面使其易于使用，其跟踪保护功能通过阻止常见的第三方跟踪系统来确保你的隐私。社交媒体过滤器甚至可以帮助你从网页上删除不需要的社交媒体小部件。
+悬停链接，就地预览。把鼠标停在任意链接上，预览窗就地浮出目标页面，无需点开与返回。
 
-![](./archive/2023/assets/1701161594214.webp)
+![](./2026/assets/1128-1204/20261203104931371.webp)
 
-### 3. [小黑 OmniBox](https://chromewebstore.google.com/detail/omnibox/gckiocdfdaofgabchobljcdimjieookl)
+### 3. [深色模式](https://chromewebstore.google.com/detail/gjjbmfigjpgnehjioicaalopaikcnheo)
 
-一款轻量级、功能强大的浏览器扩展，帮助你高效收集、管理并调用网页内容。无论是整页保存、局部摘录，还是按项目、主题整理，OmniBox 都能让你的知识资产随时可用，告别信息碎片化。
+可以将网站切换为深色阅读器、夜间模式，几乎能在所有网站上启用。
 
-![](./2026/assets/0523-0529/1779884062294.webp)
+![](./archive/2024/assets/0622-0628/1719273723486-183cad75-0929-4a9d-af2c-da1276a061e6.webp)
 
 ## 五、资料
 
-### 1. [计算机教育中缺失的一课](https://missing-semester-cn.github.io/)
+### 1. [新概念英语 - 全四册](https://github.com/iChochy/NCE)
 
-![](./archive/2024/assets/0907-0913/1725361842647-bc7977a5-f093-4e15-a268-95e18c2c0a1d.webp)
+《新概念英语》全四册在线课文朗读、单句点读，随时随地在线学习，适合英语零基础到初级学习者。
 
-### 2. [广东工业大学计算机学院课程攻略](https://github.com/brenner8023/gdut-course)
+![](./archive/2025/assets/0920-0926/1759017892548-9bc127ae-a3ba-40b2-8594-c27b588b3cbf.webp)
 
-广东工业大学计算机学院课程攻略 - 毕业设计、校招、课程设计、实验、经验分享、论文模板、试卷、习题解答等等。
+### 2. [中文敏感词库](https://github.com/konsheng/Sensitive-lexicon)
 
-![](./archive/2023/assets/1697414116651.webp)
+一个持续更新的中文敏感词库，广泛覆盖政治、色情、暴力等敏感领域的词汇列表，帮助开发者和内容审核者快速识别并过滤不当文本。
 
-### 3. [PassJava 学习教程](https://github.com/Jackson0714/PassJava-Platform)
+![](./archive/2025/assets/0830-0905/1756990927251-52d11924-0957-4ad9-83ff-3f0de5489ccf.webp)
 
-一款面试刷题的 `Spring Cloud` 开源系统。零碎时间利用小程序查看常见面试题，夯实 `Java` 基础。 该项目可以教会你如何搭建 `SpringBoot` 项目，`Spring Cloud` 项目。 采用流行的技术，如 `SpringBoot`、`MyBatis`、`Redis`、 `MySql`、 `MongoDB`、 `RabbitMQ`、`Elasticsearch`，采用 `Docker` 容器化部署。
+### 3. [FAQ_Of_LLM_Interview](https://github.com/aceliuchanghong/FAQ_Of_LLM_Interview)
 
-![](./archive/2023/assets/1699833990352.webp)
+大模型算法岗面试题(含答案)：常见问题和概念解析 "大模型面试题"、"算法岗面试"、"面试常见问题"、"大模型算法面试"、" 大模型应用基础"。
+
+![](./archive/2025/assets/0315-0321/1742256842067-f673565e-8a1c-4020-b4ad-df500325511b.webp)
 
 ## ✍️ 说明
 
