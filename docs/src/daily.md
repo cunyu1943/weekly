@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 19 日
+# 每日推荐 · 2026 年 12 月 20 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,110 +28,116 @@ tag:
 
 ## 一、项目
 
-### 1. [微信支付 API v3 Python SDK](https://github.com/minibear2021/wechatpayv3)
+### 1. [JmalCloud](https://github.com/jamebal/jmal-cloud-server)
 
-微信支付接口 V3 版 python 库。
+基于 SpringBoot 的网盘服务端，一款私有云存储网盘项目，能够简单安全管理您的云端文件。
 
-![](./archive/2025/assets/0614-0620/1750118665505-1c73b4cb-0c0b-4cd9-b392-2223d19ac70f.webp)
+![](./archive/2024/assets/0713-0719/1721087725267-f354d1a6-21b9-4a9b-957d-80b81e4db9f8.webp)
 
-### 2. [WX-DUMP-4J](https://github.com/xuchengsheng/wx-dump-4j)
+### 2. [Curve](https://github.com/imsyy/vitepress-theme-curve)
 
-一款基于 Java 开发的微信数据分析工具。它准确显示好友数、群聊数和当日消息总量，提供过去 15 天每日消息统计，了解社交活跃度。识别展示最近一个月内互动频繁的前 10 位联系人。支持导出聊天记录、联系人、群聊信息，及查看超过三天限制的朋友圈历史记录和找回微信好友。
+一个基于 VitePress 从零开发类似于 Heo 的博客主题。
 
-![](./archive/2025/assets/0104-0110/1736208732739-6b8f8c34-f93f-464e-a164-8a667835a8a5.webp)
+![](./archive/2025/assets/0208-0214/1739145482679-42a7190d-e233-4bdf-a541-2fdc5bfa0c2a.webp)
 
-### 3. [小羊贴纸铺](https://github.com/xw-meow/mie-iconner)
+### 3. [DooTask](https://github.com/kuaifan/dootask)
 
-一款 macOS 文件夹图标修改工具: 把喜欢的图片设为文件夹图标, 也可以随时还原为系统默认。挑一张贴纸, 贴到文件夹上——就像逛贴纸铺一样简单。
+一款开源在线项目任务管理工具，提供各类文档协作工具、在线思维导图、在线流程图、项目管理、任务分发、即时 IM，文件管理等工具；同时消息功能使用非对称加密技术让你的沟通更安全。
 
-![](./2026/assets/1003-1009/20260913220936341.webp)
+![](./archive/2025/assets/0531-0606/1748995203246-9ca55db1-9278-4dcb-be67-ad817975016c.webp)
 
 ## 二、软件
 
-### 1. [Snow Shot](https://github.com/mg-chao/snow-shot)
+### 1. [Quetta](https://www.quetta.net)
 
-一款功能强大的截图工具，集成了文字识别、翻译和 AI 对话等功能。它采用简洁优雅的设计理念，致力于为用户带来流畅高效的使用体验。
+一款基于 Chromium 主打去广告 + 视频下载 + 扩展支持的移动浏览器，适配安卓与 iOS，免费且无数据收集。
 
-![](./archive/2025/assets/0614-0620/1749206475089-89e55da5-d0f0-4665-9c91-1038f37dc653.webp)
+![](./2026/assets/0509-0515/20260514211214425.webp)
 
-### 2. [Apifox](https://apifox.com/)
+### 2. [日历清单](https://www.xdiarys.com)
 
-API 设计、开发、测试一体化协作平台，可以将其看作是 Postman + Swagger + Mock + JMeter 等工具的集合。
+可以透明的显示在桌面壁纸上，提供农历、节气、节假日、法定假日显示。 双击即可编辑记录琐事、日程安排、重复任务等，还可以微信提醒。支持多端同步数据，实时共享数据，团队协作。
 
-![](./archive/2024/assets/0518-0523/1716163992619-c373c2bb-72ac-4bf4-8498-d8dd13c61f6c.webp)
+![](./archive/2025/assets/1206-1212/1765192309032-76699b09-e277-413d-8c6b-1e66cb2ab985.webp)
 
-### 3. [觅影](https://github.com/nandieling/OmniPlay)
+### 3. [Tadado](https://github.com/HananxR/Tadado)
 
-一款原生开发的海报墙播放器，支持 mac、win 双系统。mac 采用 swift 开发，win 采用C# + .net + Avalonia UI。底层播放器核心为 MPVKit-GPL / libmpv / FFmpeg 相关组件。 
+一款 Windows 桌面任务管理工具。你用简单的 Markdown 语法写任务，它帮你组织、追踪、回顾。所有数据存本地，无需联网，无需注册。
 
-![](./2026/assets/0509-0515/20260514211152990.webp)
+![](./2026/assets/0711-0717/1781083183.webp)
 
 ## 三、网站
 
-### 1. [什么值得读](https://book.jiandan.link/)
+### 1. [cvbee.ai](https://cvbee.ai/zh-CN)
 
-专注于书单的好书推荐网站，内容包括书单、视频书、电子书下载导航、专栏好文。网站持续更新优质书单、读书笔记、读书心得、创业思考、资源网站等内容，包含名人推荐书单、知乎豆瓣高分好书、高分小说等。当你不知道读什么的时候，就来什么值得读吧，这里有高质量书籍推荐，也有超过 10万人的读书社群！在这里，你可以发现真正值得读的内容，找到你想读的那本书。
+您的智能简历助手，使用 AI 技术，轻松创建、优化您的简历，为你的求职保驾护航。
 
-![](./archive/2024/assets/1123-1129/1732707254606-340bee02-1a90-4aa9-bb5f-d886bde24d40.webp)
+![](./archive/2024/assets/0921-0927/1727176960850-094dfec3-8146-4b47-8e65-8e275e1aa482.webp)
 
-### 2. [DSH 商店](https://dsh.deepseek404.com)
+### 2. [在线工具](https://tool.lu/)
 
-DSH 插件商店收录 GitHub 上全部 topic:dsh-plugin 开源项目，为 DeepSeek Harness（DSH）提供插件搜索、分类浏览与详情查看，涵盖 Agent 技能、开发工具、模型与 MCP、消息通讯等 11 大分类。
+主要有工具、文库、码库、软件、网址、话题等方面的内容。而其中，在线工具又可以分为以下类别：
 
-![](./2026/assets/1128-1204/20260821080534734.webp)
+-   文本类
+-   文档类
+-   图像类
+-   音频类
+-   视频类
+-   开发类
+-   运维类
+-   设计类
+-   学术类
+-   查询类
+-   其他
 
-### 3. [大图居](https://www.datuju.com)
+![](./archive/2023/assets/image.3ih39gox03c0.webp)
 
-收录了最好看的美女图片、高清手机壁纸，是壁纸爱好者必备的网站。
+### 3. [LaTeX 工作室](https://www.latexstudio.net)
 
-![](./archive/2025/assets/1108-1114/1761735728295-88a35ab1-480c-4eb4-8bc8-5fcbd821b986.webp)
+精致科研生活从 LaTeX 开始，LaTeX 工作室提供 LaTeX 专业服务，十年经验沉淀，只为让您的作品精致、专业、有品位。精品资源与模板下载，排版服务，技术支持，定制开发等服务。
+
+![](./2026/assets/0207-0213/20260304_081102737.webp)
 
 ## 四、插件
 
-### 1. [YouTube Dubbing](https://www.youtube-dubbing.com/)
+### 1. [User-Agent Switcher](https://chrome.google.com/webstore/detail/user-agent-switcher/kchfmpdcejfkipopnolndinkeoipnoia)
 
-一个帮你把外语视频变成中文视频的神奇插件，具有如下特点：
+在你的浏览器中切换 `User-Agents` 的最简单的方法!
+`User-Agents` 切换器插件操作简单，功能强大。而且上网体验更丝滑，不再受到哪种浏览器或操作系统的限制。它增加了一个工具条按钮，你可以用它在不同的常用 `User-Agents` 字符串之间切换。
 
--   **中文优化**
--   **多语种支持**
--   **更自然的声音**
--   **多种语音风格**
--   **多平台支持**
--   **视频下载**
+![](./archive/2023/assets/image.3j9ube6qcqk0.webp)
 
-![](./archive/2023/assets/1693556784310.webp)
+### 2. [快捷扩展管理](https://chromewebstore.google.com/detail/pbgjpgbpljobkekbhnnmlikbbfhbhmem?utm_source=item-share-cb)
 
-### 2. [Prelook](https://github.com/xrr2016/extensions)
+一个非常简洁明快的扩展管理器，用于快速启用、禁用、卸载扩展程序。
 
-悬停链接，就地预览。把鼠标停在任意链接上，预览窗就地浮出目标页面，无需点开与返回。
+![](./2026/assets/0328-0403/1775002361589-0dd9e947-01b5-45d3-bcee-00edca1c06e3.webp)
 
-![](./2026/assets/1128-1204/20261203104931371.webp)
+### 3. [Save image as Type](https://chromewebstore.google.com/detail/save-image-as-type/agddafeppiiohhalnjfhcfjemjjcgmcb)
 
-### 3. [深色模式](https://chromewebstore.google.com/detail/gjjbmfigjpgnehjioicaalopaikcnheo)
+可将任意网页图片转换并下载为您选择的格式。右键单击任意图片，保存为 jpg、png、pdf、gif 或 webp 而无需离开页面。
 
-可以将网站切换为深色阅读器、夜间模式，几乎能在所有网站上启用。
-
-![](./archive/2024/assets/0622-0628/1719273723486-183cad75-0929-4a9d-af2c-da1276a061e6.webp)
+![](./2026/assets/0606-0612/1781086015.webp)
 
 ## 五、资料
 
-### 1. [新概念英语 - 全四册](https://github.com/iChochy/NCE)
+### 1. [Agentic AI Architect](https://github.com/DjangoPeng/agentic-ai)
 
-《新概念英语》全四册在线课文朗读、单句点读，随时随地在线学习，适合英语零基础到初级学习者。
+一套经过生产验证的 OpenClaw + Claude Code 实战资料，包含部署脚本、IM 接入指南、模型配置模板、安全加固清单和排错手册。
 
-![](./archive/2025/assets/0920-0926/1759017892548-9bc127ae-a3ba-40b2-8594-c27b588b3cbf.webp)
+![](./2026/assets/0502-0508/1778111569486.webp)
 
-### 2. [中文敏感词库](https://github.com/konsheng/Sensitive-lexicon)
+### 2. [掘金翻译计划](https://github.com/xitu/gold-miner)
 
-一个持续更新的中文敏感词库，广泛覆盖政治、色情、暴力等敏感领域的词汇列表，帮助开发者和内容审核者快速识别并过滤不当文本。
+可能是世界最大最好的英译中技术社区，最懂读者和译者的翻译平台。
 
-![](./archive/2025/assets/0830-0905/1756990927251-52d11924-0957-4ad9-83ff-3f0de5489ccf.webp)
+![](./archive/2024/assets/0302-0308/20240229-1709165032.webp)
 
-### 3. [FAQ_Of_LLM_Interview](https://github.com/aceliuchanghong/FAQ_Of_LLM_Interview)
+### 3. [北大课程资料](https://github.com/lib-pku/libpku)
 
-大模型算法岗面试题(含答案)：常见问题和概念解析 "大模型面试题"、"算法岗面试"、"面试常见问题"、"大模型算法面试"、" 大模型应用基础"。
+民间收集的北大课程资料，主要有专业课、通选课、公选课、英语课等方面的内容。
 
-![](./archive/2025/assets/0315-0321/1742256842067-f673565e-8a1c-4020-b4ad-df500325511b.webp)
+![](./archive/2024/assets/0706-0712/1720656721913-ed1645ae-5ce0-49f8-a95d-2a211b28cb35.webp)
 
 ## ✍️ 说明
 
