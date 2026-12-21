@@ -20,7 +20,7 @@
     <p>
       🐧 3.
       <a
-        href="https://www.codebuddy.cn/events/invite?inviteCode=1exuocqktv9"
+        href="https://www.workbuddy.cn/events/invite?inviteCode=tmxxslarny0s"
       >腾讯 WorkBuddy，注册即可拿积分</a>
     </p>
     <p>
