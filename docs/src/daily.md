@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 20 日
+# 每日推荐 · 2026 年 12 月 21 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,116 +28,119 @@ tag:
 
 ## 一、项目
 
-### 1. [JmalCloud](https://github.com/jamebal/jmal-cloud-server)
+### 1. [wtv](https://github.com/biancangming/wtv)
 
-基于 SpringBoot 的网盘服务端，一款私有云存储网盘项目，能够简单安全管理您的云端文件。
+解决电脑、手机看电视直播的苦恼，收集各种直播源，电视直播网站。
 
-![](./archive/2024/assets/0713-0719/1721087725267-f354d1a6-21b9-4a9b-957d-80b81e4db9f8.webp)
+最新 `IPTV` 直播源 `m3u8` 下载，电视直播网站推荐，以中文频道为主。
 
-### 2. [Curve](https://github.com/imsyy/vitepress-theme-curve)
+![](./archive/2023/assets/image.7gmr9efor5w0.webp)
 
-一个基于 VitePress 从零开发类似于 Heo 的博客主题。
+### 2. [Fiber](https://github.com/gofiber/fiber)
 
-![](./archive/2025/assets/0208-0214/1739145482679-42a7190d-e233-4bdf-a541-2fdc5bfa0c2a.webp)
+是一个受 Express 启发的 Web 框架，建立在用于 Go 的最快 HTTP 引擎 Fasthttp 之上。旨在简化快速开发，同时考虑零内存分配和性能。
 
-### 3. [DooTask](https://github.com/kuaifan/dootask)
+![](./archive/2025/assets/0906-0912/1757462562799-5626b469-844e-411b-bb25-83ea3f2d0075.webp)
 
-一款开源在线项目任务管理工具，提供各类文档协作工具、在线思维导图、在线流程图、项目管理、任务分发、即时 IM，文件管理等工具；同时消息功能使用非对称加密技术让你的沟通更安全。
+### 3. [code996](https://github.com/hellodigua/code996)
 
-![](./archive/2025/assets/0531-0606/1748995203246-9ca55db1-9278-4dcb-be67-ad817975016c.webp)
+一个分析工具，它可以统计 Git 项目的 commit 时间分布，进而推导出项目的编码工作强度。它可以帮助你了解新团队工作的时间模式，识别潜在的加班文化。
+
+![](./archive/2025/assets/1206-1212/1765152708860-9eaf09d5-ffb6-43bf-8262-f759ebc1527e.webp)
 
 ## 二、软件
 
-### 1. [Quetta](https://www.quetta.net)
+### 1. [Rubick](https://github.com/rubickCenter/rubick)
 
-一款基于 Chromium 主打去广告 + 视频下载 + 扩展支持的移动浏览器，适配安卓与 iOS，免费且无数据收集。
+使用 electron 构建的开源、免费效率工具。更轻便、更简洁、更安全的插件化桌面端工具箱。具有以下特点：
 
-![](./2026/assets/0509-0515/20260514211214425.webp)
+- 更加轻量：仅仅包含插件运行所需 `API`
+- 更加安全：支持基于 `webdav` 的多端数据同步，支持内网部署，从不获取任何用户数据，插件使用更加安全
+- 更加便捷：插件托管于 `npm` 仓库
+- 更加自由：代码完全开源，可以二次开发定制化
 
-### 2. [日历清单](https://www.xdiarys.com)
+![](./archive/2023/assets/cf2b85f9-53ab-426d-ba99-b7f957198c2d.webp)
 
-可以透明的显示在桌面壁纸上，提供农历、节气、节假日、法定假日显示。 双击即可编辑记录琐事、日程安排、重复任务等，还可以微信提醒。支持多端同步数据，实时共享数据，团队协作。
+### 2. [FlyEnv](https://github.com/xpf0000/FlyEnv)
 
-![](./archive/2025/assets/1206-1212/1765192309032-76699b09-e277-413d-8c6b-1e66cb2ab985.webp)
+一款专为现代开发人员设计的一体化环境管理工具。它通过提供快速的多版本切换、全栈技术支持和无缝的跨平台体验来简化开发。无论您使用的是 PHP、NodeJS、Java、Go 还是 Python，FlyEnv 都可以通过一个命令集成所有必要的工具，消除配置难题。 
 
-### 3. [Tadado](https://github.com/HananxR/Tadado)
+![](./archive/2025/assets/0405-0411/1744023660306-447c3116-07eb-4d66-a141-7df7c7ddf786.webp)
 
-一款 Windows 桌面任务管理工具。你用简单的 Markdown 语法写任务，它帮你组织、追踪、回顾。所有数据存本地，无需联网，无需注册。
+### 3. [SimpleRemoter](https://github.com/yuanyuanxiang/SimpleRemoter)
 
-![](./2026/assets/0711-0717/1781083183.webp)
+![](./archive/2025/assets/0607-0613/1748996337831-f4d6a70c-092f-4f86-b953-d252f043c38b.webp)
 
 ## 三、网站
 
-### 1. [cvbee.ai](https://cvbee.ai/zh-CN)
+### 1. [码力全开](https://maliquankai.com/)
 
-您的智能简历助手，使用 AI 技术，轻松创建、优化您的简历，为你的求职保驾护航。
+全职独立开发者的产品日常和设计分享。
 
-![](./archive/2024/assets/0921-0927/1727176960850-094dfec3-8146-4b47-8e65-8e275e1aa482.webp)
+![](./archive/2024/assets/1019-1025/1729642048940-7d891b4c-14e8-43ad-a0ee-bce1314d5399.webp)
 
-### 2. [在线工具](https://tool.lu/)
+### 2. [AI 工具集](https://ai-bot.cn)
 
-主要有工具、文库、码库、软件、网址、话题等方面的内容。而其中，在线工具又可以分为以下类别：
+收录了国内外数百多个不同类型的 AI 工具，而且每日更新。除此之外，还推荐了 AI 学习开发的常用网站、框架和模型，帮助你加入人工智能浪潮，自动化高效完成任务。
 
--   文本类
--   文档类
--   图像类
--   音频类
--   视频类
--   开发类
--   运维类
--   设计类
--   学术类
--   查询类
--   其他
+![](./archive/2024/assets/1102-1108/1730160306271-f8b1e4b2-7e62-4f06-b5d3-524492fb8d55.webp)
 
-![](./archive/2023/assets/image.3ih39gox03c0.webp)
+### 3. [AsPoem](https://aspoem.com/zh-Hans)
 
-### 3. [LaTeX 工作室](https://www.latexstudio.net)
+现代化的中国诗词学习网站，提供全站搜索、拼音标注、注释和白话文翻译等功能。无论您对唐诗宋词感兴趣还是想深入学习，都是您的理想选择，从这里开始您的诗歌之旅！
 
-精致科研生活从 LaTeX 开始，LaTeX 工作室提供 LaTeX 专业服务，十年经验沉淀，只为让您的作品精致、专业、有品位。精品资源与模板下载，排版服务，技术支持，定制开发等服务。
-
-![](./2026/assets/0207-0213/20260304_081102737.webp)
+![](./archive/2024/assets/0330-0405/chrome_1710287619.webp)
 
 ## 四、插件
 
-### 1. [User-Agent Switcher](https://chrome.google.com/webstore/detail/user-agent-switcher/kchfmpdcejfkipopnolndinkeoipnoia)
+### 1. [隐私獾](https://chromewebstore.google.com/detail/隐私獾/pkehgijcmpdhfbdbbnkijodmdjhbjlgp?hl=zh-CN)
 
-在你的浏览器中切换 `User-Agents` 的最简单的方法!
-`User-Agents` 切换器插件操作简单，功能强大。而且上网体验更丝滑，不再受到哪种浏览器或操作系统的限制。它增加了一个工具条按钮，你可以用它在不同的常用 `User-Agents` 字符串之间切换。
+一个浏览器扩展程序，它可以阻止广告商和其他第三方跟踪器秘密跟踪您去哪里，以及您在网上看什么网页。 如果一个广告商似乎在未经您允许的情况下在多个网站上跟踪您，隐私獾会自动阻止该广告商在您的浏览器中加载更多内容。 对广告商来说，您就像突然消失了一样。
 
-![](./archive/2023/assets/image.3j9ube6qcqk0.webp)
+![](./archive/2023/assets/1699834875204.webp)
 
-### 2. [快捷扩展管理](https://chromewebstore.google.com/detail/pbgjpgbpljobkekbhnnmlikbbfhbhmem?utm_source=item-share-cb)
+### 2. [FireShot](https://chrome.google.com/webstore/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg)
 
-一个非常简洁明快的扩展管理器，用于快速启用、禁用、卸载扩展程序。
+捕捉网页截图，编辑并将它们保存为 PDF，JPEG，GIF，PNG 或 BMP。然后用于上传，打印，在 Photoshop 中打开，复制到剪贴板或电子邮件等操作。
 
-![](./2026/assets/0328-0403/1775002361589-0dd9e947-01b5-45d3-bcee-00edca1c06e3.webp)
+![](./archive/2023/assets/1692576359483.webp)
 
-### 3. [Save image as Type](https://chromewebstore.google.com/detail/save-image-as-type/agddafeppiiohhalnjfhcfjemjjcgmcb)
+### 3. [Proxy SwitchyOmega](https://chromewebstore.google.com/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif)
 
-可将任意网页图片转换并下载为您选择的格式。右键单击任意图片，保存为 jpg、png、pdf、gif 或 webp 而无需离开页面。
+轻松快捷地管理和切换多个代理设置，支持如下功能：
 
-![](./2026/assets/0606-0612/1781086015.webp)
+* 自动检测未加载的元素，并可通过弹出菜单一键设置使用代理。
+* 支持需要用户名密码验证的代理服务器。
+* 更灵活的代理配置：代理情景模式、多个自动切换模式以及多个规则列表。
+* 新增多种切换条件类型，并改进原有的切换条件。
+* PAC 脚本生成和切换的性能优化。
+* 崭新的选项页面和下拉菜单，用户体验更佳。
+* 许多错误修复以及改进。测试更充分。
+
+![](./archive/2023/assets/1698231645558.webp)
 
 ## 五、资料
 
-### 1. [Agentic AI Architect](https://github.com/DjangoPeng/agentic-ai)
+### 1. [Algorithm Guide](https://github.com/Xunzhuo/Algorithm-Guide)
+
+仓库带你系统掌握程序员必知必会的算法和数据结构，主要分为两部分内容：
+
+- 算法和数据结构的教程
+- 算法和数据结构的资料
+
+![](./archive/2024/assets/1130-1206/1733271334674-5dd31e44-f633-4b36-935f-a22a315bd498.webp)
+
+### 2. [C++ 匠心之作 从 0 到 1 入门资料](https://github.com/AnkerLeng/Cpp-0-1-Resource)
+
+C++ 从 0 到 1 入门资料，共分为 7 大阶段，适合新手入门，配合视频教程食用效果更佳。
+
+![](./archive/2024/assets/0511-0517/1715845476115-3fac407d-b285-4701-a19e-a17a9602c526.png)
+
+### 3. [Agentic AI Architect](https://github.com/DjangoPeng/agentic-ai)
 
 一套经过生产验证的 OpenClaw + Claude Code 实战资料，包含部署脚本、IM 接入指南、模型配置模板、安全加固清单和排错手册。
 
 ![](./2026/assets/0502-0508/1778111569486.webp)
-
-### 2. [掘金翻译计划](https://github.com/xitu/gold-miner)
-
-可能是世界最大最好的英译中技术社区，最懂读者和译者的翻译平台。
-
-![](./archive/2024/assets/0302-0308/20240229-1709165032.webp)
-
-### 3. [北大课程资料](https://github.com/lib-pku/libpku)
-
-民间收集的北大课程资料，主要有专业课、通选课、公选课、英语课等方面的内容。
-
-![](./archive/2024/assets/0706-0712/1720656721913-ed1645ae-5ce0-49f8-a95d-2a211b28cb35.webp)
 
 ## ✍️ 说明
 
