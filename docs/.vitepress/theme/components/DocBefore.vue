@@ -33,6 +33,10 @@
       ⛩️ 5.
       <a href="https://xn--9kqs1lo79d.com/#/register?code=RSaYGBd7">科学上网学习</a>
     </p>
+    <p>
+      🐴 6.
+      <a href="https://promo.aipyaipy.com/?referral=aipy_81QBD">AiPy - 爱派，您的干活牛马！</a>
+    </p>
   </div>
 </template>
 
