@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 21 日
+# 每日推荐 · 2026 年 12 月 22 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,119 +28,127 @@ tag:
 
 ## 一、项目
 
-### 1. [wtv](https://github.com/biancangming/wtv)
+### 1. [冰淇淋内容管理系统](https://github.com/Thecosy/IceCMS)
 
-解决电脑、手机看电视直播的苦恼，收集各种直播源，电视直播网站。
+实现 MacWK 资源站，社区图片视频圈子 CMS，支持网页端移动端小程序。适合用于搭建资讯商城，社区论坛，聊天交友社区，博客，圈子，论坛，图片，视频，社交网站等。
 
-最新 `IPTV` 直播源 `m3u8` 下载，电视直播网站推荐，以中文频道为主。
+![](./archive/2025/assets/0104-0110/1736209217943-604e3de0-c430-429b-b7e1-b9fd5a0148a0.webp)
 
-![](./archive/2023/assets/image.7gmr9efor5w0.webp)
+### 2. [yft-design](https://github.com/more-strive/yft-design)
 
-### 2. [Fiber](https://github.com/gofiber/fiber)
+使用 Vue3 + TypeScript + Fabric.js + Pinia + Element-Plus，支持 文字、图片、形状、线条、二维码 、条形码几种最常用的元素类型，每一种元素都拥有高度可编辑能力，缩略图显示，模板，支持导出 JSON、SVG、Image 文件。
 
-是一个受 Express 启发的 Web 框架，建立在用于 Go 的最快 HTTP 引擎 Fasthttp 之上。旨在简化快速开发，同时考虑零内存分配和性能。
+![](./archive/2023/assets/1693138016247.webp)
 
-![](./archive/2025/assets/0906-0912/1757462562799-5626b469-844e-411b-bb25-83ea3f2d0075.webp)
+### 3. [x-easypdf](https://gitee.com/dromara/x-easypdf)
 
-### 3. [code996](https://github.com/hellodigua/code996)
+一个基于 `pdfbox/fop` 二次封装的框架，目前拥有两大模块：`pdfbox` 模块与 `fop`模块。
 
-一个分析工具，它可以统计 Git 项目的 commit 时间分布，进而推导出项目的编码工作强度。它可以帮助你了解新团队工作的时间模式，识别潜在的加班文化。
+-   **pdfbox 模块**：主打 `pdf` 编辑功能，以组件化的形式进行 `pdf` 的构建。
+-   **fop 模块**：主打 `pdf` 导出功能，采用数据源的方式对 `xsl-fo` 模板进行转换，同时提供 `Java` 对象的方式构建 `dom` 模板文档，即使完全不懂 `xsl-fo` 的语法，也能轻松上手写出对应的模板。两个模块均可单独使用，也可以结合使用，帮助开发者快速生成 `pdf` 文档。
 
-![](./archive/2025/assets/1206-1212/1765152708860-9eaf09d5-ffb6-43bf-8262-f759ebc1527e.webp)
+![](./archive/2023/assets/1694154328205.webp)
 
 ## 二、软件
 
-### 1. [Rubick](https://github.com/rubickCenter/rubick)
+### 1. [MobaXterm](https://mobaxterm.mobatek.net/)
 
-使用 electron 构建的开源、免费效率工具。更轻便、更简洁、更安全的插件化桌面端工具箱。具有以下特点：
+集多项功能于一身的终端工具，支持如下功能：
 
-- 更加轻量：仅仅包含插件运行所需 `API`
-- 更加安全：支持基于 `webdav` 的多端数据同步，支持内网部署，从不获取任何用户数据，插件使用更加安全
-- 更加便捷：插件托管于 `npm` 仓库
-- 更加自由：代码完全开源，可以二次开发定制化
+- 支持 SSH，FTP，串口，VNC，X server 等功能
+- 支持标签，切换也十分方便
+- 众多快捷键，操作方便
+- 有丰富的插件可以免费安装
+- 直接的便携版，不用安装
+- 内建多标签和多终端分屏
 
-![](./archive/2023/assets/cf2b85f9-53ab-426d-ba99-b7f957198c2d.webp)
+![](./archive/2024/assets/0210-0216/1704780701979.webp)
 
-### 2. [FlyEnv](https://github.com/xpf0000/FlyEnv)
+### 2. [Moraya](https://github.com/zouwei/moraya)
 
-一款专为现代开发人员设计的一体化环境管理工具。它通过提供快速的多版本切换、全栈技术支持和无缝的跨平台体验来简化开发。无论您使用的是 PHP、NodeJS、Java、Go 还是 Python，FlyEnv 都可以通过一个命令集成所有必要的工具，消除配置难题。 
+一款极简的 AI Markdown 编辑器，你的 AI 创作员工。你的一个想法，成就无限可能。
 
-![](./archive/2025/assets/0405-0411/1744023660306-447c3116-07eb-4d66-a141-7df7c7ddf786.webp)
+![](./2026/assets/0221-0227/1772065552619-eb44fde2-482f-4cf9-8233-680172a337b4.webp)
 
-### 3. [SimpleRemoter](https://github.com/yuanyuanxiang/SimpleRemoter)
+### 3. [QuickRecorder](https://github.com/lihaoyun6/QuickRecorder)
 
-![](./archive/2025/assets/0607-0613/1748996337831-f4d6a70c-092f-4f86-b953-d252f043c38b.webp)
+基于 ScreenCapture Kit 的轻量化多功能 macOS 录屏工具。
+
+软件具有以下特点：
+
+-   使用 SwiftUI 编写，体积小巧轻量化。软件大小仅 4MB 左右，无任何累赘功能。
+-   支持窗口录制，App 录制等模式；支持窗口声音内录，鼠标高亮，隐藏桌面文件等功能。
+-   QuickRecorder 启动后直接显示主功能面板，关闭后可以点击 Dock 栏图标再次呼出。
+-   开始录制后 QuickRecorder 会在菜单栏显示录制指示器，可随时暂停或查看录制时长。
+
+![](./archive/2024/assets/0427-0503/1714198028665-a39975c1-f6e3-4022-a6b7-8224f708040d.png)
 
 ## 三、网站
 
-### 1. [码力全开](https://maliquankai.com/)
+### 1. [一个工具箱](https://www.a.tools/)
 
-全职独立开发者的产品日常和设计分享。
+方便易用的免费在线工具集合，主要有：
 
-![](./archive/2024/assets/1019-1025/1729642048940-7d891b4c-14e8-43ad-a0ee-bce1314d5399.webp)
+-   图形图像
+-   时间处理
+-   文本编辑器
+-   加解密
+-   编程
+-   ……
 
-### 2. [AI 工具集](https://ai-bot.cn)
+![](./archive/2024/assets/0224-0301/20240226-1708906071.webp)
 
-收录了国内外数百多个不同类型的 AI 工具，而且每日更新。除此之外，还推荐了 AI 学习开发的常用网站、框架和模型，帮助你加入人工智能浪潮，自动化高效完成任务。
+### 2. [华为开源镜像站](https://mirrors.huaweicloud.com/home)
 
-![](./archive/2024/assets/1102-1108/1730160306271-f8b1e4b2-7e62-4f06-b5d3-524492fb8d55.webp)
+华为云 `DevCloud` 团队提供的全类型镜像站服务，提供主流开发语言组件、操作系统、常用工具和库等镜像，极速下载，全站 `CDN`。
 
-### 3. [AsPoem](https://aspoem.com/zh-Hans)
+![](./archive/2023/assets/JavaPark-image.5mf528ww6ss0.webp)
 
-现代化的中国诗词学习网站，提供全站搜索、拼音标注、注释和白话文翻译等功能。无论您对唐诗宋词感兴趣还是想深入学习，都是您的理想选择，从这里开始您的诗歌之旅！
+### 3. [EXIF 水印生成器](https://exifframe.org)
 
-![](./archive/2024/assets/0330-0405/chrome_1710287619.webp)
+创建精美的相机水印。免费在线工具，为您的照片添加专业的相机信息水印。支持佳能、尼康、索尼、iPhone 等 30+ 相机品牌。自动识别 EXIF 数据，可定制模板，即时导出。
+
+![](./archive/2025/assets/0628-0704/1751241899901-6a5c2269-3ee1-4fc9-b3ea-561d4cd1a242.webp)
 
 ## 四、插件
 
-### 1. [隐私獾](https://chromewebstore.google.com/detail/隐私獾/pkehgijcmpdhfbdbbnkijodmdjhbjlgp?hl=zh-CN)
+### 1. [QuestionAI](https://chromewebstore.google.com/detail/questionai/hajphibbdloomfdkeoejchiikjggnaif?hl=zh-CN)
 
-一个浏览器扩展程序，它可以阻止广告商和其他第三方跟踪器秘密跟踪您去哪里，以及您在网上看什么网页。 如果一个广告商似乎在未经您允许的情况下在多个网站上跟踪您，隐私獾会自动阻止该广告商在您的浏览器中加载更多内容。 对广告商来说，您就像突然消失了一样。
+由 GPT 驱动，支持截图查询并协助写作、总结、翻译和语法检查，回答复杂问题并处理任何任务。
 
-![](./archive/2023/assets/1699834875204.webp)
+![](./archive/2025/assets/0215-0221/1739836863220-4c5de83d-8d92-407e-845d-d0d086c6b47c.webp)
 
-### 2. [FireShot](https://chrome.google.com/webstore/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg)
+### 2. [TabBoost](https://chromewebstore.google.com/detail/tabboost/pnpabkdhbbjmahfnhnfhpgfmhkkeoloe)
 
-捕捉网页截图，编辑并将它们保存为 PDF，JPEG，GIF，PNG 或 BMP。然后用于上传，打印，在 Photoshop 中打开，复制到剪贴板或电子邮件等操作。
+为 Chrome 带来了受 Arc 浏览器启发的最佳标签管理功能，使您的浏览更加高效和愉快，帮助更高效地管理标签页。
 
-![](./archive/2023/assets/1692576359483.webp)
+![](./archive/2025/assets/0503-0509/1746575909041-e36272ca-6105-4a01-bcd9-0edf2f569526.webp)
 
-### 3. [Proxy SwitchyOmega](https://chromewebstore.google.com/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif)
+### 3. [1688 AIBUY](https://chromewebstore.google.com/detail/ecpkhbhhpfjkkcedaejmpaabpdgcaegc)
 
-轻松快捷地管理和切换多个代理设置，支持如下功能：
+一款专为全球买家设计的浏览器插件，旨在提升您在 1688 平台上的国际采购体验。
 
-* 自动检测未加载的元素，并可通过弹出菜单一键设置使用代理。
-* 支持需要用户名密码验证的代理服务器。
-* 更灵活的代理配置：代理情景模式、多个自动切换模式以及多个规则列表。
-* 新增多种切换条件类型，并改进原有的切换条件。
-* PAC 脚本生成和切换的性能优化。
-* 崭新的选项页面和下拉菜单，用户体验更佳。
-* 许多错误修复以及改进。测试更充分。
-
-![](./archive/2023/assets/1698231645558.webp)
+![](./archive/2024/assets/0824-0830/1724889663917-2f5cfcc0-a8c4-453a-bed2-5d2f1f173e67.webp)
 
 ## 五、资料
 
-### 1. [Algorithm Guide](https://github.com/Xunzhuo/Algorithm-Guide)
+### 1. [LLM-Action](https://github.com/liguodongiot/llm-action)
 
-仓库带你系统掌握程序员必知必会的算法和数据结构，主要分为两部分内容：
+分享大模型相关技术原理以及实战经验，`Slogan` 是让天下没有难学的大模型。
 
-- 算法和数据结构的教程
-- 算法和数据结构的资料
+![](./archive/2024/assets/0323-0329/chrome_1710287832.webp)
 
-![](./archive/2024/assets/1130-1206/1733271334674-5dd31e44-f633-4b36-935f-a22a315bd498.webp)
+### 2. [机器学习 100 天](https://github.com/MLEveryday/100-Days-Of-ML-Code)
 
-### 2. [C++ 匠心之作 从 0 到 1 入门资料](https://github.com/AnkerLeng/Cpp-0-1-Resource)
+`100-Days-Of-ML-Code` 中文版，包括了有监督学习和无监督学习两方面的内容，对于想要学习机器学习的同学是一个不错的入门教程。
 
-C++ 从 0 到 1 入门资料，共分为 7 大阶段，适合新手入门，配合视频教程食用效果更佳。
+![](./archive/2023/assets/image.6nxkoh5ihlw0.webp)
 
-![](./archive/2024/assets/0511-0517/1715845476115-3fac407d-b285-4701-a19e-a17a9602c526.png)
+### 3. [《C++ Primer Plus 第 6 版（中文版）》学习笔记](https://github.com/ShujiaHuang/Cpp-Primer-Plus-6th)
 
-### 3. [Agentic AI Architect](https://github.com/DjangoPeng/agentic-ai)
+《C++ Primer Plus 第 6 版（中文版）》原书代码、习题答案和个人笔记，仅供学习和交流。
 
-一套经过生产验证的 OpenClaw + Claude Code 实战资料，包含部署脚本、IM 接入指南、模型配置模板、安全加固清单和排错手册。
-
-![](./2026/assets/0502-0508/1778111569486.webp)
+![](./2026/assets/1010-1016/20261015081701538.webp)
 
 ## ✍️ 说明
 
