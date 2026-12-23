@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 22 日
+# 每日推荐 · 2026 年 12 月 23 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,127 +28,113 @@ tag:
 
 ## 一、项目
 
-### 1. [冰淇淋内容管理系统](https://github.com/Thecosy/IceCMS)
+### 1. [invoice](https://github.com/guanshuicheng/invoice)
 
-实现 MacWK 资源站，社区图片视频圈子 CMS，支持网页端移动端小程序。适合用于搭建资讯商城，社区论坛，聊天交友社区，博客，圈子，论坛，图片，视频，社交网站等。
+增值税发票 `OCR` 识别，使用 `flask` 微服务架构。支持识别：增值税电子普通发票、增值税普通发票、增值税专用发票。主要识别发票中的字段为：发票代码、发票号码、开票日期、校验码、税后金额等。
 
-![](./archive/2025/assets/0104-0110/1736209217943-604e3de0-c430-429b-b7e1-b9fd5a0148a0.webp)
+![](./archive/2024/assets/0309-0315/chrome_1710201957.webp)
 
-### 2. [yft-design](https://github.com/more-strive/yft-design)
+### 2. [BallCat](https://github.com/ballcat-projects/ballcat)
 
-使用 Vue3 + TypeScript + Fabric.js + Pinia + Element-Plus，支持 文字、图片、形状、线条、二维码 、条形码几种最常用的元素类型，每一种元素都拥有高度可编辑能力，缩略图显示，模板，支持导出 JSON、SVG、Image 文件。
+一个快速开发脚手架，快速搭建企业级后台管理系统，并提供多种便捷 starter 进行功能扩展。主要功能包括前后台用户分离，菜单权限，数据权限，定时任务，访问日志，操作日志，异常日志，统一异常处理，XSS 过滤，SQL 防注入，国际化等多种功能。
 
-![](./archive/2023/assets/1693138016247.webp)
+![](./archive/2024/assets/1109-1115/1731370216745-90870b3a-07eb-485f-adc8-6bd9d65ac07c.webp)
 
-### 3. [x-easypdf](https://gitee.com/dromara/x-easypdf)
+### 3. [餐饮点餐商城](https://github.com/woniudiancang/bee)
 
-一个基于 `pdfbox/fop` 二次封装的框架，目前拥有两大模块：`pdfbox` 模块与 `fop`模块。
+针对餐饮行业推出的一套完整的餐饮解决方案，实现了用户在线点餐下单、外卖、叫号排队、支付、配送等功能，完美的使餐饮行业更高效便捷！
 
--   **pdfbox 模块**：主打 `pdf` 编辑功能，以组件化的形式进行 `pdf` 的构建。
--   **fop 模块**：主打 `pdf` 导出功能，采用数据源的方式对 `xsl-fo` 模板进行转换，同时提供 `Java` 对象的方式构建 `dom` 模板文档，即使完全不懂 `xsl-fo` 的语法，也能轻松上手写出对应的模板。两个模块均可单独使用，也可以结合使用，帮助开发者快速生成 `pdf` 文档。
-
-![](./archive/2023/assets/1694154328205.webp)
+![](./archive/2024/assets/0210-0216/1705710336079.webp)
 
 ## 二、软件
 
-### 1. [MobaXterm](https://mobaxterm.mobatek.net/)
+### 1. [极简笔记](https://minnote.v8cloud.cn/index.html)
 
-集多项功能于一身的终端工具，支持如下功能：
+一款现代化的 `Markdown` 笔记软件，能够在 `Windows`、`Linux`、`Mac` 系统、`iPhone` 以及安卓平台进行数据同步。
 
-- 支持 SSH，FTP，串口，VNC，X server 等功能
-- 支持标签，切换也十分方便
-- 众多快捷键，操作方便
-- 有丰富的插件可以免费安装
-- 直接的便携版，不用安装
-- 内建多标签和多终端分屏
+分为基础版和 `Pro` 版，`Pro` 版本订阅一个月需 `$1.5` ，订阅一年仅需 `$15`.相比于基础版，提供更好的数据安全服务，具体功能如下：
 
-![](./archive/2024/assets/0210-0216/1704780701979.webp)
+1.  提供数据自动保存、笔记快照功能。
+2.  提供笔记导入导出功能，一键导出所有笔记到本地。
+3.  多样化的主题功能，能够选择更多的主题，并能够定制主题。
+4.  使用插件功能，能够自己编写插件，且能够使用别人共享的插件。
 
-### 2. [Moraya](https://github.com/zouwei/moraya)
+![](./archive/2023/assets/minnote.png)
 
-一款极简的 AI Markdown 编辑器，你的 AI 创作员工。你的一个想法，成就无限可能。
+### 2. [MousePlus](https://mouseplus.cn)
 
-![](./2026/assets/0221-0227/1772065552619-eb44fde2-482f-4cf9-8233-680172a337b4.webp)
+一款轻便小巧的鼠标右键增强工具，使用鼠标右键拖动即可唤醒鼠标轮盘，功能界面和操作逻辑类似 quicker。同时还支持自定义快捷键功能，可以根据用户的使用习惯和需求，设置不同的快捷键来执行各种操作，提高工作效率。
 
-### 3. [QuickRecorder](https://github.com/lihaoyun6/QuickRecorder)
+![](./archive/2025/assets/0517-0523/1746527653550-4d926879-7e35-4459-b6fa-76950629ff28.webp)
 
-基于 ScreenCapture Kit 的轻量化多功能 macOS 录屏工具。
+### 3. [Alook 浏览器](https://www.alookweb.com/)
 
-软件具有以下特点：
+支持视频 8 倍速，极简且强大的移动手机浏览器，目前支持 iOS 和安卓平台。
 
--   使用 SwiftUI 编写，体积小巧轻量化。软件大小仅 4MB 左右，无任何累赘功能。
--   支持窗口录制，App 录制等模式；支持窗口声音内录，鼠标高亮，隐藏桌面文件等功能。
--   QuickRecorder 启动后直接显示主功能面板，关闭后可以点击 Dock 栏图标再次呼出。
--   开始录制后 QuickRecorder 会在菜单栏显示录制指示器，可随时暂停或查看录制时长。
-
-![](./archive/2024/assets/0427-0503/1714198028665-a39975c1-f6e3-4022-a6b7-8224f708040d.png)
+![](./archive/2025/assets/0215-0221/1739759292053-340c87e5-29d0-469a-b933-a910b0741f12.webp)
 
 ## 三、网站
 
-### 1. [一个工具箱](https://www.a.tools/)
+### 1. [觅元素](https://www.51yuansu.com/)
 
-方便易用的免费在线工具集合，主要有：
+觅元素专注于提供高质量版权素材图片免费下载的网站，提供优质 png 素材、高清背景素材、图片素材、设计素材，找高质量版权素材就来觅元素。
 
--   图形图像
--   时间处理
--   文本编辑器
--   加解密
--   编程
--   ……
+![](./archive/2024/assets/0127-0202/1704709747360.webp)
 
-![](./archive/2024/assets/0224-0301/20240226-1708906071.webp)
+### 2. [奥特曼.org](https://aoteman.org/)
 
-### 2. [华为开源镜像站](https://mirrors.huaweicloud.com/home)
+为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件。
 
-华为云 `DevCloud` 团队提供的全类型镜像站服务，提供主流开发语言组件、操作系统、常用工具和库等镜像，极速下载，全站 `CDN`。
+![](./archive/2025/assets/0524-0530/1748304290326-a459a130-9215-4aba-b858-4e18e9de8d50.webp)
 
-![](./archive/2023/assets/JavaPark-image.5mf528ww6ss0.webp)
+### 3. [秒搜鸭](https://miosou.cc)
 
-### 3. [EXIF 水印生成器](https://exifframe.org)
+专业的多网盘资源搜索平台，聚合夸克网盘、百度网盘等公开分享链接。支持电影、电视剧、软件、游戏与公考、申论等学习资料一键检索，提供影视库六万部影片、学习专区与新增资源页，完全免费无需注册，每日更新，助您快速找到可转存、可下载的网盘资源，提升获取效率。
 
-创建精美的相机水印。免费在线工具，为您的照片添加专业的相机信息水印。支持佳能、尼康、索尼、iPhone 等 30+ 相机品牌。自动识别 EXIF 数据，可定制模板，即时导出。
-
-![](./archive/2025/assets/0628-0704/1751241899901-6a5c2269-3ee1-4fc9-b3ea-561d4cd1a242.webp)
+![](./2026/assets/1205-1211/20260823203911296.webp)
 
 ## 四、插件
 
-### 1. [QuestionAI](https://chromewebstore.google.com/detail/questionai/hajphibbdloomfdkeoejchiikjggnaif?hl=zh-CN)
+### 1. [Bookmarks search](https://chromewebstore.google.com/detail/bookmarks-search/pobcmdgggpihlbihebdeofjhkgmebndb?authuser=0&hl=zh-CN)
 
-由 GPT 驱动，支持截图查询并协助写作、总结、翻译和语法检查，回答复杂问题并处理任何任务。
+一个帮助你在浏览器收藏夹中快速搜索的浏览器插件。通过关键词，你可以在指定的网站范围内快速找到所查询的关键词。 
 
-![](./archive/2025/assets/0215-0221/1739836863220-4c5de83d-8d92-407e-845d-d0d086c6b47c.webp)
+![](./archive/2025/assets/0301-0307/1741046986157-d7db9ebb-0bdb-4d0a-979b-f4c5f190f6dd.webp)
 
-### 2. [TabBoost](https://chromewebstore.google.com/detail/tabboost/pnpabkdhbbjmahfnhnfhpgfmhkkeoloe)
+### 2. [daily.dev](https://chromewebstore.google.com/detail/jlmpjdjjbgclbocgajdjefcidcncaied)
 
-为 Chrome 带来了受 Arc 浏览器启发的最佳标签管理功能，使您的浏览更加高效和愉快，帮助更高效地管理标签页。
+基于个人技术栈的个性化开发者资讯，每次打开新标签页即可浏览。内容精选自 2000+ 个优质技术博客和发布源，涵盖 GitHub Blog、Hacker News、Dev.to、freeCodeCamp 等众多站点。
 
-![](./archive/2025/assets/0503-0509/1746575909041-e36272ca-6105-4a01-bcd9-0edf2f569526.webp)
+![](./2026/assets/0808-0814/20260813081625007.webp)
 
-### 3. [1688 AIBUY](https://chromewebstore.google.com/detail/ecpkhbhhpfjkkcedaejmpaabpdgcaegc)
+### 3. [浮生梦](https://chromewebstore.google.com/detail/aihpjpjndpdkbmdjghjglbmippnjlkcp?utm_source=item-share-cb)
 
-一款专为全球买家设计的浏览器插件，旨在提升您在 1688 平台上的国际采购体验。
+简约美观的自定义新标签页的浏览器扩展，在新标签页上展示中国经典诗词和书签。
 
-![](./archive/2024/assets/0824-0830/1724889663917-2f5cfcc0-a8c4-453a-bed2-5d2f1f173e67.webp)
+![](./2026/assets/0214-0220/1772958107944-4f28f8d4-3ef3-439a-af80-10176685bade.webp)
 
 ## 五、资料
 
-### 1. [LLM-Action](https://github.com/liguodongiot/llm-action)
+### 1. [Algorithm Guide](https://github.com/Xunzhuo/Algorithm-Guide)
 
-分享大模型相关技术原理以及实战经验，`Slogan` 是让天下没有难学的大模型。
+仓库带你系统掌握程序员必知必会的算法和数据结构，主要分为两部分内容：
 
-![](./archive/2024/assets/0323-0329/chrome_1710287832.webp)
+- 算法和数据结构的教程
+- 算法和数据结构的资料
 
-### 2. [机器学习 100 天](https://github.com/MLEveryday/100-Days-Of-ML-Code)
+![](./archive/2024/assets/1130-1206/1733271334674-5dd31e44-f633-4b36-935f-a22a315bd498.webp)
 
-`100-Days-Of-ML-Code` 中文版，包括了有监督学习和无监督学习两方面的内容，对于想要学习机器学习的同学是一个不错的入门教程。
+### 2. [Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH)
 
-![](./archive/2023/assets/image.6nxkoh5ihlw0.webp)
+一个专为中文用户打造的 MCP（模型上下文协议）资源合集！ 这里有 MCP 的基础介绍、玩法、客户端、服务器和社区资源，帮你快速上手这个 AI 界的 “万能插头”。
 
-### 3. [《C++ Primer Plus 第 6 版（中文版）》学习笔记](https://github.com/ShujiaHuang/Cpp-Primer-Plus-6th)
+![](./archive/2025/assets/1108-1114/1762905955386-db2ac8d2-3e0a-47e9-8771-09ae48acbec5.webp)
 
-《C++ Primer Plus 第 6 版（中文版）》原书代码、习题答案和个人笔记，仅供学习和交流。
+### 3. [Java-Interview-Tutorial](https://github.com/Java-Edge/Java-Interview-Tutorial)
 
-![](./2026/assets/1010-1016/20261015081701538.webp)
+涵盖互联网大厂数据库、缓存、`DDD`、设计模式、微服务架构、主流中间件框架原理及真实业务最佳实践。
+
+![](./archive/2024/assets/0427-0503/chrome_1711411847.webp)
 
 ## ✍️ 说明
 
