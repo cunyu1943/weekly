@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 23 日
+# 每日推荐 · 2026 年 12 月 24 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,113 +28,111 @@ tag:
 
 ## 一、项目
 
-### 1. [invoice](https://github.com/guanshuicheng/invoice)
+### 1. [惺惺](https://github.com/cherish-chat/xxim-server)
 
-增值税发票 `OCR` 识别，使用 `flask` 微服务架构。支持识别：增值税电子普通发票、增值税普通发票、增值税专用发票。主要识别发票中的字段为：发票代码、发票号码、开票日期、校验码、税后金额等。
+属于你的社交地盘！惺惺是一个 100% 开源社交平台，每个人都可以搭建自己的服务器，掌握数据的所有权。
 
-![](./archive/2024/assets/0309-0315/chrome_1710201957.webp)
+![](./archive/2025/assets/1228-0103/1735776978234-539e7e66-64a2-4f93-87ef-913fbc024911.webp)
 
-### 2. [BallCat](https://github.com/ballcat-projects/ballcat)
+### 2. [多多客](https://gitee.com/doodooke/doodoo)
 
-一个快速开发脚手架，快速搭建企业级后台管理系统，并提供多种便捷 starter 进行功能扩展。主要功能包括前后台用户分离，菜单权限，数据权限，定时任务，访问日志，操作日志，异常日志，统一异常处理，XSS 过滤，SQL 防注入，国际化等多种功能。
+免费开源的小程序 SaaS 系统，支持微信小程序，支付宝小程序，百度小程序，公众号等。
 
-![](./archive/2024/assets/1109-1115/1731370216745-90870b3a-07eb-485f-adc8-6bd9d65ac07c.webp)
+![](./archive/2024/assets/0420-0426/1713880718070-c43ef27d-f7c0-4b00-a209-73d9245c0dba.png)
 
-### 3. [餐饮点餐商城](https://github.com/woniudiancang/bee)
+### 3. [DrawStampUtils.js](https://github.com/xxss0903/drawstamputils)
 
-针对餐饮行业推出的一套完整的餐饮解决方案，实现了用户在线点餐下单、外卖、叫号排队、支付、配送等功能，完美的使餐饮行业更高效便捷！
+一个使用 TypeScript 制作电子印章的工具。仓库同时包含一个基于 Vue 3 + Vite 的本地示例界面，界面只保留一个基于 StampWorkspace.vue 的编辑器 Demo，用于在浏览器中交互式调整印章配置并导出图片，不再依赖任何后端接口或 Cloudflare Workers。
 
-![](./archive/2024/assets/0210-0216/1705710336079.webp)
+![](./2026/assets/0808-0814/20260723200800031.webp)
 
 ## 二、软件
 
-### 1. [极简笔记](https://minnote.v8cloud.cn/index.html)
+### 1. [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader)
 
-一款现代化的 `Markdown` 笔记软件，能够在 `Windows`、`Linux`、`Mac` 系统、`iPhone` 以及安卓平台进行数据同步。
+一款开源、免费、体积小巧、启动极为迅速的 `Windows` 平台上经典的电子书阅读器软件。它不仅支持阅读 `PDF` 格式文档，同时还能支持 `ePub`、`Mobi`、`CHM`、`XPS`、`DjVu` 文档，`CBZ`、`CBR` 漫画等众多主流电子书格式。
 
-分为基础版和 `Pro` 版，`Pro` 版本订阅一个月需 `$1.5` ，订阅一年仅需 `$15`.相比于基础版，提供更好的数据安全服务，具体功能如下：
+![](./archive/2023/assets/image.6zgaz1xgh2k0.webp)
 
-1.  提供数据自动保存、笔记快照功能。
-2.  提供笔记导入导出功能，一键导出所有笔记到本地。
-3.  多样化的主题功能，能够选择更多的主题，并能够定制主题。
-4.  使用插件功能，能够自己编写插件，且能够使用别人共享的插件。
+### 2. [文件蜈蚣](https://www.filecxx.com/)
 
-![](./archive/2023/assets/minnote.png)
+一个全能网络文件上传 / 下载器，BitTorrent 客户端，WebDAV 客户端，FTP 客户端，和 SSH 客户端。
 
-### 2. [MousePlus](https://mouseplus.cn)
+它快速，可定制，用户友好，多协议支持，同时也包含了很多有用的辅助工具如: HTTP 请求器，文件合并工具，编码 / 解码工具等。
 
-一款轻便小巧的鼠标右键增强工具，使用鼠标右键拖动即可唤醒鼠标轮盘，功能界面和操作逻辑类似 quicker。同时还支持自定义快捷键功能，可以根据用户的使用习惯和需求，设置不同的快捷键来执行各种操作，提高工作效率。
+和网页浏览器进行集成，你可以从网页上下载音频和视频，甚至是加密视频。
 
-![](./archive/2025/assets/0517-0523/1746527653550-4d926879-7e35-4459-b6fa-76950629ff28.webp)
+![](./archive/2024/assets/1130-1206/1733137920364-10481cf9-90ef-4def-9149-1a8b145f5610.webp)
 
-### 3. [Alook 浏览器](https://www.alookweb.com/)
+### 3. [Allen Explorer](https://www.allenxiang.com/)
 
-支持视频 8 倍速，极简且强大的移动手机浏览器，目前支持 iOS 和安卓平台。
+一款能够替代“我的电脑”的文件管理软件。类 `Chrome` 界面设计，简洁美观。
+- 支持多标签页、双工作区、收藏夹等功能
+- 可对文件/文件夹进行预览、置顶、标记、备注等操作
+- 集成多个功能强大的内置及第三方功能插件
+- 极大优化文件操作体验
 
-![](./archive/2025/assets/0215-0221/1739759292053-340c87e5-29d0-469a-b933-a910b0741f12.webp)
+![](./archive/2024/assets/0113-0119/1702512381210.webp)
 
 ## 三、网站
 
-### 1. [觅元素](https://www.51yuansu.com/)
+### 1. [AutoDraw](https://www.autodraw.com/)
 
-觅元素专注于提供高质量版权素材图片免费下载的网站，提供优质 png 素材、高清背景素材、图片素材、设计素材，找高质量版权素材就来觅元素。
+随意画一个图形，就会自动联想出相关的图形供你选择。
 
-![](./archive/2024/assets/0127-0202/1704709747360.webp)
+![](./archive/2024/assets/0309-0315/20240226-1708936970.webp)
 
-### 2. [奥特曼.org](https://aoteman.org/)
+### 2. [GuardSSL](https://guardssl.info/zh-CN)
 
-为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件。
+1 秒出结果的 SSL 证书检测工具，无需注册。7×24 小时监控 SSL 过期，支持飞书、Slack、Discord、Telegram 自动提醒，永久免费。
 
-![](./archive/2025/assets/0524-0530/1748304290326-a459a130-9215-4aba-b858-4e18e9de8d50.webp)
+![](./2026/assets/0124-0130/1769252778606-6aa06ec0-0c6c-4bf4-a6e3-7229226ed08d.webp)
 
-### 3. [秒搜鸭](https://miosou.cc)
+### 3. [电影上映雷达](https://moviereleaseradar.com)
 
-专业的多网盘资源搜索平台，聚合夸克网盘、百度网盘等公开分享链接。支持电影、电视剧、软件、游戏与公考、申论等学习资料一键检索，提供影视库六万部影片、学习专区与新增资源页，完全免费无需注册，每日更新，助您快速找到可转存、可下载的网盘资源，提升获取效率。
+网站提供按月展示的电影上映时间表，覆盖全球数十个国家和地区，可以根据地区、类型以及内容分级来筛选电影。
 
-![](./2026/assets/1205-1211/20260823203911296.webp)
+![](./2026/assets/0725-0731/20260628210424928.webp)
 
 ## 四、插件
 
-### 1. [Bookmarks search](https://chromewebstore.google.com/detail/bookmarks-search/pobcmdgggpihlbihebdeofjhkgmebndb?authuser=0&hl=zh-CN)
+### 1. [光标猫](https://chromewebstore.google.com/detail/aeehekhncjhhmchjolinnihgdpapmljk)
 
-一个帮助你在浏览器收藏夹中快速搜索的浏览器插件。通过关键词，你可以在指定的网站范围内快速找到所查询的关键词。 
+为 Chrome 获取一只有趣的宠物，可爱的小猫会在不同网站上追逐您的鼠标光标。使用此扩展程序，您可以享受各种动画小猫的陪伴，它们栩栩如生，与您的光标嬉戏互动。有着多种小猫宠物供您选择，比如绿巨人猫、蝙蝠猫、蜘蛛猫、圣诞猫等。
 
-![](./archive/2025/assets/0301-0307/1741046986157-d7db9ebb-0bdb-4d0a-979b-f4c5f190f6dd.webp)
+![](./archive/2024/assets/0914-0920/1726450281721-ec0bf583-0859-44a8-9c87-86ca94c2e575.webp)
 
-### 2. [daily.dev](https://chromewebstore.google.com/detail/jlmpjdjjbgclbocgajdjefcidcncaied)
+### 2. [Sidebar](https://chromewebstore.google.com/detail/sidebar-chatgpt-书签-gpt-4o/fnfdomooadjpfohbepiaonnbdmkdjiog)
 
-基于个人技术栈的个性化开发者资讯，每次打开新标签页即可浏览。内容精选自 2000+ 个优质技术博客和发布源，涵盖 GitHub Blog、Hacker News、Dev.to、freeCodeCamp 等众多站点。
+终极侧边栏 ChatGPT 助理，人工智能帮助你整理书签，规划日常任务。
 
-![](./2026/assets/0808-0814/20260813081625007.webp)
+![](./archive/2024/assets/1221-1227/1735085481816-6434e8ad-04b1-40a1-b416-a9619815c5ab.webp)
 
-### 3. [浮生梦](https://chromewebstore.google.com/detail/aihpjpjndpdkbmdjghjglbmippnjlkcp?utm_source=item-share-cb)
+### 3. [UltraWideo](https://chromewebstore.google.com/detail/ultrawideo/bfbnagnphiehemkdgmmficmjfddgfhpl)
 
-简约美观的自定义新标签页的浏览器扩展，在新标签页上展示中国经典诗词和书签。
+跨浏览器扩展，可以调整视频的宽高比以适应整个屏幕。
 
-![](./2026/assets/0214-0220/1772958107944-4f28f8d4-3ef3-439a-af80-10176685bade.webp)
+![](./archive/2024/assets/0427-0503/1713879895367-ce259761-fa0d-4a8a-853e-4167cb8edaf1.png)
 
 ## 五、资料
 
-### 1. [Algorithm Guide](https://github.com/Xunzhuo/Algorithm-Guide)
+### 1. [AI 时代终身学习指南](https://github.com/byoungd/up)
 
-仓库带你系统掌握程序员必知必会的算法和数据结构，主要分为两部分内容：
+一份面向普通人的终身学习指南。它不要求你先成为天才、专家或意志坚定的人，也不许诺某个工具会替你改变命运。它想做的，是陪你在变化加速的时代里，一次次重新学习：面对陌生问题，借助 AI，也保留自己的判断；完成一件真实的事，再把经验带到下一段路。
 
-- 算法和数据结构的教程
-- 算法和数据结构的资料
+![](./2026/assets/0919-0925/20260827080615069.webp)
 
-![](./archive/2024/assets/1130-1206/1733271334674-5dd31e44-f633-4b36-935f-a22a315bd498.webp)
+### 2. [英语提升指南](https://vvyst0z7tes.feishu.cn/wiki/HQuawZepyiwNiNkImw6c00IXnmc)
 
-### 2. [Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH)
+采用南加州大学的荣休教授斯蒂芬。克拉申（Stephen D.Krashen）博士的假说理论，为不同基础的英语学习者提供结构化的学习路径。
 
-一个专为中文用户打造的 MCP（模型上下文协议）资源合集！ 这里有 MCP 的基础介绍、玩法、客户端、服务器和社区资源，帮你快速上手这个 AI 界的 “万能插头”。
+![](./archive/2024/assets/0914-0920/1726449347926-123d2552-6977-40bd-a617-aa84752448a4.webp)
 
-![](./archive/2025/assets/1108-1114/1762905955386-db2ac8d2-3e0a-47e9-8771-09ae48acbec5.webp)
+### 3. [逆向工程教程](https://github.com/0xInfection/reversing)
 
-### 3. [Java-Interview-Tutorial](https://github.com/Java-Edge/Java-Interview-Tutorial)
+逆向工程英文电子书，内容涵盖了 x86 和 ARM 架构，十分适合初学者入门。
 
-涵盖互联网大厂数据库、缓存、`DDD`、设计模式、微服务架构、主流中间件框架原理及真实业务最佳实践。
-
-![](./archive/2024/assets/0427-0503/chrome_1711411847.webp)
+![](https://cdn.jsdelivr.net/gh/cunyu1943/weekly@main/docs/src/2024/assets/1116-1122/1732147501139-728e1065-16ad-4ba9-9db8-ad36c96a2301.webp)
 
 ## ✍️ 说明
 
