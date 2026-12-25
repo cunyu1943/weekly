@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 24 日
+# 每日推荐 · 2026 年 12 月 25 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,111 +28,137 @@ tag:
 
 ## 一、项目
 
-### 1. [惺惺](https://github.com/cherish-chat/xxim-server)
+### 1. [MTranServer](https://github.com/xxnuo/MTranServer)
 
-属于你的社交地盘！惺惺是一个 100% 开源社交平台，每个人都可以搭建自己的服务器，掌握数据的所有权。
+一个超低资源消耗速度超快的离线翻译模型服务器，无需显卡。单个请求平均响应时间 50 毫秒。支持全世界主要语言的翻译。
 
-![](./archive/2025/assets/1228-0103/1735776978234-539e7e66-64a2-4f93-87ef-913fbc024911.webp)
+![](./2026/assets/0103-0109/1767745102577-0e53f417-8076-41f7-87ce-b43e25fc6787.webp)
 
-### 2. [多多客](https://gitee.com/doodooke/doodoo)
+### 2. [vue-fabric-editor](https://github.com/nihaojob/vue-fabric-editor)
 
-免费开源的小程序 SaaS 系统，支持微信小程序，支付宝小程序，百度小程序，公众号等。
+基于 `fabric.js` 和 `Vue` 的图片编辑器，可自定义字体、素材、设计模板。
 
-![](./archive/2024/assets/0420-0426/1713880718070-c43ef27d-f7c0-4b00-a209-73d9245c0dba.png)
+目前已支持以下功能：
 
-### 3. [DrawStampUtils.js](https://github.com/xxss0903/drawstamputils)
+-   导入 `JSON` 文件
+-   保存为 `PNG`、`SVG`、`JSON` 文件
+-   插入 `SVG`、图片文件
+-   多元素水平、垂直对齐方式
+-   字体模板
+-   组合/拆分组合
+-   图层及顺序调整
+-   撤销/重做
+-   背景属性设置
+-   外观属性/字体属性/描边/阴影
+-   自定义字体
+-   自定义模板素材
+-   快捷键
+-   右键菜单
+-   辅助线
+-   标尺
+-   图片替换
+-   图片滤镜
+-   国际化
 
-一个使用 TypeScript 制作电子印章的工具。仓库同时包含一个基于 Vue 3 + Vite 的本地示例界面，界面只保留一个基于 StampWorkspace.vue 的编辑器 Demo，用于在浏览器中交互式调整印章配置并导出图片，不再依赖任何后端接口或 Cloudflare Workers。
+![](./archive/2023/assets/1693139631522.webp)
 
-![](./2026/assets/0808-0814/20260723200800031.webp)
+### 3. [OJ 判题系统微服务版](https://github.com/z-h-u-a-i/oj-backend-microservice)
+
+这是一个 OJ 系统，用户可以在此系统中编写代码，提交代码，查看执行结果是否正确。同时，项目集成了 API 开放平台，制作了 SDK 来简化程序员调用 API 的程序。主要分为四个部分：
+- 前端
+- 微服务后端
+- 开放平台 SDK
+- 代码沙箱
+
+![](./archive/2024/assets/0217-0223/1706315246203.webp)
 
 ## 二、软件
 
-### 1. [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader)
+### 1. [SplitLanzou](https://github.com/Yu2002s/SplitLanzou)
 
-一款开源、免费、体积小巧、启动极为迅速的 `Windows` 平台上经典的电子书阅读器软件。它不仅支持阅读 `PDF` 格式文档，同时还能支持 `ePub`、`Mobi`、`CHM`、`XPS`、`DjVu` 文档，`CBZ`、`CBR` 漫画等众多主流电子书格式。
+第三方蓝奏云客户端。双面板快速管理文件，突破上传文件限制，分割上传文件。
 
-![](./archive/2023/assets/image.6zgaz1xgh2k0.webp)
+![](./archive/2025/assets/0802-0808/1754316745565-a2f824c2-c8b4-4a33-b303-db5336cbbef0.webp)
 
-### 2. [文件蜈蚣](https://www.filecxx.com/)
+### 2. [智谱 AI 输入法](https://autoglm.zhipuai.cn/autotyper)
 
-一个全能网络文件上传 / 下载器，BitTorrent 客户端，WebDAV 客户端，FTP 客户端，和 SSH 客户端。
+智谱 AI 输入法是一款智能的 AI 语音输入工具，通过说话就能实现高效创作，告别繁琐打字，说话即成文。
 
-它快速，可定制，用户友好，多协议支持，同时也包含了很多有用的辅助工具如: HTTP 请求器，文件合并工具，编码 / 解码工具等。
+![](./archive/2025/assets/1213-1219/1765930269013-579bfc2c-5443-47d6-a0ad-711b21833a62.webp)
 
-和网页浏览器进行集成，你可以从网页上下载音频和视频，甚至是加密视频。
+### 3. [Inkscape](https://inkscape.org/zh-hans/)
 
-![](./archive/2024/assets/1130-1206/1733137920364-10481cf9-90ef-4def-9149-1a8b145f5610.webp)
+一个强大，免费的设计工具
+无论你是插画师，设计师，网页设计者还是仅想创作一些矢量图的新手，`Inkscape` 都适合你。
 
-### 3. [Allen Explorer](https://www.allenxiang.com/)
+该软件的开发目标是成为强大的绘图软件，且能完全遵循与支持 `XML`、`SVG` 及 `CSS` 等开放性的标准格式，而且是跨平台的应用程序，支持`Windows`、`macOS`、`Linux` 及类 `UNIX` 版等操作系统，具有以下特点：
 
-一款能够替代“我的电脑”的文件管理软件。类 `Chrome` 界面设计，简洁美观。
-- 支持多标签页、双工作区、收藏夹等功能
-- 可对文件/文件夹进行预览、置顶、标记、备注等操作
-- 集成多个功能强大的内置及第三方功能插件
-- 极大优化文件操作体验
+- 灵活的绘图工具
+- 支持多种文件格式
+- 强大的文本工具
+- 贝塞尔曲线和螺旋线
 
-![](./archive/2024/assets/0113-0119/1702512381210.webp)
+![](./archive/2023/assets/inkscape.png)
 
 ## 三、网站
 
-### 1. [AutoDraw](https://www.autodraw.com/)
+### 1. [AI 资源帮](https://ai-zyb.com)
 
-随意画一个图形，就会自动联想出相关的图形供你选择。
+全网首发的 Ai 资源搜索 Agent，基于人工智能技术实现全网各领域资源的智能分类检索整理。一键搜索影视、软件、音乐、电子书、教程、游戏等海量优质资源。
 
-![](./archive/2024/assets/0309-0315/20240226-1708936970.webp)
+![](./2026/assets/0124-0130/1769252533279-8e9ed987-c789-40ac-9565-2f83612b03b6.webp)
 
-### 2. [GuardSSL](https://guardssl.info/zh-CN)
+### 2. [菜鸟图库](https://www.sucai999.com/)
 
-1 秒出结果的 SSL 证书检测工具，无需注册。7×24 小时监控 SSL 过期，支持飞书、Slack、Discord、Telegram 自动提醒，永久免费。
+菜鸟图库汇集了各种免费高清广告图片设计、电商淘宝、企业办公模板、视频、配乐、音效、字体、插画动图、装饰模型等素材，由顶尖的设计师供稿，满足各个行业的商用需求，下载高品质免费素材就到菜鸟图库。
 
-![](./2026/assets/0124-0130/1769252778606-6aa06ec0-0c6c-4bf4-a6e3-7229226ed08d.webp)
+![](./archive/2024/assets/0127-0202/1704709704174.webp)
 
-### 3. [电影上映雷达](https://moviereleaseradar.com)
+### 3. [简历模板](https://cv-template.online)
 
-网站提供按月展示的电影上映时间表，覆盖全球数十个国家和地区，可以根据地区、类型以及内容分级来筛选电影。
+提供 2025 年多种免费简历模板，帮助求职者轻松制作专业简历。我们的模板简洁美观，适用于不同职业和行业，免费下载使用，能够让你在求职过程中脱颖而出！
 
-![](./2026/assets/0725-0731/20260628210424928.webp)
+![](./archive/2025/assets/0628-0704/1751241827598-6f3b1eb3-f29a-454c-96c6-e850795f4515.webp)
 
 ## 四、插件
 
-### 1. [光标猫](https://chromewebstore.google.com/detail/aeehekhncjhhmchjolinnihgdpapmljk)
+### 1. [Mailtrack 和邮件合并](https://chromewebstore.google.com/detail/gmail-的-mailtrack-和邮件合并/ndnaehgpjlnokgebbaldlmgkapkpjkkb?hl=zh-CN)
 
-为 Chrome 获取一只有趣的宠物，可爱的小猫会在不同网站上追逐您的鼠标光标。使用此扩展程序，您可以享受各种动画小猫的陪伴，它们栩栩如生，与您的光标嬉戏互动。有着多种小猫宠物供您选择，比如绿巨人猫、蝙蝠猫、蜘蛛猫、圣诞猫等。
+一款 Gmail 和 Inbox 电子邮件跟踪扩展程序，可是让你了解你发送的电子邮件是否为已读或未读。拥有超过 200 万活跃用户，免费且无限制。
 
-![](./archive/2024/assets/0914-0920/1726450281721-ec0bf583-0859-44a8-9c87-86ca94c2e575.webp)
+![](./archive/2025/assets/0208-0214/1739145838489-51f0ef51-2480-4a8e-96c7-8aae8a85d70e.webp)
 
-### 2. [Sidebar](https://chromewebstore.google.com/detail/sidebar-chatgpt-书签-gpt-4o/fnfdomooadjpfohbepiaonnbdmkdjiog)
+### 2. [TextCortex](https://chromewebstore.google.com/detail/textcortex：个人ai助手ai作家/hahkojdegblcccihngmgndhdfheheofe)
 
-终极侧边栏 ChatGPT 助理，人工智能帮助你整理书签，规划日常任务。
+一款旨在了解您和您的写作需求的 AI 伴侣：它会主动提供有关如何使您的内容更真实的选项，并从头到尾在您的创作过程中为您提供帮助。是专业人士、营销人员、作家、开发人员和学生的理想选择。
 
-![](./archive/2024/assets/1221-1227/1735085481816-6434e8ad-04b1-40a1-b416-a9619815c5ab.webp)
+![](./archive/2025/assets/0308-0314/1741737474049-d6863ca2-3ef6-48ef-b220-88a878323632.webp)
 
-### 3. [UltraWideo](https://chromewebstore.google.com/detail/ultrawideo/bfbnagnphiehemkdgmmficmjfddgfhpl)
+### 3. [语鲸](https://chromewebstore.google.com/detail/knjfhjecbebplkalmikclbkgkmaggkci?utm_source=item-share-cb)
 
-跨浏览器扩展，可以调整视频的宽高比以适应整个屏幕。
+一款智能阅读辅助工具，帮你一键生成概述，快速纵览全文；提供多级展开式大纲，助你把握核心观点、定位原文信息；支持划线高亮、摘录，随时记录关键信息。
 
-![](./archive/2024/assets/0427-0503/1713879895367-ce259761-fa0d-4a8a-853e-4167cb8edaf1.png)
+![](./archive/2025/assets/0726-0801/1753833784501-17892c9c-610f-4d0a-b430-cad15b654760.webp)
 
 ## 五、资料
 
-### 1. [AI 时代终身学习指南](https://github.com/byoungd/up)
+### 1. [EasyOffer](https://github.com/jingtian11/EasyOffer)
 
-一份面向普通人的终身学习指南。它不要求你先成为天才、专家或意志坚定的人，也不许诺某个工具会替你改变命运。它想做的，是陪你在变化加速的时代里，一次次重新学习：面对陌生问题，借助 AI，也保留自己的判断；完成一件真实的事，再把经验带到下一段路。
+一个大模型初学者和秋招准备 er 的开源项目，致力于提供主流大语言模型（LLM）秋招和暑期实习中遇到的手写代码实现以及大模型面经记录，帮助各位同学们深入理解 LLM 底层原理，辅助实习准备。
 
-![](./2026/assets/0919-0925/20260827080615069.webp)
+![](./2026/assets/0103-0109/1767786951285-4727a801-1d7d-4512-99a2-fb2ecb87c494.webp)
 
-### 2. [英语提升指南](https://vvyst0z7tes.feishu.cn/wiki/HQuawZepyiwNiNkImw6c00IXnmc)
+### 2. [Go 程序员宝典](https://github.com/shgopher/GOFamily)
 
-采用南加州大学的荣休教授斯蒂芬。克拉申（Stephen D.Krashen）博士的假说理论，为不同基础的英语学习者提供结构化的学习路径。
+项目中包含了 Go 基础语法，Go 并发模式，Go runtime 实现原理 ，企业级 Go 语言项目经验等方面内容。
 
-![](./archive/2024/assets/0914-0920/1726449347926-123d2552-6977-40bd-a617-aa84752448a4.webp)
+![](./archive/2025/assets/1228-0103/1735777282505-83d8ea30-1f27-4529-8a24-66c3364f4b63.webp)
 
-### 3. [逆向工程教程](https://github.com/0xInfection/reversing)
+### 3. [springcloud-learning](https://github.com/macrozheng/springcloud-learning)
 
-逆向工程英文电子书，内容涵盖了 x86 和 ARM 架构，十分适合初学者入门。
+2024 最新微服务实战教程，Spring Cloud 组件、微服务项目实战、Kubernetes 容器化部署全方位解析。
 
-![](https://cdn.jsdelivr.net/gh/cunyu1943/weekly@main/docs/src/2024/assets/1116-1122/1732147501139-728e1065-16ad-4ba9-9db8-ad36c96a2301.webp)
+![](./archive/2025/assets/0201-0207/1738800117594-8b85c568-da86-4dd5-9c0a-2646d3b89e87.webp)
 
 ## ✍️ 说明
 
