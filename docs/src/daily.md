@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 25 日
+# 每日推荐 · 2026 年 12 月 26 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,137 +28,110 @@ tag:
 
 ## 一、项目
 
-### 1. [MTranServer](https://github.com/xxnuo/MTranServer)
+### 1. [WebUtils](https://github.com/chicogong/html-tools)
 
-一个超低资源消耗速度超快的离线翻译模型服务器，无需显卡。单个请求平均响应时间 50 毫秒。支持全世界主要语言的翻译。
+一个完全开源、隐私至上的在线工具集。无需安装、无需注册、无广告、无追踪，1086+ 纯前端在线工具集。
 
-![](./2026/assets/0103-0109/1767745102577-0e53f417-8076-41f7-87ce-b43e25fc6787.webp)
+![](./2026/assets/0627-0703/20260628100603192.webp)
 
-### 2. [vue-fabric-editor](https://github.com/nihaojob/vue-fabric-editor)
+### 2. [调问开源问卷系统](https://github.com/wkeyuan/DWSurvey)
 
-基于 `fabric.js` 和 `Vue` 的图片编辑器，可自定义字体、素材、设计模板。
+一款简单、高效、成熟、稳定、专业的开源问卷系统，自 2012 年启动至今经过 9 年的积累，已经形成一套完善的基于 Java Web 的开源问卷表单解决方案。
 
-目前已支持以下功能：
+![](https://cdn.jsdelivr.net/gh/cunyu1943/weekly@main/docs/src/2024/assets/1116-1122/1732147126420-84f571da-e982-4eb7-8bfe-91619fb0be8b.webp)
 
--   导入 `JSON` 文件
--   保存为 `PNG`、`SVG`、`JSON` 文件
--   插入 `SVG`、图片文件
--   多元素水平、垂直对齐方式
--   字体模板
--   组合/拆分组合
--   图层及顺序调整
--   撤销/重做
--   背景属性设置
--   外观属性/字体属性/描边/阴影
--   自定义字体
--   自定义模板素材
--   快捷键
--   右键菜单
--   辅助线
--   标尺
--   图片替换
--   图片滤镜
--   国际化
+### 3. [bili-sync](https://github.com/amtoaer/bili-sync)
 
-![](./archive/2023/assets/1693139631522.webp)
+一款专为 NAS 用户编写的哔哩哔哩同步工具，由 Rust & Tokio 驱动。
 
-### 3. [OJ 判题系统微服务版](https://github.com/z-h-u-a-i/oj-backend-microservice)
-
-这是一个 OJ 系统，用户可以在此系统中编写代码，提交代码，查看执行结果是否正确。同时，项目集成了 API 开放平台，制作了 SDK 来简化程序员调用 API 的程序。主要分为四个部分：
-- 前端
-- 微服务后端
-- 开放平台 SDK
-- 代码沙箱
-
-![](./archive/2024/assets/0217-0223/1706315246203.webp)
+![](./archive/2025/assets/1101-1107/1762128212993-3c699613-ba21-4c44-ad87-5e398412ffb2.webp)
 
 ## 二、软件
 
-### 1. [SplitLanzou](https://github.com/Yu2002s/SplitLanzou)
+### 1. [ToDesk](https://www.todesk.com/)
 
-第三方蓝奏云客户端。双面板快速管理文件，突破上传文件限制，分割上传文件。
+一款稳定流畅的远程控制电脑手机连接软件，可远程桌面办公，远程协助运维。会话采用端对端加密，让每一次远程访问都安全可靠。
 
-![](./archive/2025/assets/0802-0808/1754316745565-a2f824c2-c8b4-4a33-b303-db5336cbbef0.webp)
+![](./archive/2023/assets/202305191620335fc079845a0c44.53mhutj32ew0.webp)
 
-### 2. [智谱 AI 输入法](https://autoglm.zhipuai.cn/autotyper)
+### 2. [GlassWire](https://www.glasswire.com/)
 
-智谱 AI 输入法是一款智能的 AI 语音输入工具，通过说话就能实现高效创作，告别繁琐打字，说话即成文。
+用户体验优秀的全能网络流量监控工具，同时具备防火墙功能。
 
-![](./archive/2025/assets/1213-1219/1765930269013-579bfc2c-5443-47d6-a0ad-711b21833a62.webp)
+![](./archive/2023/assets/1694390519558.webp)
 
-### 3. [Inkscape](https://inkscape.org/zh-hans/)
+### 3. [OpenScanner](https://github.com/pencilresearch/OpenScanner)
 
-一个强大，免费的设计工具
-无论你是插画师，设计师，网页设计者还是仅想创作一些矢量图的新手，`Inkscape` 都适合你。
+一款适用于 iPhone 的免费文档扫描工具，用 Swift 编写，完全免费，没广告且无内购。它可以扫描收据、合同、笔记等，支持自动识别文本、编辑扫描件、签名和导出 PDF 文件等功能。
 
-该软件的开发目标是成为强大的绘图软件，且能完全遵循与支持 `XML`、`SVG` 及 `CSS` 等开放性的标准格式，而且是跨平台的应用程序，支持`Windows`、`macOS`、`Linux` 及类 `UNIX` 版等操作系统，具有以下特点：
-
-- 灵活的绘图工具
-- 支持多种文件格式
-- 强大的文本工具
-- 贝塞尔曲线和螺旋线
-
-![](./archive/2023/assets/inkscape.png)
+![](./archive/2024/assets/0928-1004/1727654561306-6a13f496-4bb7-432c-b6be-b5133aef2299.webp)
 
 ## 三、网站
 
-### 1. [AI 资源帮](https://ai-zyb.com)
+### 1. [极速箱](https://jisuxiang.com)
 
-全网首发的 Ai 资源搜索 Agent，基于人工智能技术实现全网各领域资源的智能分类检索整理。一键搜索影视、软件、音乐、电子书、教程、游戏等海量优质资源。
+提供高效开发工具集成平台，程序员必备在线工具箱，包含 JSON 处理、编码转换、加密解密、时间转换等提升编程效率的神器。
 
-![](./2026/assets/0124-0130/1769252533279-8e9ed987-c789-40ac-9565-2f83612b03b6.webp)
+![](./archive/2025/assets/0329-0404/1743552877575-9126a739-7a1d-41e2-8d34-d2c7b528a5c9.webp)
 
-### 2. [菜鸟图库](https://www.sucai999.com/)
+### 2. [IconPark](https://iconpark.oceanengine.com/)
 
-菜鸟图库汇集了各种免费高清广告图片设计、电商淘宝、企业办公模板、视频、配乐、音效、字体、插画动图、装饰模型等素材，由顶尖的设计师供稿，满足各个行业的商用需求，下载高品质免费素材就到菜鸟图库。
+`IconPark` 图标库是一个通过技术驱动矢量图标样式的开源图标库，由字节开源，可以实现根据单一 `SVG` 源文件变换出多种主题，具备丰富的分类、更轻量的代码和更灵活的使用场景；致力于构建高质量、统一化、可定义的图标资源，让大多数人都能够选择适合自己的风格图标。
 
-![](./archive/2024/assets/0127-0202/1704709704174.webp)
+![](./archive/2023/assets/iconpark.png)
 
-### 3. [简历模板](https://cv-template.online)
+### 3. [搜图神器](https://www.logosc.cn/so/)
 
-提供 2025 年多种免费简历模板，帮助求职者轻松制作专业简历。我们的模板简洁美观，适用于不同职业和行业，免费下载使用，能够让你在求职过程中脱颖而出！
+一键搜索多家免版权图库，再也不用担心商用图片侵权了。
 
-![](./archive/2025/assets/0628-0704/1751241827598-6f3b1eb3-f29a-454c-96c6-e850795f4515.webp)
+![](./archive/2024/assets/0203-0209/1705660684110.webp)
 
 ## 四、插件
 
-### 1. [Mailtrack 和邮件合并](https://chromewebstore.google.com/detail/gmail-的-mailtrack-和邮件合并/ndnaehgpjlnokgebbaldlmgkapkpjkkb?hl=zh-CN)
+### 1. [Easy Scraper](https://chromewebstore.google.com/detail/easy-scraper-one-click-we/cljbfnedccphacfneigoegkiieckjndh)
 
-一款 Gmail 和 Inbox 电子邮件跟踪扩展程序，可是让你了解你发送的电子邮件是否为已读或未读。拥有超过 200 万活跃用户，免费且无限制。
+只需单击一下，即可从任何网站提取数据，并简化您的数据分析、研究和内容聚合任务。
 
-![](./archive/2025/assets/0208-0214/1739145838489-51f0ef51-2480-4a8e-96c7-8aae8a85d70e.webp)
+![](./archive/2025/assets/0809-0815/1754406519636-90a44018-a529-4d16-99a8-710f334a906f.webp)
 
-### 2. [TextCortex](https://chromewebstore.google.com/detail/textcortex：个人ai助手ai作家/hahkojdegblcccihngmgndhdfheheofe)
+### 2. [Momentum](https://chromewebstore.google.com/detail/laookkfknpbbblfpciffpaejjkokdgca)
 
-一款旨在了解您和您的写作需求的 AI 伴侣：它会主动提供有关如何使您的内容更真实的选项，并从头到尾在您的创作过程中为您提供帮助。是专业人士、营销人员、作家、开发人员和学生的理想选择。
+将新标签页替换为个人仪表板，以帮助您集中注意力、保持井井有条并保持动力来实现您的目标。
 
-![](./archive/2025/assets/0308-0314/1741737474049-d6863ca2-3ef6-48ef-b220-88a878323632.webp)
+页面包含待办事项列表、天气、每日照片和鼓舞人心的名言。
 
-### 3. [语鲸](https://chromewebstore.google.com/detail/knjfhjecbebplkalmikclbkgkmaggkci?utm_source=item-share-cb)
+![](./archive/2023/assets/1694563407366.webp)
 
-一款智能阅读辅助工具，帮你一键生成概述，快速纵览全文；提供多级展开式大纲，助你把握核心观点、定位原文信息；支持划线高亮、摘录，随时记录关键信息。
+### 3. [Cleaner](https://chromewebstore.google.com/detail/cleaner-history-cache-cle/pooaemmkohlphkekccfajnbcokjlbehk)
 
-![](./archive/2025/assets/0726-0801/1753833784501-17892c9c-610f-4d0a-b430-cad15b654760.webp)
+一个有用的浏览器扩展，可以帮助您快速清理浏览器。有助于删除您的在线活动的所有痕迹，以保护您的隐私。
+
+![](./archive/2025/assets/0920-0926/1759059587830-a9a4772a-1b25-48ec-ad6e-3adbeb428628.webp)
 
 ## 五、资料
 
-### 1. [EasyOffer](https://github.com/jingtian11/EasyOffer)
+### 1. [all of frontend](https://github.com/KieSun/all-of-frontend)
 
-一个大模型初学者和秋招准备 er 的开源项目，致力于提供主流大语言模型（LLM）秋招和暑期实习中遇到的手写代码实现以及大模型面经记录，帮助各位同学们深入理解 LLM 底层原理，辅助实习准备。
+真全栈项目，适合前端进阶及转方向使用。项目包括前端、后端、Web3 最新技术栈，大杂烩，技术一锅端，你想知道的前端内容都在这！
 
-![](./2026/assets/0103-0109/1767786951285-4727a801-1d7d-4512-99a2-fb2ecb87c494.webp)
+![](./archive/2024/assets/0817-0823/1724112100754-6ce07bd6-a4b9-44d4-a0e2-3c510ed9cf9b.webp)
 
-### 2. [Go 程序员宝典](https://github.com/shgopher/GOFamily)
+### 2. [博客 365](https://zgcrsd6xvj.feishu.cn/docx/IoOZdVNHXohjohxDiAkccq6Vnie)
 
-项目中包含了 Go 基础语法，Go 并发模式，Go runtime 实现原理 ，企业级 Go 语言项目经验等方面内容。
+探讨 2024 年众多播客节目的丰富内容，涵盖商业、文化、生活、科技等多个领域 。关键要点包括：
 
-![](./archive/2025/assets/1228-0103/1735777282505-83d8ea30-1f27-4529-8a24-66c3364f4b63.webp)
+-   商业领域：主播探究竞业协议由来与边界；提及美图 2016 年港股上市；蜜雪冰城和古茗递表港交所。
+-   文化领域：嘉宾探讨《桃花源记》《逍遥游》独特见解；28 家出版社编辑推荐 2024 新书；主播分享汉字演变知识。
+-   生活领域：心理学家聊青少年厌学与心理健康；主播分享 Vision Pro 购买经历；介绍各地马拉松参赛体验。
+-   **科技领域**：主播畅聊数十款 AI 工具；指出 AI 大模型在闭环场景应用快，To B 产品有优势 。
 
-### 3. [springcloud-learning](https://github.com/macrozheng/springcloud-learning)
+![](./archive/2025/assets/0322-0328/1742429149654-a910aed3-26c5-4b52-bafd-4044987adc8b.webp)
 
-2024 最新微服务实战教程，Spring Cloud 组件、微服务项目实战、Kubernetes 容器化部署全方位解析。
+### 3. [Linux 教程](https://github.com/dunwu/linux-tutorial)
 
-![](./archive/2025/assets/0201-0207/1738800117594-8b85c568-da86-4dd5-9c0a-2646d3b89e87.webp)
+主要涵盖以下内容：Linux 命令、Linux 系统运维、软件运维、精选常用 Shell 脚本等。
+
+![](./archive/2023/assets/1691551403076.webp)
 
 ## ✍️ 说明
 
