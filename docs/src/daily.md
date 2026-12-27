@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 26 日
+# 每日推荐 · 2026 年 12 月 27 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,110 +28,110 @@ tag:
 
 ## 一、项目
 
-### 1. [WebUtils](https://github.com/chicogong/html-tools)
+### 1. [白虎面板](https://github.com/engigu/baihu-panel)
 
-一个完全开源、隐私至上的在线工具集。无需安装、无需注册、无广告、无追踪，1086+ 纯前端在线工具集。
+一个轻量级定时任务管理系统，基于Go +Vue3 构建，docker或者docker-compose，内置python3、nodejs、bash环境，开箱即用。
 
-![](./2026/assets/0627-0703/20260628100603192.webp)
+![](./2026/assets/0117-0123/1768262795735-ad3844b8-ce52-4061-a68f-6325f2854daf.webp)
 
-### 2. [调问开源问卷系统](https://github.com/wkeyuan/DWSurvey)
+### 2. [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)
 
-一款简单、高效、成熟、稳定、专业的开源问卷系统，自 2012 年启动至今经过 9 年的积累，已经形成一套完善的基于 Java Web 的开源问卷表单解决方案。
+一个强大的、本地托管的基于 Web 的 PDF 操作工具。它使您能够对 PDF 文件执行各种操作，包括拆分、合并、转换、重新组织、添加图像、旋转、压缩等。这个本地托管的 Web 应用程序已经发展到包含一套全面的功能，可以满足您的所有 PDF 需求。
 
-![](https://cdn.jsdelivr.net/gh/cunyu1943/weekly@main/docs/src/2024/assets/1116-1122/1732147126420-84f571da-e982-4eb7-8bfe-91619fb0be8b.webp)
+![](./archive/2024/assets/0525-0531/1716854568938-56c58b05-d49a-4ada-90fa-b118beaa397a.webp)
 
-### 3. [bili-sync](https://github.com/amtoaer/bili-sync)
+### 3. [Green Wall](https://github.com/Codennnn/Green-Wall)
 
-一款专为 NAS 用户编写的哔哩哔哩同步工具，由 Rust & Tokio 驱动。
+一个强大的 Web 工具，帮你更轻松地回顾自己在 GitHub 上多年来的贡献记录。它可以把你的贡献数据生成精美的图片，还能提供 AI 驱动的年度报告，方便保存与分享。
 
-![](./archive/2025/assets/1101-1107/1762128212993-3c699613-ba21-4c44-ad87-5e398412ffb2.webp)
+![](./2026/assets/0110-0116/1767794599498-538d6e74-aa9f-4226-80ce-4a8a8c20901b.webp)
 
 ## 二、软件
 
-### 1. [ToDesk](https://www.todesk.com/)
+### 1. [Free Download Manager](https://www.freedownloadmanager.org/zh/download.htm)
 
-一款稳定流畅的远程控制电脑手机连接软件，可远程桌面办公，远程协助运维。会话采用端对端加密，让每一次远程访问都安全可靠。
+强大的下载工具，可以看做是免费版的 `IDM`，不过功能也比 `IDM` 功能略弱。
 
-![](./archive/2023/assets/202305191620335fc079845a0c44.53mhutj32ew0.webp)
+-   支持 `FTP`，`HTTPS`，还有 `BT` 下载，当然你也可以添加代理。
+-   还支持定时下载任务，也支持多线程下载，同时还可以查看多线程的进度。
+-   支持远程控制下载，还支持断点续传功能。
+-   支持国外视频网站下载，支持浏览器插件，自动捕捉可下载文件，右键即可下载。
 
-### 2. [GlassWire](https://www.glasswire.com/)
+![](./archive/2023/assets/image.5vm6cx38rv40.webp)
 
-用户体验优秀的全能网络流量监控工具，同时具备防火墙功能。
+### 2. [Notepad--](https://github.com/cxasm/notepad--)
 
-![](./archive/2023/assets/1694390519558.webp)
+一个使用 `C++` 编写的文本编辑器 `Notepad--`, 可以支持 `Win/Linux/Mac` 平台。
 
-### 3. [OpenScanner](https://github.com/pencilresearch/OpenScanner)
+![](./archive/2024/assets/0101-0105/image-20231127082606541.webp)
 
-一款适用于 iPhone 的免费文档扫描工具，用 Swift 编写，完全免费，没广告且无内购。它可以扫描收据、合同、笔记等，支持自动识别文本、编辑扫描件、签名和导出 PDF 文件等功能。
+### 3. [豆包输入法](https://shurufa.doubao.com)
 
-![](./archive/2024/assets/0928-1004/1727654561306-6a13f496-4bb7-432c-b6be-b5133aef2299.webp)
+字节跳动旗下输入法，集成了先进好用的豆包语音能力，支持多种方言精准识别、智能纠错及轻声输入。同时键盘输入有强大的纠错、长输入能力与结合上下文的智能联想，让输入法成为你最好的输入。
+
+![](./archive/2025/assets/1122-1128/1764029529132-6f8662db-cec5-49d4-a9f5-28cd5b1ff1c5.webp)
 
 ## 三、网站
 
-### 1. [极速箱](https://jisuxiang.com)
+### 1. [Icons8](https://igoutu.cn)
 
-提供高效开发工具集成平台，程序员必备在线工具箱，包含 JSON 处理、编码转换、加密解密、时间转换等提升编程效率的神器。
+Icons8 团队、设计软件和人工智能工具精心绘制的原创图片库。提供免费的图标、剪贴画插图、照片和音乐，为创作人员和开发人员准备的终极设计套件。
 
-![](./archive/2025/assets/0329-0404/1743552877575-9126a739-7a1d-41e2-8d34-d2c7b528a5c9.webp)
+![](./archive/2025/assets/0920-0926/1759057902521-7cbab59c-5b6c-4f9e-adaa-e45bd0bd09b1.webp)
 
-### 2. [IconPark](https://iconpark.oceanengine.com/)
+### 2. [真实地址生成器](https://realaddress.remit.ee)
 
-`IconPark` 图标库是一个通过技术驱动矢量图标样式的开源图标库，由字节开源，可以实现根据单一 `SVG` 源文件变换出多种主题，具备丰富的分类、更轻量的代码和更灵活的使用场景；致力于构建高质量、统一化、可定义的图标资源，让大多数人都能够选择适合自己的风格图标。
+在线生成全球真实地址，支持 24 个国家，适合开发者、测试人员、跨境卖家、海外电商用户的高效工具。
 
-![](./archive/2023/assets/iconpark.png)
+![](./archive/2025/assets/0719-0725/1753142498455-82872a60-985a-4b0b-90a1-dbbd29626289.webp)
 
-### 3. [搜图神器](https://www.logosc.cn/so/)
+### 3. [音乐磁场](https://www.hifini.com/)
 
-一键搜索多家免版权图库，再也不用担心商用图片侵权了。
+一个由音乐爱好者维护的分享平台，旨在解决问题互帮互助，如果有需求，注册账号并发布信息、详细描述歌曲信息等，网站就会尽力帮您寻找。
 
-![](./archive/2024/assets/0203-0209/1705660684110.webp)
+![](./archive/2024/assets/0210-0216/1705493410248.webp)
 
 ## 四、插件
 
-### 1. [Easy Scraper](https://chromewebstore.google.com/detail/easy-scraper-one-click-we/cljbfnedccphacfneigoegkiieckjndh)
+### 1. [Checker Plus for Gmail](https://chromewebstore.google.com/detail/checker-plus-for-gmail/oeopbcgkkoapgobdbedcemjljbihmemj)
 
-只需单击一下，即可从任何网站提取数据，并简化您的数据分析、研究和内容聚合任务。
+无需打开 Gmail 或 Inbox，即可收到桌面邮件通知，方便地查看、收听或删除邮件，并且同时支持多账户。
 
-![](./archive/2025/assets/0809-0815/1754406519636-90a44018-a529-4d16-99a8-710f334a906f.webp)
+![](./archive/2024/assets/1005-1011/1728518722434-f1b216db-826c-4238-a888-3777e56fcb32.webp)
 
-### 2. [Momentum](https://chromewebstore.google.com/detail/laookkfknpbbblfpciffpaejjkokdgca)
+### 2. [豆包](https://chromewebstore.google.com/detail/dbjibobgilijgolhjdcbdebjhejelffo)
 
-将新标签页替换为个人仪表板，以帮助您集中注意力、保持井井有条并保持动力来实现您的目标。
+AI 网页浏览小帮手，它能回答你的问题，总结网站，快速划词翻译，智能搜索，只要你能想到的，它基本都能帮你。
 
-页面包含待办事项列表、天气、每日照片和鼓舞人心的名言。
+![](./archive/2024/assets/0629-0705/1719878673638-3b00a164-c20d-451f-a392-587556ffa64c.webp)
 
-![](./archive/2023/assets/1694563407366.webp)
+### 3. [Sidebar](https://chromewebstore.google.com/detail/sidebar-chatgpt-书签-gpt-4o/fnfdomooadjpfohbepiaonnbdmkdjiog)
 
-### 3. [Cleaner](https://chromewebstore.google.com/detail/cleaner-history-cache-cle/pooaemmkohlphkekccfajnbcokjlbehk)
+终极侧边栏 ChatGPT 助理，人工智能帮助你整理书签，规划日常任务。
 
-一个有用的浏览器扩展，可以帮助您快速清理浏览器。有助于删除您的在线活动的所有痕迹，以保护您的隐私。
-
-![](./archive/2025/assets/0920-0926/1759059587830-a9a4772a-1b25-48ec-ad6e-3adbeb428628.webp)
+![](./archive/2024/assets/1221-1227/1735085481816-6434e8ad-04b1-40a1-b416-a9619815c5ab.webp)
 
 ## 五、资料
 
-### 1. [all of frontend](https://github.com/KieSun/all-of-frontend)
+### 1. [Go 语言定制指南](https://github.com/chai2010/go-ast-book)
 
-真全栈项目，适合前端进阶及转方向使用。项目包括前端、后端、Web3 最新技术栈，大杂烩，技术一锅端，你想知道的前端内容都在这！
+原名《Go 语法树入门》，是一本开源免费图书，涵盖 Go 语言进阶、掌握抽象语法树以及 Go 语言 AST 等内容。
 
-![](./archive/2024/assets/0817-0823/1724112100754-6ce07bd6-a4b9-44d4-a0e2-3c510ed9cf9b.webp)
+![](https://cdn.jsdelivr.net/gh/cunyu1943/weekly@main/docs/src/2024/assets/1116-1122/1732147657541-4cc3f9ce-9edf-47c1-a00b-b6b3d27549d8.webp)
 
-### 2. [博客 365](https://zgcrsd6xvj.feishu.cn/docx/IoOZdVNHXohjohxDiAkccq6Vnie)
+### 2. [菜鸟教程](https://www.runoob.com/)
 
-探讨 2024 年众多播客节目的丰富内容，涵盖商业、文化、生活、科技等多个领域 。关键要点包括：
+菜鸟教程提供了编程的基础技术教程, 介绍了 `HTML`、`CSS`、`Javascript`、`Python`、`Java`、`Ruby`、`C`、`PHP`、`MySQL` 等各种编程语言的基础知识。
 
--   商业领域：主播探究竞业协议由来与边界；提及美图 2016 年港股上市；蜜雪冰城和古茗递表港交所。
--   文化领域：嘉宾探讨《桃花源记》《逍遥游》独特见解；28 家出版社编辑推荐 2024 新书；主播分享汉字演变知识。
--   生活领域：心理学家聊青少年厌学与心理健康；主播分享 Vision Pro 购买经历；介绍各地马拉松参赛体验。
--   **科技领域**：主播畅聊数十款 AI 工具；指出 AI 大模型在闭环场景应用快，To B 产品有优势 。
+![](./archive/2023/assets/image-20230524083135688.png)
 
-![](./archive/2025/assets/0322-0328/1742429149654-a910aed3-26c5-4b52-bafd-4044987adc8b.webp)
+---
 
-### 3. [Linux 教程](https://github.com/dunwu/linux-tutorial)
+### 3. [李宏毅深度学习教程](https://github.com/datawhalechina/leedl-tutorial)
 
-主要涵盖以下内容：Linux 命令、Linux 系统运维、软件运维、精选常用 Shell 脚本等。
+教程主要内容源于《机器学习》（2021 年春），并在其基础上进行了一定的原创。比如，为了尽可能地降低阅读门槛，笔者对这门公开课的精华内容进行选取并优化，对所涉及的公式都给出详细的推导过程，对较难理解的知识点进行了重点讲解和强化，以方便读者较为轻松地入门。
 
-![](./archive/2023/assets/1691551403076.webp)
+![](./archive/2025/assets/1129-1205/1764720437490-9e9dfbb9-125d-4d91-8bd2-891b1bb7dd74.webp)
 
 ## ✍️ 说明
 
