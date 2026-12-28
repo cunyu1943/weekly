@@ -46,6 +46,7 @@ export default defineConfig({
               qrcode: 'https://i.imgur.com/zCa0i5E.jpeg',
               selector: '.vp-doc',
               height: 'auto',
+              allowMobile: true,
               captcha: {
                 mode: 'techgrow',
                 // baseUrl: 'https://open.techgrow.cn', // 私有化部署时改为自己的地址
