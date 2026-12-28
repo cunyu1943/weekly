@@ -18,7 +18,7 @@
     "cn-fontsource-lxgw-wen-kai-screen": "^1.0.6",
     "pagefind": "^1.5.2",
     "vitepress-plugin-announcement": "^0.1.9",
-    "vitepress-plugin-readmore": "^1.0.0",
+    "vitepress-plugin-readmore": "^1.0.1",
     "vitepress-plugin-rss": "^0.4.4",
     "vitepress-plugin-sponsor": "^0.2.0"
   }

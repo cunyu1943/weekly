@@ -18,8 +18,8 @@ importers:
         specifier: ^0.1.9
         version: 0.1.11(vitepress@1.6.4(@algolia/client-search@5.68.0)(@types/node@22.20.8)(less@4.9.1)(postcss@8.5.35)(sass-embedded@1.109.0)(sass@1.109.0)(search-insights@2.17.3))(vue@3.5.48)
       vitepress-plugin-readmore:
-        specifier: ^1.0.0
-        version: 1.0.0(vitepress@1.6.4(@algolia/client-search@5.68.0)(@types/node@22.20.8)(less@4.9.1)(postcss@8.5.35)(sass-embedded@1.109.0)(sass@1.109.0)(search-insights@2.17.3))(vue@3.5.48)
+        specifier: ^1.0.1
+        version: 1.0.1(vitepress@1.6.4(@algolia/client-search@5.68.0)(@types/node@22.20.8)(less@4.9.1)(postcss@8.5.35)(sass-embedded@1.109.0)(sass@1.109.0)(search-insights@2.17.3))(vue@3.5.48)
       vitepress-plugin-rss:
         specifier: ^0.4.4
         version: 0.4.6(vitepress@1.6.4(@algolia/client-search@5.68.0)(@types/node@22.20.8)(less@4.9.1)(postcss@8.5.35)(sass-embedded@1.109.0)(sass@1.109.0)(search-insights@2.17.3))
@@ -1645,8 +1645,8 @@ packages:
       vite:
         optional: true
 
-  vitepress-plugin-readmore@1.0.0:
-    resolution: {integrity: sha512-TiIb+asqPSsEUpP8USFCfuF79YqYskbz7NgGhzWukodUNtM3Cow097BPHfz7XelBA/U5RrVgaQz6UJKv4JnfmA==}
+  vitepress-plugin-readmore@1.0.1:
+    resolution: {integrity: sha512-m8IJ5igFUXd55Gj79J21zywt3pcSVzWpLEhyB5o9yQNBgKEmOb8iRB/WDQQIFgYg7UCA4klw/Of9K6liEoWwyA==}
     engines: {node: '>=18'}
     peerDependencies:
       vitepress: ^1.0.0 || ^2.0.0-alpha.0
@@ -3222,7 +3222,7 @@ snapshots:
     optionalDependencies:
       vite: 5.4.21(@types/node@22.20.8)(less@4.9.1)(sass-embedded@1.109.0)(sass@1.109.0)
 
-  vitepress-plugin-readmore@1.0.0(vitepress@1.6.4(@algolia/client-search@5.68.0)(@types/node@22.20.8)(less@4.9.1)(postcss@8.5.35)(sass-embedded@1.109.0)(sass@1.109.0)(search-insights@2.17.3))(vue@3.5.48):
+  vitepress-plugin-readmore@1.0.1(vitepress@1.6.4(@algolia/client-search@5.68.0)(@types/node@22.20.8)(less@4.9.1)(postcss@8.5.35)(sass-embedded@1.109.0)(sass@1.109.0)(search-insights@2.17.3))(vue@3.5.48):
     dependencies:
       vitepress: 1.6.4(@algolia/client-search@5.68.0)(@types/node@22.20.8)(less@4.9.1)(postcss@8.5.35)(sass-embedded@1.109.0)(sass@1.109.0)(search-insights@2.17.3)
       vue: 3.5.48
