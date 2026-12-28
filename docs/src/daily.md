@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 27 日
+# 每日推荐 · 2026 年 12 月 28 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,110 +28,109 @@ tag:
 
 ## 一、项目
 
-### 1. [白虎面板](https://github.com/engigu/baihu-panel)
+### 1. [Coze on WeChat](https://github.com/JC0v0/Coze-on-Wechat)
 
-一个轻量级定时任务管理系统，基于Go +Vue3 构建，docker或者docker-compose，内置python3、nodejs、bash环境，开箱即用。
+项目基于 chatgpt-on-wechat 和 dify-on-wechat 二次开发，主要对接 Coze 平台开发的微信智能助手，支持大部分 Coze Bot 功能，文本回复，语音回复，发送链接，图片等等。
 
-![](./2026/assets/0117-0123/1768262795735-ad3844b8-ce52-4061-a68f-6325f2854daf.webp)
+![](./archive/2025/assets/0315-0321/1742208777354-9a64b60e-8c55-4b46-a994-76a977d86d3c.webp)
 
-### 2. [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)
+### 2. [WebStack-Guns-NKT](https://github.com/Nikati/WebStack-Guns-NKT)
 
-一个强大的、本地托管的基于 Web 的 PDF 操作工具。它使您能够对 PDF 文件执行各种操作，包括拆分、合并、转换、重新组织、添加图像、旋转、压缩等。这个本地托管的 Web 应用程序已经发展到包含一套全面的功能，可以满足您的所有 PDF 需求。
+一个开源的网址导航网站项目，具备完整的前后台，后端使用 SpringBoot 搭建，可以拿来制作自己的网址导航。
 
-![](./archive/2024/assets/0525-0531/1716854568938-56c58b05-d49a-4ada-90fa-b118beaa397a.webp)
+![](./archive/2024/assets/0106-0112/1704328390116.webp)
 
-### 3. [Green Wall](https://github.com/Codennnn/Green-Wall)
+### 3. [Seckill](https://github.com/hfbin/Seckill)
 
-一个强大的 Web 工具，帮你更轻松地回顾自己在 GitHub 上多年来的贡献记录。它可以把你的贡献数据生成精美的图片，还能提供 AI 驱动的年度报告，方便保存与分享。
+基于 SpringBoot + Mybatis + Redis + RabbitMQ 搭建的秒杀系统。
 
-![](./2026/assets/0110-0116/1767794599498-538d6e74-aa9f-4226-80ce-4a8a8c20901b.webp)
+![](./archive/2024/assets/1123-1129/1732666387146-78a66e9a-307b-4aa9-aaac-ff29528a523a.webp)
 
 ## 二、软件
 
-### 1. [Free Download Manager](https://www.freedownloadmanager.org/zh/download.htm)
+### 1. [Cerebro](https://github.com/cerebroapp/cerebro)
 
-强大的下载工具，可以看做是免费版的 `IDM`，不过功能也比 `IDM` 功能略弱。
+一个开源启动器，类似于 `macOS` 中的 `Alfred`，用于提高生产力和效率。
 
--   支持 `FTP`，`HTTPS`，还有 `BT` 下载，当然你也可以添加代理。
--   还支持定时下载任务，也支持多线程下载，同时还可以查看多线程的进度。
--   支持远程控制下载，还支持断点续传功能。
--   支持国外视频网站下载，支持浏览器插件，自动捕捉可下载文件，右键即可下载。
+![](./archive/2024/assets/0316-0322/chrome_1710330376.webp)
 
-![](./archive/2023/assets/image.5vm6cx38rv40.webp)
+### 2. [钱迹](https://qianjiapp.com/)
 
-### 2. [Notepad--](https://github.com/cxasm/notepad--)
+一个强大的个人记账软件。它主要为您提供：个人理财产品——钱迹相关的 IPhone、Android、鸿蒙客户端。让您随时随地记账，查账。同时可以帮您分析开销的走向和比例，通过预算功能还可以有效的减少乱花钱的习惯！
 
-一个使用 `C++` 编写的文本编辑器 `Notepad--`, 可以支持 `Win/Linux/Mac` 平台。
+![](./archive/2024/assets/1102-1108/1730804246804-cecebcdc-f8e8-4ffa-88fa-d5b0327c2582.webp)
 
-![](./archive/2024/assets/0101-0105/image-20231127082606541.webp)
+### 3. [话袋](https://ihuadai.cn)
 
-### 3. [豆包输入法](https://shurufa.doubao.com)
+一款集录音转文字、AI 总结、语音识别与笔记管理于一体的智能工具。轻松整理会议纪要、采访内容、学习笔记，让记录更高效、更智能。
 
-字节跳动旗下输入法，集成了先进好用的豆包语音能力，支持多种方言精准识别、智能纠错及轻声输入。同时键盘输入有强大的纠错、长输入能力与结合上下文的智能联想，让输入法成为你最好的输入。
-
-![](./archive/2025/assets/1122-1128/1764029529132-6f8662db-cec5-49d4-a9f5-28cd5b1ff1c5.webp)
+![](./archive/2025/assets/1213-1219/1765373733862-7539d5b5-19fb-4074-8af2-47551eb07c84.webp)
 
 ## 三、网站
 
-### 1. [Icons8](https://igoutu.cn)
+### 1. [在线 HTTP 请求](https://www.httprequest.net)
 
-Icons8 团队、设计软件和人工智能工具精心绘制的原创图片库。提供免费的图标、剪贴画插图、照片和音乐，为创作人员和开发人员准备的终极设计套件。
+免费 API 测试工具，即时在线测试 HTTP 请求。通过自定义请求头、参数和身份验证发送 GET、POST、PUT、DELETE 请求。无需安装或注册。
 
-![](./archive/2025/assets/0920-0926/1759057902521-7cbab59c-5b6c-4f9e-adaa-e45bd0bd09b1.webp)
+![](./2026/assets/0103-0109/1767572240652-91d091e0-d4b3-4154-a2d4-ec6da0b9c373.webp)
 
-### 2. [真实地址生成器](https://realaddress.remit.ee)
+### 2. [免费导航](https://mianfeidaohang.cn/)
 
-在线生成全球真实地址，支持 24 个国家，适合开发者、测试人员、跨境卖家、海外电商用户的高效工具。
+致力于收集全网免费网站、资源！
 
-![](./archive/2025/assets/0719-0725/1753142498455-82872a60-985a-4b0b-90a1-dbbd29626289.webp)
+![](./2026/assets/0502-0508/1777335973589.webp)
 
-### 3. [音乐磁场](https://www.hifini.com/)
+### 3. [风鸟](https://riskbird.com/#/?inviteCode=15062F23C105437B)
 
-一个由音乐爱好者维护的分享平台，旨在解决问题互帮互助，如果有需求，注册账号并发布信息、详细描述歌曲信息等，网站就会尽力帮您寻找。
+一款信用查询监控平台，核心功能：查公司、查人员、查关系、企业查、查老赖，提供便捷的工商信用查询、企业信息报告下载、主体信用报告下载、风险预警监控、关联族谱查询、营业执照查询等服务。为您提供全国企业信息查询，包括企业工商信息查询，信用信息查询，经营状况查询等相关信息。
 
-![](./archive/2024/assets/0210-0216/1705493410248.webp)
+![](./archive/2025/assets/0517-0523/1747653059160-fefa47b3-da3f-417d-8dd7-460a3dad19f8.webp)
 
 ## 四、插件
 
-### 1. [Checker Plus for Gmail](https://chromewebstore.google.com/detail/checker-plus-for-gmail/oeopbcgkkoapgobdbedcemjljbihmemj)
+### 1. [Gridman](https://chromewebstore.google.com/detail/dimensions-inspect-gridma/cmplbmppmfboedgkkelpkfgaakabpicn)
 
-无需打开 Gmail 或 Inbox，即可收到桌面邮件通知，方便地查看、收听或删除邮件，并且同时支持多账户。
+前端开发人员的瑞士军刀，每个前端开发者必备的 Chrome 扩展程序，旨在提升您的工作效率，改善您的编码体验。
 
-![](./archive/2024/assets/1005-1011/1728518722434-f1b216db-826c-4238-a888-3777e56fcb32.webp)
+![](./2026/assets/0124-0130/1769510892746-81cb05ea-4ec1-41d2-9ed1-41edd145d828.webp)
 
-### 2. [豆包](https://chromewebstore.google.com/detail/dbjibobgilijgolhjdcbdebjhejelffo)
+### 2. [公众号内容编辑器](https://chromewebstore.google.com/detail/cckggnbnimdbbpmdinkkgbbncopbloob?utm_source=item-share-cb)
 
-AI 网页浏览小帮手，它能回答你的问题，总结网站，快速划词翻译，智能搜索，只要你能想到的，它基本都能帮你。
+一款高度简洁的微信 Markdown 编辑器：支持 Markdown 语法、自定义主题样式、内容管理、多图床、AI 助手等特性。
 
-![](./archive/2024/assets/0629-0705/1719878673638-3b00a164-c20d-451f-a392-587556ffa64c.webp)
+![](./archive/2025/assets/1108-1114/1762906830162-a231bcbc-e27a-485f-bbd2-6c1709b8a3fa.webp)
 
-### 3. [Sidebar](https://chromewebstore.google.com/detail/sidebar-chatgpt-书签-gpt-4o/fnfdomooadjpfohbepiaonnbdmkdjiog)
+### 3. [Video Downloader Plus](https://chromewebstore.google.com/detail/video-downloader-plus/hkdmdpdhfaamhgaojpelccmeehpfljgf)
 
-终极侧边栏 ChatGPT 助理，人工智能帮助你整理书签，规划日常任务。
+下载视频的最佳方式，无广告，简单快捷。允许从许多热门视频网站下载高清、标清及 4K 的多个版本。
 
-![](./archive/2024/assets/1221-1227/1735085481816-6434e8ad-04b1-40a1-b416-a9619815c5ab.webp)
+![](./archive/2024/assets/0803-0809/1722940666280-2bc75a17-dfd3-4aee-945c-7ece23c8f19a.webp)
 
 ## 五、资料
 
-### 1. [Go 语言定制指南](https://github.com/chai2010/go-ast-book)
+### 1. [C++ 那些事](https://github.com/Light-City/CPlusPlusThings)
 
-原名《Go 语法树入门》，是一本开源免费图书，涵盖 Go 语言进阶、掌握抽象语法树以及 Go 语言 AST 等内容。
+一个适合初学者从入门到进阶的仓库，解决了面试者与学习者想要深入 `C++` 及如何入坑 `C++` 的问题。除此之外，本仓库拓展了更加深入的源码分析，多线程并发等的知识，是一个比较全面的 `C++` 学习从入门到进阶提升的仓库。
 
-![](https://cdn.jsdelivr.net/gh/cunyu1943/weekly@main/docs/src/2024/assets/1116-1122/1732147657541-4cc3f9ce-9edf-47c1-a00b-b6b3d27549d8.webp)
+![](./archive/2023/assets/1700650468361.webp)
 
-### 2. [菜鸟教程](https://www.runoob.com/)
+### 2. [算法竞赛模板库](https://github.com/EndlessCheng/codeforces-go)
 
-菜鸟教程提供了编程的基础技术教程, 介绍了 `HTML`、`CSS`、`Javascript`、`Python`、`Java`、`Ruby`、`C`、`PHP`、`MySQL` 等各种编程语言的基础知识。
+`Golang` 算法竞赛模板库，涵盖以下知识：
 
-![](./archive/2023/assets/image-20230524083135688.png)
+-   对该算法的基本介绍（核心思想、复杂度等）
+-   参考链接或书籍章节（讲的比较好的资料）
+-   模板代码（可以包含一些注释、使用说明）
+-   模板补充内容（常见题型中的额外代码、建模技巧等）
+-   相关题目链接（模板题、经典题、思维转换题等）
 
----
+![](./archive/2023/assets/1695167550597.webp)
 
-### 3. [李宏毅深度学习教程](https://github.com/datawhalechina/leedl-tutorial)
+### 3. [vibe-coding](https://github.com/LingyiChen-AI/vibe-coding)
 
-教程主要内容源于《机器学习》（2021 年春），并在其基础上进行了一定的原创。比如，为了尽可能地降低阅读门槛，笔者对这门公开课的精华内容进行选取并优化，对所涉及的公式都给出详细的推导过程，对较难理解的知识点进行了重点讲解和强化，以方便读者较为轻松地入门。
+AI 时代的 Vibe Coding 实践：使用 Claude Code 从零开发 AI 漫剧生成平台的完整记录，涵盖技术选型、AI 驱动开发、UI 优化与功能迭代全流程。
 
-![](./archive/2025/assets/1129-1205/1764720437490-9e9dfbb9-125d-4d91-8bd2-891b1bb7dd74.webp)
+![](./2026/assets/0606-0612/1780617876869.webp)
 
 ## ✍️ 说明
 
