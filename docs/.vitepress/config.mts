@@ -7,6 +7,7 @@ import { RSSOptions, RssPlugin } from 'vitepress-plugin-rss'
 // import { pagefindPlugin } from 'vitepress-plugin-pagefind'
 import { GitChangelog, GitChangelogMarkdownSection, } from '@nolebase/vitepress-plugin-git-changelog/vite'
 import { SponsorPlugin } from 'vitepress-plugin-sponsor'
+import { readmorePlugin, readmoreMarkdownPlugin } from 'vitepress-plugin-readmore'
 
 const baseRepo = '/weekly/'
 const baseUrl = 'https://cunyu1943.github.io'
@@ -37,6 +38,19 @@ export default defineConfig({
 
   vite: {
     plugins: [
+      readmorePlugin({
+              // 在 https://open.techgrow.cn 注册博客后获得的博客 ID
+              blogId: '19397-0379198090489-062',
+              name: '村雨遥',
+              keyword: '解锁',
+              qrcode: 'https://i.imgur.com/zCa0i5E.jpeg',
+              selector: '.vp-doc',
+              height: 'auto',
+              captcha: {
+                mode: 'techgrow',
+                // baseUrl: 'https://open.techgrow.cn', // 私有化部署时改为自己的地址
+              },
+            }),
 
       // 打赏插件
       SponsorPlugin({
