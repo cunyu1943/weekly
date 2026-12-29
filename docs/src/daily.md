@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 28 日
+# 每日推荐 · 2026 年 12 月 29 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,109 +28,119 @@ tag:
 
 ## 一、项目
 
-### 1. [Coze on WeChat](https://github.com/JC0v0/Coze-on-Wechat)
+### 1. [HubProxy](https://github.com/sky22333/hubproxy)
 
-项目基于 chatgpt-on-wechat 和 dify-on-wechat 二次开发，主要对接 Coze 平台开发的微信智能助手，支持大部分 Coze Bot 功能，文本回复，语音回复，发送链接，图片等等。
+基于 Go 的自托管轻量级、高性能的多功能代理加速服务，提供 Docker 镜像加速、GitHub 加速、下载离线镜像等功能。单域名实现所有功能，支持仓库审计。流式转发，无缓存。
 
-![](./archive/2025/assets/0315-0321/1742208777354-9a64b60e-8c55-4b46-a994-76a977d86d3c.webp)
+![](./archive/2025/assets/0719-0725/1753142299563-f06491d2-0423-4d80-af93-25443f2b6d1a.webp)
 
-### 2. [WebStack-Guns-NKT](https://github.com/Nikati/WebStack-Guns-NKT)
+### 2. [Halo](https://halo.run/)
 
-一个开源的网址导航网站项目，具备完整的前后台，后端使用 SpringBoot 搭建，可以拿来制作自己的网址导航。
+强大易用的开源建站工具，配合上丰富的模板与插件，帮助你构建你心中的理想站点。如果想搭建属于自己的博客，那它不失为一个好的选择。
 
-![](./archive/2024/assets/0106-0112/1704328390116.webp)
+![](./archive/2023/assets/1693144995723.webp)
 
-### 3. [Seckill](https://github.com/hfbin/Seckill)
+### 3. [paascloud-master](https://github.com/paascloud/paascloud-master)
 
-基于 SpringBoot + Mybatis + Redis + RabbitMQ 搭建的秒杀系统。
+Spring Cloud + Vue + oAuth2.0 全家桶实战，前后端分离模拟商城，完整的购物流程、后端运营平台，可以实现快速搭建企业级微服务项目。支持微信登录等三方登录。
 
-![](./archive/2024/assets/1123-1129/1732666387146-78a66e9a-307b-4aa9-aaac-ff29528a523a.webp)
+![](./archive/2024/assets/1207-1213/1733961900967-0b96c8cb-a4cf-4d93-865d-e2091f266852.webp)
 
 ## 二、软件
 
-### 1. [Cerebro](https://github.com/cerebroapp/cerebro)
+### 1. [IDM](https://www.internetdownloadmanager.com/)
 
-一个开源启动器，类似于 `macOS` 中的 `Alfred`，用于提高生产力和效率。
+一款独特的下载工具，它不仅拥有续传功能并且可以提升你的下载速度最多达 5 倍。`IDM` 可以充分利用您的下载速度快速下载资源，支持所有的浏览器下载！
 
-![](./archive/2024/assets/0316-0322/chrome_1710330376.webp)
+![](./archive/2023/assets/1700438906241.webp)
 
-### 2. [钱迹](https://qianjiapp.com/)
+### 2. [油桃 TV](https://github.com/VonChange/utao)
 
-一个强大的个人记账软件。它主要为您提供：个人理财产品——钱迹相关的 IPhone、Android、鸿蒙客户端。让您随时随地记账，查账。同时可以帮您分析开销的走向和比例，通过预算功能还可以有效的减少乱花钱的习惯！
+专为电视投影等大屏设备设计的一个第三方浏览器，可绕过某些平台限制，让用户在电视上更便捷和低成本的观看视频。
 
-![](./archive/2024/assets/1102-1108/1730804246804-cecebcdc-f8e8-4ffa-88fa-d5b0327c2582.webp)
+![](./archive/2025/assets/1129-1205/1764807629087-d1298201-9ed6-4bbd-8615-928c3b04157f.webp)
 
-### 3. [话袋](https://ihuadai.cn)
+### 3. [MobaXterm](https://mobaxterm.mobatek.net/)
 
-一款集录音转文字、AI 总结、语音识别与笔记管理于一体的智能工具。轻松整理会议纪要、采访内容、学习笔记，让记录更高效、更智能。
+集多项功能于一身的终端工具，支持如下功能：
 
-![](./archive/2025/assets/1213-1219/1765373733862-7539d5b5-19fb-4074-8af2-47551eb07c84.webp)
+- 支持 SSH，FTP，串口，VNC，X server 等功能
+- 支持标签，切换也十分方便
+- 众多快捷键，操作方便
+- 有丰富的插件可以免费安装
+- 直接的便携版，不用安装
+- 内建多标签和多终端分屏
+
+![](./archive/2024/assets/0210-0216/1704780701979.webp)
 
 ## 三、网站
 
-### 1. [在线 HTTP 请求](https://www.httprequest.net)
+### 1. [彼岸图网](http://pic.netbian.com/)
 
-免费 API 测试工具，即时在线测试 HTTP 请求。通过自定义请求头、参数和身份验证发送 GET、POST、PUT、DELETE 请求。无需安装或注册。
+提供高清免费壁纸下载，而且网站无广告，但每天仅提供一张壁纸免费下载额度，有更多下载需求的可以对站点进行赞助，从而获取网站会员。
 
-![](./2026/assets/0103-0109/1767572240652-91d091e0-d4b3-4154-a2d4-ec6da0b9c373.webp)
+![](./archive/2023/assets/image.2t4tkuzq3520.webp)
 
-### 2. [免费导航](https://mianfeidaohang.cn/)
+### 2. [发票提取助手](https://airegex.cn)
 
-致力于收集全网免费网站、资源！
+在线的免费的发票提取工具，支持电子发票一键批量提取到 Excel 表中。
 
-![](./2026/assets/0502-0508/1777335973589.webp)
+![](./archive/2025/assets/1018-1024/1760875136452-a2feddb4-22ae-4c5a-bc13-d4d1f67042c9.webp)
 
-### 3. [风鸟](https://riskbird.com/#/?inviteCode=15062F23C105437B)
+### 3. [发现 AI](https://www.faxianai.com)
 
-一款信用查询监控平台，核心功能：查公司、查人员、查关系、企业查、查老赖，提供便捷的工商信用查询、企业信息报告下载、主体信用报告下载、风险预警监控、关联族谱查询、营业执照查询等服务。为您提供全国企业信息查询，包括企业工商信息查询，信用信息查询，经营状况查询等相关信息。
+一个专业 AI 导航网站，提供一站式 AI 导航。收录优质 AI 工具，AI 网站、AI 产品，包括办公、设计、编程、对话 AI 等优质 AI 工具导航。
 
-![](./archive/2025/assets/0517-0523/1747653059160-fefa47b3-da3f-417d-8dd7-460a3dad19f8.webp)
+![](./2026/assets/1031-1106/20260806192942678.webp)
 
 ## 四、插件
 
-### 1. [Gridman](https://chromewebstore.google.com/detail/dimensions-inspect-gridma/cmplbmppmfboedgkkelpkfgaakabpicn)
+### 1. [陪读蛙](https://chromewebstore.google.com/detail/modkelfkcfjpgbfmnbnllalkiogfofhb?utm_source=item-share-cb)
 
-前端开发人员的瑞士军刀，每个前端开发者必备的 Chrome 扩展程序，旨在提升您的工作效率，改善您的编码体验。
+一款开放源代码的浏览器插件，旨在帮助您从任何网站深入学习语言。将你日常的网页阅读变成一场沉浸式的语言学习之旅！
 
-![](./2026/assets/0124-0130/1769510892746-81cb05ea-4ec1-41d2-9ed1-41edd145d828.webp)
+![](./archive/2025/assets/0607-0613/1749513333048-be956eab-1ec1-42d8-8ba7-9d12c4d34859.webp)
 
-### 2. [公众号内容编辑器](https://chromewebstore.google.com/detail/cckggnbnimdbbpmdinkkgbbncopbloob?utm_source=item-share-cb)
+### 2. [Avorythm](https://chromewebstore.google.com/detail/kbdbbedijheicmmnmoidamdaodjbhjje?utm_source=item-share-cb)
 
-一款高度简洁的微信 Markdown 编辑器：支持 Markdown 语法、自定义主题样式、内容管理、多图床、AI 助手等特性。
+把所选 Chrome 标签页的音频翻译成你选择的语言：听 AI 配音、看原文和译文字幕，或只保留原声阅读译文。原声、配音、原文字幕和译文字幕四项都能单独开关，音量与字幕卡片也可以按需调整。
 
-![](./archive/2025/assets/1108-1114/1762906830162-a231bcbc-e27a-485f-bbd2-6c1709b8a3fa.webp)
+![](./2026/assets/1114-1120/20261119110933613.webp)
 
-### 3. [Video Downloader Plus](https://chromewebstore.google.com/detail/video-downloader-plus/hkdmdpdhfaamhgaojpelccmeehpfljgf)
+### 3. [SponsorBlock for YouTube](https://chromewebstore.google.com/detail/mnjggcdmjocbbbhaepdhchncahnbgone?utm_source=item-share-cb)
 
-下载视频的最佳方式，无广告，简单快捷。允许从许多热门视频网站下载高清、标清及 4K 的多个版本。
+跳过 YouTube 视频中的赞助广告、订阅提醒等片段，标记视频中的赞助广告来节约大家的时间。
 
-![](./archive/2024/assets/0803-0809/1722940666280-2bc75a17-dfd3-4aee-945c-7ece23c8f19a.webp)
+![](./archive/2025/assets/0823-0829/1756252946633-20c2a401-222a-4728-8b73-8e31f9701fc9.webp)
 
 ## 五、资料
 
-### 1. [C++ 那些事](https://github.com/Light-City/CPlusPlusThings)
+### 1. [从 Docker 到 Kubernetes 进阶课程](https://github.com/cnych/kubernetes-learning)
 
-一个适合初学者从入门到进阶的仓库，解决了面试者与学习者想要深入 `C++` 及如何入坑 `C++` 的问题。除此之外，本仓库拓展了更加深入的源码分析，多线程并发等的知识，是一个比较全面的 `C++` 学习从入门到进阶提升的仓库。
+从 Docker 入门一步步迁移到 Kubernetes 的进阶课程。
 
-![](./archive/2023/assets/1700650468361.webp)
+![](./archive/2024/assets/0203-0209/1705400950175.webp)
 
-### 2. [算法竞赛模板库](https://github.com/EndlessCheng/codeforces-go)
+### 2. [Spring 源码阅读](https://github.com/seaswalker/spring-analysis)
 
-`Golang` 算法竞赛模板库，涵盖以下知识：
+汇集 `Spring` 相关组件阅读笔记，主要包括以下方面内容：
+- `Spring Core`
+- `Spring Aop`
+- `Spring Context`
+- `Spring task`
+- `Spring transaction`
+- `Spring MVC`
+- `guava cache`
 
--   对该算法的基本介绍（核心思想、复杂度等）
--   参考链接或书籍章节（讲的比较好的资料）
--   模板代码（可以包含一些注释、使用说明）
--   模板补充内容（常见题型中的额外代码、建模技巧等）
--   相关题目链接（模板题、经典题、思维转换题等）
+![](./archive/2023/assets/1701044396509.webp)
 
-![](./archive/2023/assets/1695167550597.webp)
+### 3. [游戏程序员的读书笔记](https://github.com/QianMo/Game-Programmer-Study-Notes)
 
-### 3. [vibe-coding](https://github.com/LingyiChen-AI/vibe-coding)
+作者作为游戏程序员生涯的读书笔记合辑，涉及游戏开发中的图形学、实时渲染、编程实践、GPU 编程、设计模式、软件工程等内容。
 
-AI 时代的 Vibe Coding 实践：使用 Claude Code 从零开发 AI 漫剧生成平台的完整记录，涵盖技术选型、AI 驱动开发、UI 优化与功能迭代全流程。
+![](./archive/2025/assets/0405-0411/1744243011113-1aab40dd-aa91-4ef6-b5be-bb9271746a32.webp)
 
-![](./2026/assets/0606-0612/1780617876869.webp)
+## 
 
 ## ✍️ 说明
 
