@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 29 日
+# 每日推荐 · 2026 年 12 月 30 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,119 +28,120 @@ tag:
 
 ## 一、项目
 
-### 1. [HubProxy](https://github.com/sky22333/hubproxy)
+### 1. [SmartDNS](https://github.com/pymumu/smartdns)
 
-基于 Go 的自托管轻量级、高性能的多功能代理加速服务，提供 Docker 镜像加速、GitHub 加速、下载离线镜像等功能。单域名实现所有功能，支持仓库审计。流式转发，无缓存。
+一个运行在本地的 `DNS` 服务器，它接受来自本地客户端的 `DNS` 查询请求，然后从多个上游 `DNS` 服务器获取 `DNS` 查询结果，并将访问速度最快的结果返回给客户端，以此提高网络访问速度。 `SmartDNS` 同时支持指定特定域名 `IP` 地址，并高性匹配，可达到过滤广告的效果；支持 `DOT` (`DNS over TLS`) 和 `DOH` (`DNS over HTTPS`)，更好的保护隐私。
 
-![](./archive/2025/assets/0719-0725/1753142299563-f06491d2-0423-4d80-af93-25443f2b6d1a.webp)
 
-### 2. [Halo](https://halo.run/)
+![](./archive/2023/assets/1b39fdfb-c506-43b8-85fd-ae33b1e66dbf.webp)
 
-强大易用的开源建站工具，配合上丰富的模板与插件，帮助你构建你心中的理想站点。如果想搭建属于自己的博客，那它不失为一个好的选择。
+### 2. [lute](https://github.com/88250/lute)
 
-![](./archive/2023/assets/1693144995723.webp)
+一款结构化的 `Markdown` 引擎，支持 `Go` 和 `JavaScript`，完整实现了最新的 `GFM/CommonMark` 规范，对中文语境支持更好。
 
-### 3. [paascloud-master](https://github.com/paascloud/paascloud-master)
+![](./archive/2024/assets/0406-0412/chrome_1711968873.webp)
 
-Spring Cloud + Vue + oAuth2.0 全家桶实战，前后端分离模拟商城，完整的购物流程、后端运营平台，可以实现快速搭建企业级微服务项目。支持微信登录等三方登录。
+### 3. [pinyin-pro](https://github.com/zh-lx/pinyin-pro)
 
-![](./archive/2024/assets/1207-1213/1733961900967-0b96c8cb-a4cf-4d93-865d-e2091f266852.webp)
+一个专业的 `js` 汉字拼音转换库，功能丰富、准确率高、性能优异，具有以下特色功能：
+
+-   支持拼音/声母/韵母/首字母/音调/全部信息
+-   支持人名姓氏模式
+-   支持文本和拼音匹配
+-   支持自定义拼音
+-   支持获取带拼音汉字的 `HTML` 字符串
+-   支持获取汉字的所有拼音
+-   极致的性能和极高的拼音识别准确率
+
+![](./archive/2023/assets/image.4y3zqcri4ig0.webp)
 
 ## 二、软件
 
-### 1. [IDM](https://www.internetdownloadmanager.com/)
+### 1. [QuarkPanTool](https://github.com/ihmily/QuarkPanTool)
 
-一款独特的下载工具，它不仅拥有续传功能并且可以提升你的下载速度最多达 5 倍。`IDM` 可以充分利用您的下载速度快速下载资源，支持所有的浏览器下载！
+一个简单易用的小工具，旨在帮助用户快速批量转存分享文件、批量生成分享链接和批量下载夸克网盘文件。
 
-![](./archive/2023/assets/1700438906241.webp)
+![](https://cdn.jsdelivr.net/gh/cunyu1943/weekly@main/docs/src/2025/assets/1115-1121/1763464474119-ac734e50-066f-4fff-a958-02d08fdf11fc.webp)
 
-### 2. [油桃 TV](https://github.com/VonChange/utao)
+### 2. [XYplorer](https://www.xyplorer.com/)
 
-专为电视投影等大屏设备设计的一个第三方浏览器，可绕过某些平台限制，让用户在电视上更便捷和低成本的观看视频。
+`Windows` 下的文件管理器。它具有选项卡式浏览、强大的文件搜索、多功能预览、高度可定制的界面、可选的双窗格以及许多有效自动化重复任务的独特方法。快速、轻便且便携。
 
-![](./archive/2025/assets/1129-1205/1764807629087-d1298201-9ed6-4bbd-8615-928c3b04157f.webp)
+![](./archive/2024/assets/0113-0119/1702512465083.webp)
 
-### 3. [MobaXterm](https://mobaxterm.mobatek.net/)
+### 3. [LenovoLegionToolkit](https://github.com/BartoszCichecki/LenovoLegionToolkit)
 
-集多项功能于一身的终端工具，支持如下功能：
+为联想拯救者系列笔记本打造的轻量化工具箱。可实现原来联想软件如 Lenovo Vantage、Legion Zone、联想电脑管家才可实现的功能，不过本软件仅适配拯救者系列。
 
-- 支持 SSH，FTP，串口，VNC，X server 等功能
-- 支持标签，切换也十分方便
-- 众多快捷键，操作方便
-- 有丰富的插件可以免费安装
-- 直接的便携版，不用安装
-- 内建多标签和多终端分屏
-
-![](./archive/2024/assets/0210-0216/1704780701979.webp)
+![](./archive/2024/assets/0928-1004/1727655020794-28a47d24-42d9-44e3-b180-83296d7df358.webp)
 
 ## 三、网站
 
-### 1. [彼岸图网](http://pic.netbian.com/)
+### 1. [读者阁](https://duzhege.cn/)
 
-提供高清免费壁纸下载，而且网站无广告，但每天仅提供一张壁纸免费下载额度，有更多下载需求的可以对站点进行赞助，从而获取网站会员。
+`PDF` 原貌版电子杂志免费在线阅读、下载。
 
-![](./archive/2023/assets/image.2t4tkuzq3520.webp)
+![](./archive/2024/assets/0330-0405/chrome_1710287532.webp)
 
-### 2. [发票提取助手](https://airegex.cn)
+### 2. [爱 PPT](https://www.2ppt.com)
 
-在线的免费的发票提取工具，支持电子发票一键批量提取到 Excel 表中。
+爱 PPT 模板网提供各类 PPT 模板，PPT 背景图，PPT 素材免费下载。
 
-![](./archive/2025/assets/1018-1024/1760875136452-a2feddb4-22ae-4c5a-bc13-d4d1f67042c9.webp)
+![](./archive/2025/assets/1004-1010/1759992488539-8526bd7a-64c9-497b-90ca-0ee01e98fcfa.webp)
 
-### 3. [发现 AI](https://www.faxianai.com)
+### 3. [爱校对](https://www.ijiaodui.com)
 
-一个专业 AI 导航网站，提供一站式 AI 导航。收录优质 AI 工具，AI 网站、AI 产品，包括办公、设计、编程、对话 AI 等优质 AI 工具导航。
+依托于清华大学计算机智能人机交互实验室的技术成果，致力于以人为中心的创新交互技术实现信息无障碍，融合交互设计、智能感知和识别算法，提供移动、穿戴、IoT（物联网）的智能交互方案，解决消费者和行业痛点。
 
-![](./2026/assets/1031-1106/20260806192942678.webp)
+![](./archive/2025/assets/0405-0411/1743984650924-54ebb6e1-3a4a-4cf8-ad1e-110fd19357ed.webp)
 
 ## 四、插件
 
-### 1. [陪读蛙](https://chromewebstore.google.com/detail/modkelfkcfjpgbfmnbnllalkiogfofhb?utm_source=item-share-cb)
+### 1. [关灯看视频](https://www.turnoffthelights.com/zh-cn/)
 
-一款开放源代码的浏览器插件，旨在帮助您从任何网站深入学习语言。将你日常的网页阅读变成一场沉浸式的语言学习之旅！
+一个免费的开源浏览器扩展，允许用户将除 `HTML5` 视频以外的所有部分变暗。适用于所有网络浏览器，例如 `Google Chrome`、`Microsoft Edge` 等。
 
-![](./archive/2025/assets/0607-0613/1749513333048-be956eab-1ec1-42d8-8ba7-9d12c4d34859.webp)
+![](./archive/2023/assets/1695607160706.webp)
 
-### 2. [Avorythm](https://chromewebstore.google.com/detail/kbdbbedijheicmmnmoidamdaodjbhjje?utm_source=item-share-cb)
+### 2. [Video Downloader Plus](https://chromewebstore.google.com/detail/video-downloader-plus/hkdmdpdhfaamhgaojpelccmeehpfljgf)
 
-把所选 Chrome 标签页的音频翻译成你选择的语言：听 AI 配音、看原文和译文字幕，或只保留原声阅读译文。原声、配音、原文字幕和译文字幕四项都能单独开关，音量与字幕卡片也可以按需调整。
+下载视频的最佳方式，无广告，简单快捷。允许从许多热门视频网站下载高清、标清及 4K 的多个版本。
 
-![](./2026/assets/1114-1120/20261119110933613.webp)
+![](./archive/2024/assets/0803-0809/1722940666280-2bc75a17-dfd3-4aee-945c-7ece23c8f19a.webp)
 
-### 3. [SponsorBlock for YouTube](https://chromewebstore.google.com/detail/mnjggcdmjocbbbhaepdhchncahnbgone?utm_source=item-share-cb)
+### 3. [Abcd PDF](https://microsoftedge.microsoft.com/addons/detail/abcd-pdf/kpmjajlmlpoindnjiajfhnmnboajakog)
 
-跳过 YouTube 视频中的赞助广告、订阅提醒等片段，标记视频中的赞助广告来节约大家的时间。
+`Abcd PDF` 扩展是在线将 `PDF` 转换为 `Word` 和 `Excel`、`PPT` 和 `PDF` 编辑器 - 100% 免费。提高您的生产力。
+`AbcdPDF` 扩展是一个 100% 免费的一体化 `PDF` 工具
+我们将使用我们有用的 `PDF` 转换器工具包和在线办公套件来提高您的工作效率。
 
-![](./archive/2025/assets/0823-0829/1756252946633-20c2a401-222a-4728-8b73-8e31f9701fc9.webp)
+![](./archive/2023/assets/image.5kb4juhp4vk0.webp)
 
 ## 五、资料
 
-### 1. [从 Docker 到 Kubernetes 进阶课程](https://github.com/cnych/kubernetes-learning)
+### 1. [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook)
 
-从 Docker 入门一步步迁移到 Kubernetes 的进阶课程。
+所有小初高、大学 PDF 教材开源合集，仓库维护着的初心是促进义务教育的普及和消除地区间的教育贫困。
 
-![](./archive/2024/assets/0203-0209/1705400950175.webp)
+![](./archive/2025/assets/0517-0523/1747267440609-68602411-b73c-4217-844c-2bde75d67727.webp)
 
-### 2. [Spring 源码阅读](https://github.com/seaswalker/spring-analysis)
+### 2. [Docker 从入门到实践](https://vuepress.mirror.docker-practice.com/)
 
-汇集 `Spring` 相关组件阅读笔记，主要包括以下方面内容：
-- `Spring Core`
-- `Spring Aop`
-- `Spring Context`
-- `Spring task`
-- `Spring transaction`
-- `Spring MVC`
-- `guava cache`
+本书既适用于具备基础 `Linux` 知识的 `Docker` 初学者，也可供理解原理和实现的高级用户参考。同时，书中给出的实践案例，可供在进行实际部署时借鉴，大致内容如下：
 
-![](./archive/2023/assets/1701044396509.webp)
+-   前 6 章为基础内容，供用户理解 `Docker` 的基本概念和操作；
+-   7 ~ 9 章介绍包括数据管理、网络等高级操作；
+-   10 ~ 12 章介绍了容器生态中的几个核心项目；
+-   13、14 章讨论了关于 `Docker` 安全和实现技术等高级话题。
+-   后续章节则分别介绍包括 `Etcd`、`Fedora` `CoreOS`、`Kubernetes`、容器云等相关热门开源项目。最后，还展示了使用容器技术的典型的应用场景和实践案例。
 
-### 3. [游戏程序员的读书笔记](https://github.com/QianMo/Game-Programmer-Study-Notes)
+![](./archive/2023/assets/image.54160lg12k00.webp)
 
-作者作为游戏程序员生涯的读书笔记合辑，涉及游戏开发中的图形学、实时渲染、编程实践、GPU 编程、设计模式、软件工程等内容。
+### 3. [AI 时代的价值投资研究框架](https://github.com/xbtlin/ai-berkshire)
 
-![](./archive/2025/assets/0405-0411/1744243011113-1aab40dd-aa91-4ef6-b5be-bb9271746a32.webp)
+一套同时兼容 Claude Code 与 Codex 的投资研究 Skill 合集，将巴菲特、芒格、段永平、李录四位价值投资大师的方法论系统化、结构化，通过 AI Agent 实现专业级投资研究。
 
-## 
+![](./2026/assets/0926-1002/20260903211922233.webp)
 
 ## ✍️ 说明
 
