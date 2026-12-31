@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 30 日
+# 每日推荐 · 2026 年 12 月 31 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,120 +28,109 @@ tag:
 
 ## 一、项目
 
-### 1. [SmartDNS](https://github.com/pymumu/smartdns)
+### 1. [莫提网盘](https://github.com/373675032/moti-cloud)
 
-一个运行在本地的 `DNS` 服务器，它接受来自本地客户端的 `DNS` 查询请求，然后从多个上游 `DNS` 服务器获取 `DNS` 查询结果，并将访问速度最快的结果返回给客户端，以此提高网络访问速度。 `SmartDNS` 同时支持指定特定域名 `IP` 地址，并高性匹配，可达到过滤广告的效果；支持 `DOT` (`DNS over TLS`) 和 `DOH` (`DNS over HTTPS`)，更好的保护隐私。
+一个基于 SpringBoot 开发的标准 Java Web 项目。存储模式支持 FTP、阿里云 OSS 对象存储。项目选题新颖，完成度较高，前后端不分离的单体架构，非常适合刚刚接触学习 SpringBoot 的技术小白学习，也非常适合学校中的项目答辩或者毕业设计。
 
+![](./archive/2024/assets/1026-1101/1729555637086-b4819380-3003-490c-9c56-b025f63854ac.webp)
 
-![](./archive/2023/assets/1b39fdfb-c506-43b8-85fd-ae33b1e66dbf.webp)
+### 2. [XiaoMusic](https://github.com/hanxi/xiaomusic)
 
-### 2. [lute](https://github.com/88250/lute)
+解放小爱音箱，使用小爱音箱无限播放音乐，音乐使用 yt-dlp 下载。
 
-一款结构化的 `Markdown` 引擎，支持 `Go` 和 `JavaScript`，完整实现了最新的 `GFM/CommonMark` 规范，对中文语境支持更好。
+![](./archive/2025/assets/0222-0228/1740096871986-442a24ff-25d2-4e3a-b561-a9ffd718411b.webp)
 
-![](./archive/2024/assets/0406-0412/chrome_1711968873.webp)
+### 3. [Solitude](https://github.com/everfu/hexo-theme-solitude)
 
-### 3. [pinyin-pro](https://github.com/zh-lx/pinyin-pro)
+一款设计师风格的 Hexo 主题，支持懒加载、PWA、Latex 以及多种评论系统。
 
-一个专业的 `js` 汉字拼音转换库，功能丰富、准确率高、性能优异，具有以下特色功能：
-
--   支持拼音/声母/韵母/首字母/音调/全部信息
--   支持人名姓氏模式
--   支持文本和拼音匹配
--   支持自定义拼音
--   支持获取带拼音汉字的 `HTML` 字符串
--   支持获取汉字的所有拼音
--   极致的性能和极高的拼音识别准确率
-
-![](./archive/2023/assets/image.4y3zqcri4ig0.webp)
+![](./archive/2024/assets/1005-1011/1728346121940-8c2cac01-8957-482a-9cc6-a275f0ef63d9.webp)
 
 ## 二、软件
 
-### 1. [QuarkPanTool](https://github.com/ihmily/QuarkPanTool)
+### 1. [VidBee](https://github.com/nexmoe/VidBee)
 
-一个简单易用的小工具，旨在帮助用户快速批量转存分享文件、批量生成分享链接和批量下载夸克网盘文件。
+从任何地方下载视频，界面优雅极简，交互符合直觉的视频下载器。基于 yt-dlp 驱动，支持全球 1000+ 视频平台。
 
-![](https://cdn.jsdelivr.net/gh/cunyu1943/weekly@main/docs/src/2025/assets/1115-1121/1763464474119-ac734e50-066f-4fff-a958-02d08fdf11fc.webp)
+![](./archive/2025/assets/1101-1107/1761735508260-c7bba1c7-6d11-472e-bea2-cedea9d132b3.webp)
 
-### 2. [XYplorer](https://www.xyplorer.com/)
+### 2. [SciHubEVA](https://github.com/leovan/SciHubEVA)
 
-`Windows` 下的文件管理器。它具有选项卡式浏览、强大的文件搜索、多功能预览、高度可定制的界面、可选的双窗格以及许多有效自动化重复任务的独特方法。快速、轻便且便携。
+一款由 `Python` 和 `Qt` 提供支持的跨平台 `Sci-Hub GUI` 应用程序。想必每个被论文折磨的朋友都不陌生，主需要输入 `URL`、`PMID`、`DOI` 就能下载到绝大部分论文，妥妥地下载论文利器。
 
-![](./archive/2024/assets/0113-0119/1702512465083.webp)
+![](./archive/2023/assets/1693200234101.webp)
 
-### 3. [LenovoLegionToolkit](https://github.com/BartoszCichecki/LenovoLegionToolkit)
+### 3. [话袋](https://ihuadai.cn)
 
-为联想拯救者系列笔记本打造的轻量化工具箱。可实现原来联想软件如 Lenovo Vantage、Legion Zone、联想电脑管家才可实现的功能，不过本软件仅适配拯救者系列。
+一款集录音转文字、AI 总结、语音识别与笔记管理于一体的智能工具。轻松整理会议纪要、采访内容、学习笔记，让记录更高效、更智能。
 
-![](./archive/2024/assets/0928-1004/1727655020794-28a47d24-42d9-44e3-b180-83296d7df358.webp)
+![](./archive/2025/assets/1213-1219/1765373733862-7539d5b5-19fb-4074-8af2-47551eb07c84.webp)
 
 ## 三、网站
 
-### 1. [读者阁](https://duzhege.cn/)
+### 1. [QuickCDN](https://cdn.quickso.cn/)
 
-`PDF` 原貌版电子杂志免费在线阅读、下载。
+稳定、快速、免费的前端开源项目 CDN 加速服务，截止目前已收录了 4265 个前端开源项目。
 
-![](./archive/2024/assets/0330-0405/chrome_1710287532.webp)
+![](./archive/2025/assets/0104-0110/1736246694776-2196ea2d-2363-4576-98ab-c4bb18432dda.webp)
 
-### 2. [爱 PPT](https://www.2ppt.com)
+### 2. [SauceNAO](https://saucenao.com/)
 
-爱 PPT 模板网提供各类 PPT 模板，PPT 背景图，PPT 素材免费下载。
+支持从从本地上传图片或者粘贴图片在线地址，就能搜索出相关联的图片。
 
-![](./archive/2025/assets/1004-1010/1759992488539-8526bd7a-64c9-497b-90ca-0ee01e98fcfa.webp)
+![](./archive/2024/assets/0608-0614/1718150959032-65537db0-7149-4ec2-bf16-dc20ce7f9853.webp)
 
-### 3. [爱校对](https://www.ijiaodui.com)
+### 3. [3D 卡通头像](https://peeps.ui8.net/)
 
-依托于清华大学计算机智能人机交互实验室的技术成果，致力于以人为中心的创新交互技术实现信息无障碍，融合交互设计、智能感知和识别算法，提供移动、穿戴、IoT（物联网）的智能交互方案，解决消费者和行业痛点。
-
-![](./archive/2025/assets/0405-0411/1743984650924-54ebb6e1-3a4a-4cf8-ad1e-110fd19357ed.webp)
+![](./archive/2024/assets/0323-0329/20240227-1708993574.webp)
 
 ## 四、插件
 
-### 1. [关灯看视频](https://www.turnoffthelights.com/zh-cn/)
+### 1. [AG 智能助手](https://chromewebstore.google.com/detail/ag智能助手-gpt聊天，绘图，vision，联网/cpggpmmbmacgemcffkapmeadpnfnmkbm)
 
-一个免费的开源浏览器扩展，允许用户将除 `HTML5` 视频以外的所有部分变暗。适用于所有网络浏览器，例如 `Google Chrome`、`Microsoft Edge` 等。
+由GPT-4 Turbo/GPT-4 O 等模型驱动的私人 AI 工作助手！支持 GPT 联网、PDF 分析、GPT-4 Vision、SD 绘图、dall·e3 绘图等多种功能为一体，是您最强大的 AI 工作助手！
 
-![](./archive/2023/assets/1695607160706.webp)
+![](./archive/2024/assets/1109-1115/1731456677013-0a7e08df-82a7-4f9d-88be-a1536b402683.webp)
 
-### 2. [Video Downloader Plus](https://chromewebstore.google.com/detail/video-downloader-plus/hkdmdpdhfaamhgaojpelccmeehpfljgf)
+### 2. [Color Tab](https://chromewebstore.google.com/detail/color-tab/hchlgfaicmddilenlflajnmomalehbom)
 
-下载视频的最佳方式，无广告，简单快捷。允许从许多热门视频网站下载高清、标清及 4K 的多个版本。
+一款新标签页插件，每次打开新标签都会展示来自 Color Hunt 精选的精美随机配色方案。
 
-![](./archive/2024/assets/0803-0809/1722940666280-2bc75a17-dfd3-4aee-945c-7ece23c8f19a.webp)
+![](./2026/assets/0912-0918/20260917180625503.webp)
 
-### 3. [Abcd PDF](https://microsoftedge.microsoft.com/addons/detail/abcd-pdf/kpmjajlmlpoindnjiajfhnmnboajakog)
+### 3. [WPS 浏览器助手](https://chromewebstore.google.com/detail/blegnhaaimfcklgddeegngmanbnfopog?utm_source=item-share-cb)
 
-`Abcd PDF` 扩展是在线将 `PDF` 转换为 `Word` 和 `Excel`、`PPT` 和 `PDF` 编辑器 - 100% 免费。提高您的生产力。
-`AbcdPDF` 扩展是一个 100% 免费的一体化 `PDF` 工具
-我们将使用我们有用的 `PDF` 转换器工具包和在线办公套件来提高您的工作效率。
+网页 AI 总结，快速划词解释、翻译，AI 写作与生成 PPT，助你轻松办公。
 
-![](./archive/2023/assets/image.5kb4juhp4vk0.webp)
+![](./archive/2025/assets/1004-1010/1759969548859-84e7bc5f-2a3c-45fa-b3a1-b6d2f331bbb6.webp)
 
 ## 五、资料
 
-### 1. [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook)
+### 1. [一份硬核计算机科学 CS 自学计划](https://github.com/spring2go/cs_study_plan)
 
-所有小初高、大学 PDF 教材开源合集，仓库维护着的初心是促进义务教育的普及和消除地区间的教育贫困。
+一份硬核计算机科学 CS 自学计划，偏向软件工程和系统架构方向，帮助自己夯实 CS 基本功。
 
-![](./archive/2025/assets/0517-0523/1747267440609-68602411-b73c-4217-844c-2bde75d67727.webp)
+![](./archive/2024/assets/0608-0614/1718064207882-807d5c94-0bfc-4268-a06d-f20b4638a0c3.webp)
 
-### 2. [Docker 从入门到实践](https://vuepress.mirror.docker-practice.com/)
+### 2. [VimWiki](https://github.com/vimwiki/vimwiki)
 
-本书既适用于具备基础 `Linux` 知识的 `Docker` 初学者，也可供理解原理和实现的高级用户参考。同时，书中给出的实践案例，可供在进行实际部署时借鉴，大致内容如下：
+Vim 中的个人 Wiki —— 一组链接起来的、有独特语法高亮的文本文件。
 
--   前 6 章为基础内容，供用户理解 `Docker` 的基本概念和操作；
--   7 ~ 9 章介绍包括数据管理、网络等高级操作；
--   10 ~ 12 章介绍了容器生态中的几个核心项目；
--   13、14 章讨论了关于 `Docker` 安全和实现技术等高级话题。
--   后续章节则分别介绍包括 `Etcd`、`Fedora` `CoreOS`、`Kubernetes`、容器云等相关热门开源项目。最后，还展示了使用容器技术的典型的应用场景和实践案例。
+通过 Vimwiki，你可以:
 
-![](./archive/2023/assets/image.54160lg12k00.webp)
+- 组织笔记和想法
+- 管理待办事项
+- 编写文档
+- 坚持写日记
+- 将这一切导出成 HTML 网页
 
-### 3. [AI 时代的价值投资研究框架](https://github.com/xbtlin/ai-berkshire)
+![](./archive/2024/assets/0217-0223/1706315443885.webp)
 
-一套同时兼容 Claude Code 与 Codex 的投资研究 Skill 合集，将巴菲特、芒格、段永平、李录四位价值投资大师的方法论系统化、结构化，通过 AI Agent 实现专业级投资研究。
+### 3. [《强化学习小书》](https://github.com/alxndrTL/little-book-rl)
 
-![](./2026/assets/0926-1002/20260903211922233.webp)
+这本《强化学习小书》是强化学习简明入门读物，内容从基础理论延伸至各类应用算法。
+
+![](./2026/assets/0801-0807/20260805081627778.webp)
 
 ## ✍️ 说明
 
