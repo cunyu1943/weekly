@@ -12,7 +12,7 @@ tag:
 
 ---
 
-# 每日推荐 · 2026 年 12 月 31 日
+# 每日推荐 · 2027 年 1 月 1 日
 
 > 作者：[村雨遥](https://github.com/cunyu1943)
 > 
@@ -28,109 +28,110 @@ tag:
 
 ## 一、项目
 
-### 1. [莫提网盘](https://github.com/373675032/moti-cloud)
+### 1. [vitepress-theme-teek](https://github.com/Kele-Bingtang/vitepress-theme-teek)
 
-一个基于 SpringBoot 开发的标准 Java Web 项目。存储模式支持 FTP、阿里云 OSS 对象存储。项目选题新颖，完成度较高，前后端不分离的单体架构，非常适合刚刚接触学习 SpringBoot 的技术小白学习，也非常适合学校中的项目答辩或者毕业设计。
+一个轻量、简洁高效、灵活配置的 VitePress 主题。
 
-![](./archive/2024/assets/1026-1101/1729555637086-b4819380-3003-490c-9c56-b025f63854ac.webp)
+![](./archive/2025/assets/0517-0523/1747267704352-7d3e896d-0689-4def-b92f-e4118a630605.webp)
 
-### 2. [XiaoMusic](https://github.com/hanxi/xiaomusic)
+### 2. [chatgpt-on-wechat](https://github.com/zhayujie/chatgpt-on-wechat)
 
-解放小爱音箱，使用小爱音箱无限播放音乐，音乐使用 yt-dlp 下载。
+使用 `ChatGPT` 搭建微信聊天机器人，基于 `GPT3.5/4.0` `API` 实现，支持个人微信、公众号、企业微信部署，能处理文本、语音和图片，访问操作系统和互联网。目前，最新版本支持如下功能：
 
-![](./archive/2025/assets/0222-0228/1740096871986-442a24ff-25d2-4e3a-b561-a9ffd718411b.webp)
+-    **多端部署：** 有多种部署方式可选择且功能完备，目前已支持个人微信，微信公众号和企业微信应用等部署方式
+-    **基础对话：** 私聊及群聊的消息智能回复，支持多轮会话上下文记忆，支持 `GPT-3`，`GPT-3.5`，`GPT-4` 模型
+-    **语音识别：** 可识别语音消息，通过文字或语音回复，支持 `azure`, `baidu`, `google`, `openai` 等多种语音模型
+-    **图片生成：** 支持图片生成 和 图生图（如照片修复），可选择 `Dell-E`, `stable diffusion`, `replicate` 模型
+-    **丰富插件：** 支持个性化插件扩展，已实现多角色切换、文字冒险、敏感词过滤、聊天记录总结等插件
+-    **Tool工具：** 与操作系统和互联网交互，支持最新信息搜索、数学计算、天气和资讯查询、网页总结，基于 `chatgpt-tool-hub` 实现
 
-### 3. [Solitude](https://github.com/everfu/hexo-theme-solitude)
+![](./archive/2023/assets/image.gk0owl1ko88.webp)
 
-一款设计师风格的 Hexo 主题，支持懒加载、PWA、Latex 以及多种评论系统。
+### 3. [GB/T 7714—2015 相关的 CSL 样式](https://github.com/redleafnew/Chinese-STD-GB-T-7714-related-csl)
 
-![](./archive/2024/assets/1005-1011/1728346121940-8c2cac01-8957-482a-9cc6-a275f0ef63d9.webp)
+GB/T 7714 相关的 `csl` 以及 `Zotero` 使用技巧及教程，写论文文献管理必备！
+
+![](./archive/2023/assets/8c1cedfd-e1c4-42aa-bbf6-f634b41eac08.webp)
 
 ## 二、软件
 
-### 1. [VidBee](https://github.com/nexmoe/VidBee)
+### 1. [OpenScanner](https://github.com/pencilresearch/OpenScanner)
 
-从任何地方下载视频，界面优雅极简，交互符合直觉的视频下载器。基于 yt-dlp 驱动，支持全球 1000+ 视频平台。
+一款适用于 iPhone 的免费文档扫描工具，用 Swift 编写，完全免费，没广告且无内购。它可以扫描收据、合同、笔记等，支持自动识别文本、编辑扫描件、签名和导出 PDF 文件等功能。
 
-![](./archive/2025/assets/1101-1107/1761735508260-c7bba1c7-6d11-472e-bea2-cedea9d132b3.webp)
+![](./archive/2024/assets/0928-1004/1727654561306-6a13f496-4bb7-432c-b6be-b5133aef2299.webp)
 
-### 2. [SciHubEVA](https://github.com/leovan/SciHubEVA)
+### 2. [ThunderBird](https://www.thunderbird.net)
 
-一款由 `Python` 和 `Qt` 提供支持的跨平台 `Sci-Hub GUI` 应用程序。想必每个被论文折磨的朋友都不陌生，主需要输入 `URL`、`PMID`、`DOI` 就能下载到绝大部分论文，妥妥地下载论文利器。
+借助这款迅捷的应用，来一站式查看邮件、日历、联系人，随心筛选和整理项目，并且可以选择是分别打理各个账户，还是合并到一个收件箱。
 
-![](./archive/2023/assets/1693200234101.webp)
+![](./archive/2025/assets/1108-1114/1761749292618-b14a19f1-890b-43c0-a10a-6837468d85b3.webp)
 
-### 3. [话袋](https://ihuadai.cn)
+### 3. [IconEase](https://github.com/JiuRanYa/IconEase)
 
-一款集录音转文字、AI 总结、语音识别与笔记管理于一体的智能工具。轻松整理会议纪要、采访内容、学习笔记，让记录更高效、更智能。
+一款现代化的图标管理桌面应用程序，用于组织和管理您的图标集合。专为需要快速访问图标库的设计师、开发者和数字艺术家打造。
 
-![](./archive/2025/assets/1213-1219/1765373733862-7539d5b5-19fb-4074-8af2-47551eb07c84.webp)
+![](./archive/2024/assets/1214-1220/1734394311151-be63fbb7-df64-4bee-98af-7edb3849dfe5.webp)
 
 ## 三、网站
 
-### 1. [QuickCDN](https://cdn.quickso.cn/)
+### 1. [NewsNow](https://hot.ittools.cc)
 
-稳定、快速、免费的前端开源项目 CDN 加速服务，截止目前已收录了 4265 个前端开源项目。
+实时新闻聚合阅读器，汇集全球热点新闻，提供优雅的阅读体验
 
-![](./archive/2025/assets/0104-0110/1736246694776-2196ea2d-2363-4576-98ab-c4bb18432dda.webp)
+![](./2026/assets/0131-0206/1769253073878-1f000409-36ea-4931-8013-b0e34406a7fd.webp)
 
-### 2. [SauceNAO](https://saucenao.com/)
+### 2. [网络威胁](https://cybermap.kaspersky.com/cn)
 
-支持从从本地上传图片或者粘贴图片在线地址，就能搜索出相关联的图片。
+通过该网站，能够直观看到全球黑客的攻击活动情况，查看各个国家被攻击的数据。
 
-![](./archive/2024/assets/0608-0614/1718150959032-65537db0-7149-4ec2-bf16-dc20ce7f9853.webp)
+![](./archive/2023/assets/1700439707947.webp)
 
-### 3. [3D 卡通头像](https://peeps.ui8.net/)
+### 3. [法律时代导航](https://yesen.cn/)
 
-![](./archive/2024/assets/0323-0329/20240227-1708993574.webp)
+法律人的专属导航，一站式法律导航。
+
+![](./archive/2025/assets/0301-0307/1740395880407-718f2649-9b79-4cdc-9588-8bee0c2f82a4.webp)
 
 ## 四、插件
 
-### 1. [AG 智能助手](https://chromewebstore.google.com/detail/ag智能助手-gpt聊天，绘图，vision，联网/cpggpmmbmacgemcffkapmeadpnfnmkbm)
+### 1. [SteamDB](https://chromewebstore.google.com/detail/steamdb/kdbmhfkmnlmbkgbabkdealhhbfhlmmon?hl=zh-CN)
 
-由GPT-4 Turbo/GPT-4 O 等模型驱动的私人 AI 工作助手！支持 GPT 联网、PDF 分析、GPT-4 Vision、SD 绘图、dall·e3 绘图等多种功能为一体，是您最强大的 AI 工作助手！
+在 Steam 商店和社区页面中添加 SteamDB 链接和新功能，可查阅游戏史低价格和在线统计数据。
 
-![](./archive/2024/assets/1109-1115/1731456677013-0a7e08df-82a7-4f9d-88be-a1536b402683.webp)
+![](./archive/2025/assets/1213-1219/1765929804682-0635d29b-8a5a-435d-883c-96cf95479732.webp)
 
-### 2. [Color Tab](https://chromewebstore.google.com/detail/color-tab/hchlgfaicmddilenlflajnmomalehbom)
+### 2. [Link Map](https://chromewebstore.google.com/detail/link-map/jappgmhllahigjolfpgbjdfhciabdnde)
 
-一款新标签页插件，每次打开新标签都会展示来自 Color Hunt 精选的精美随机配色方案。
+适配 Chrome/Edge 的树形侧边栏标签管理插件，可分层收纳、暂存网页释放内存，本地存储数据，还能导入 Tabs Outliner 内容，适合批量整理大量网页标签。
 
-![](./2026/assets/0912-0918/20260917180625503.webp)
+![](./2026/assets/0725-0731/20260728082220255.webp)
 
-### 3. [WPS 浏览器助手](https://chromewebstore.google.com/detail/blegnhaaimfcklgddeegngmanbnfopog?utm_source=item-share-cb)
+### 3. [知了](https://chromewebstore.google.com/detail/djokcnedpgplffmnlfgpkamogfgjdbnm?utm_source=item-share-cb)
 
-网页 AI 总结，快速划词解释、翻译，AI 写作与生成 PPT，助你轻松办公。
+知乎回答采集器，可帮助用户快速采集/下载文章,支持图片、代码块和公式等多种类型内容，并保存为 Markdown 纯文本格式，方便快捷。
 
-![](./archive/2025/assets/1004-1010/1759969548859-84e7bc5f-2a3c-45fa-b3a1-b6d2f331bbb6.webp)
+![](./2026/assets/0530-0605/1780483579568.webp)
 
 ## 五、资料
 
-### 1. [一份硬核计算机科学 CS 自学计划](https://github.com/spring2go/cs_study_plan)
+### 1. [NKUCS.ICU](https://github.com/NKUCS-ICU/NKUCS.ICU)
 
-一份硬核计算机科学 CS 自学计划，偏向软件工程和系统架构方向，帮助自己夯实 CS 基本功。
+南开大学计网经验指北，主要包含经验分享、课程等内容。
 
-![](./archive/2024/assets/0608-0614/1718064207882-807d5c94-0bfc-4268-a06d-f20b4638a0c3.webp)
+![](./archive/2025/assets/0621-0627/1750809271040-05585a12-b83a-4403-8c4a-afe8d2945712.webp)
 
-### 2. [VimWiki](https://github.com/vimwiki/vimwiki)
+### 2. [Maven 手册](https://www.yuque.com/inuter/bc7ikc/ngeqot)
 
-Vim 中的个人 Wiki —— 一组链接起来的、有独特语法高亮的文本文件。
+知识库以 Maven 为主线，分 6 个章节，共 26 篇文章。包含了安装、构建工程、引入依赖、管理资源、打包文件等最为重要的功能。
 
-通过 Vimwiki，你可以:
+![](./archive/2024/assets/0727-0802/1721692825328-3c4bc317-c86a-4de8-ac16-0c90bdac455d.webp)
 
-- 组织笔记和想法
-- 管理待办事项
-- 编写文档
-- 坚持写日记
-- 将这一切导出成 HTML 网页
+### 3. [Claude Code 保姆级教程：从入门到进阶](https://www.yuque.com/juennn/tnmoif/lmdlencynbqvq9vt)
 
-![](./archive/2024/assets/0217-0223/1706315443885.webp)
+一份从 0 基础开始的 Claude Code 系统教程。从安装讲起，接入第三方厂商模型绕过区域限制，逐一拆解权限系统、Tools 工具、Hooks 钩子、Skills 技能、Plugins 插件、Subagent 子智能体以及自动化任务这些核心功能，最后把它们综合起来，一起做一个真正可用的网页 AI App。
 
-### 3. [《强化学习小书》](https://github.com/alxndrTL/little-book-rl)
-
-这本《强化学习小书》是强化学习简明入门读物，内容从基础理论延伸至各类应用算法。
-
-![](./2026/assets/0801-0807/20260805081627778.webp)
+![](./2026/assets/0725-0731/20260727083315559.webp)
 
 ## ✍️ 说明
 
